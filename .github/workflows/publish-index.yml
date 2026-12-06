@@ -1,0 +1,94 @@
+name: Publish Blog Index & Revalidate
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-blog-index
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Regenerate index.json
+        run: node scripts/build-index.mjs
+
+      - name: Commit updated index.json if changed
+        id: commit
+        run: |
+          if [ -n "$(git status --porcelain index.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add index.json
+            git commit -m "chore: regenerate blog index.json [skip ci]"
+            git push origin HEAD:main
+            echo "updated=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "index.json unchanged."
+            echo "updated=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Notify nizarsway.com cache revalidation webhook
+        env:
+          BLOG_REVALIDATE_SECRET: ${{ secrets.BLOG_REVALIDATE_SECRET }}
+          REVALIDATE_URL: ${{ vars.BLOG_REVALIDATE_URL || 'https://nizarsway.com/api/revalidate-blog' }}
+        run: |
+          if [ -z "$BLOG_REVALIDATE_SECRET" ]; then
+            echo "BLOG_REVALIDATE_SECRET is not configured — skipping on-demand revalidation (Cloud Run will pick up changes within 5 minutes via ISR)."
+            exit 0
+          fi
+
+          node - <<'EOF'
+          const crypto = require('node:crypto');
+          const fs = require('node:fs');
+
+          const secret = process.env.BLOG_REVALIDATE_SECRET;
+          const url = process.env.REVALIDATE_URL || 'https://nizarsway.com/api/revalidate-blog';
+          const index = JSON.parse(fs.readFileSync('index.json', 'utf8'));
+          const slugs = Array.isArray(index.posts) ? index.posts.map((p) => p.slug) : [];
+          const body = JSON.stringify({
+            source: 'github-actions',
+            repo: process.env.GITHUB_REPOSITORY,
+            ref: process.env.GITHUB_REF,
+            sha: process.env.GITHUB_SHA,
+            slugs,
+          });
+          const sig = 'sha256=' + crypto.createHmac('sha256', secret).update(body, 'utf8').digest('hex');
+
+          (async () => {
+            const res = await fetch(url, {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'X-Hub-Signature-256': sig,
+                'User-Agent': 'nizarkadri-blog-content-action',
+              },
+              body,
+            });
+            const text = await res.text();
+            console.log(`Revalidate response (${res.status}): ${text}`);
+            if (!res.ok) {
+              process.exit(1);
+            }
+          })().catch((err) => {
+            console.error('Revalidate request failed:', err);
+            process.exit(1);
+          });
+          EOF

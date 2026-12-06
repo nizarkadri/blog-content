@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "blogIndexOgImage": "images/og/blog-index.jpg",
+  "posts": [
+    {
+      "slug": "gemini-ultra-free-96gb-gpu-local-llms",
+      "path": "posts/gemini-ultra-free-96gb-gpu-local-llms.md",
+      "title": "You're Paying for a 96 GB Blackwell GPU Inside Google AI Ultra (And Almost Nobody Uses It)",
+      "excerpt": "Google AI Ultra quietly bundles 1,000–2,000 monthly Colab compute units, 96 GB NVIDIA RTX PRO 6000 Blackwell GPUs, and 20 TB of Drive. Here's the real math—and how to run private, uncensored, and abliterated local LLMs on it for $0 extra.",
+      "date": "2026-12-05T00:00:00.000Z",
+      "tags": [
+        "Google AI Ultra",
+        "Google Colab",
+        "Local LLM",
+        "Uncensored LLM",
+        "GPU",
+        "AI Engineering"
+      ],
+      "coverImage": "images/ultra-gpu-hero.webp",
+      "ogImage": "images/og/gemini-ultra-free-96gb-gpu-local-llms.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 8,
+      "featured": true,
+      "wordCount": 2088
+    },
+    {
+      "slug": "building-ai-agent-workflows-pi",
+      "path": "posts/building-ai-agent-workflows-pi.md",
+      "title": "Building AI Agent Workflows with Pi: Small Models, Sharp Tools",
+      "excerpt": "How I design agent workflows that stay cheap and reliable, deterministic tools, tiny models for routing, and human checkpoints before anything ships.",
+      "date": "2025-10-26T00:00:00.000Z",
+      "tags": [
+        "AI Agents",
+        "Pi",
+        "LLM",
+        "Engineering"
+      ],
+      "ogImage": "images/og/building-ai-agent-workflows-pi.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 8,
+      "featured": true,
+      "wordCount": 769
+    },
+    {
+      "slug": "180b-moe-local-llm-colab-blackwell-speedups",
+      "path": "posts/180b-moe-local-llm-colab-blackwell-speedups.md",
+      "title": "105 Tokens/Sec on a 180B Model: Running Giant Open-Weight LLMs on Colab's 96 GB Blackwell GPU",
+      "excerpt": "Real measured benchmarks from running a 79 GB 180B MoE model at 256K context on Google Colab's RTX PRO 6000—plus two-stage Drive-to-NVMe caching, 5-second cold loads, and surviving peak-hour GPU contention.",
+      "date": "2026-12-04T00:00:00.000Z",
+      "tags": [
+        "Local LLM",
+        "Google Colab",
+        "Blackwell GPU",
+        "llama.cpp",
+        "Benchmarks"
+      ],
+      "coverImage": "images/blackwell-180b-speedups.webp",
+      "ogImage": "images/og/180b-moe-local-llm-colab-blackwell-speedups.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 9,
+      "featured": false,
+      "wordCount": 1819
+    },
+    {
+      "slug": "private-colab-llm-ssh-tailscale-comfyui",
+      "path": "posts/private-colab-llm-ssh-tailscale-comfyui.md",
+      "title": "Zero-Tunnel Private AI: Wire Colab's 96 GB GPU Straight to Localhost (SSH, Tailscale & ComfyUI Bonus)",
+      "excerpt": "Stop piping private code through ngrok. How to bridge Google Colab's 96 GB GPU straight to localhost:8000 over encrypted SSH + Tailscale, connect coding agents, and flip it into a Wan 2.2 video studio.",
+      "date": "2026-12-03T00:00:00.000Z",
+      "tags": [
+        "Local LLM",
+        "Google Colab",
+        "SSH",
+        "Tailscale",
+        "ComfyUI"
+      ],
+      "coverImage": "images/private-ssh-gpu-bridge.webp",
+      "ogImage": "images/og/private-colab-llm-ssh-tailscale-comfyui.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 9,
+      "featured": false,
+      "wordCount": 1541
+    },
+    {
+      "slug": "rag-in-practice-ircc-evgpt",
+      "path": "posts/rag-in-practice-ircc-evgpt.md",
+      "title": "RAG in Practice: IRCC Genie, EV-GPT, and the Retrieval Details That Matter",
+      "excerpt": "Citation grounding, chunking strategy, and evaluation loops, what actually separates a useful RAG assistant from a confident hallucinator, from two production builds.",
+      "date": "2025-06-02T00:00:00.000Z",
+      "tags": [
+        "RAG",
+        "LLM",
+        "Python",
+        "IRCC",
+        "EV-GPT"
+      ],
+      "ogImage": "images/og/rag-in-practice-ircc-evgpt.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 10,
+      "featured": false,
+      "wordCount": 697
+    },
+    {
+      "slug": "flutter-mcp-maestro-testing",
+      "path": "posts/flutter-mcp-maestro-testing.md",
+      "title": "Flutter, MCP, and Maestro: Mobile Testing That Actually Catches Regressions",
+      "excerpt": "How I use MCP tooling and Maestro flows to test Flutter apps end-to-end, deterministic waits, honest assertions, and CI that fails on real bugs instead of flakes.",
+      "date": "2025-03-18T00:00:00.000Z",
+      "tags": [
+        "Flutter",
+        "Maestro",
+        "MCP",
+        "Mobile",
+        "Testing"
+      ],
+      "ogImage": "images/og/flutter-mcp-maestro-testing.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 7,
+      "featured": false,
+      "wordCount": 717
+    }
+  ]
+}
