@@ -61,3 +61,5 @@ Both systems shipped with boring, proven plumbing: ChromaDB for local vector sea
 6. Log retrieval, not just answers — that's where the debugging lives.
 
 RAG doesn't make a model knowledgeable. It makes a model's knowledge *auditable*. In regulated, high-stakes domains like immigration and technical documentation, that auditability is the entire value proposition — and it lives or dies in the retrieval details nobody wants to write about.
+
+If your RAG app reads people's own Google Drive files, read [what to fix before you publish an AI app that uses Google Drive](/blog/is-your-ai-app-ready-to-publish) before you launch.

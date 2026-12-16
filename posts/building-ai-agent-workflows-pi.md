@@ -65,3 +65,5 @@ Each step is small, observable, and resumable. When something fails, you know ex
 Start with one workflow, not a framework. Measure cost per successful task, not just accuracy. Treat every tool as an API you must maintain. And remember: the best agent system I've built isn't the one that needs the agent the least — it's the one where the agent's judgment is spent only on the decisions that genuinely need judgment.
 
 The models will keep getting smarter. The discipline around them — deterministic tools, small models for routing, checkpoints before action — is what turns a demo into something you can actually put in front of users.
+
+Built something with an agent and about to share it? Check [whether your AI app is ready to publish](/blog/is-your-ai-app-ready-to-publish) first, especially if it connects to Google Drive.

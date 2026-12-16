@@ -39,7 +39,27 @@
       "author": "Nizar Kadri",
       "readingTime": 8,
       "featured": true,
-      "wordCount": 769
+      "wordCount": 796
+    },
+    {
+      "slug": "is-your-ai-app-ready-to-publish",
+      "path": "posts/is-your-ai-app-ready-to-publish.md",
+      "title": "Is Your AI App Ready to Publish? You Might Be Missing Something",
+      "excerpt": "Your AI app works on your laptop. Then someone else connects Google Drive and gets Error 403: access_denied. Here's what to fix before you launch.",
+      "date": "2026-12-16T00:00:00.000Z",
+      "tags": [
+        "AI Apps",
+        "Google OAuth",
+        "Google Drive",
+        "Indie Dev",
+        "Launch"
+      ],
+      "coverImage": "images/ai-app-google-error-403.webp",
+      "ogImage": "images/og/is-your-ai-app-ready-to-publish.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 7,
+      "featured": false,
+      "wordCount": 1313
     },
     {
       "slug": "180b-moe-local-llm-colab-blackwell-speedups",
@@ -98,7 +118,7 @@
       "author": "Nizar Kadri",
       "readingTime": 10,
       "featured": false,
-      "wordCount": 697
+      "wordCount": 724
     },
     {
       "slug": "flutter-mcp-maestro-testing",
