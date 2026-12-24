@@ -42,6 +42,26 @@
       "wordCount": 796
     },
     {
+      "slug": "uncensored-models-who-reads-your-prompts",
+      "path": "posts/uncensored-models-who-reads-your-prompts.md",
+      "title": "Uncensored models won’t block you, but whoever hosts them could be reading your prompts",
+      "excerpt": "Uncensored models answer what other models refuse. But if yours runs on a rented GPU or someone’s API, the host could be reading every word. Here’s the catch, and what I’d do about it.",
+      "date": "2026-12-24T00:00:00.000Z",
+      "tags": [
+        "Uncensored LLM",
+        "Privacy",
+        "LLM Security",
+        "GPU",
+        "TEE"
+      ],
+      "coverImage": "images/uncensored-doesnt-mean-private.webp",
+      "ogImage": "images/og/uncensored-models-who-reads-your-prompts.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 12,
+      "featured": false,
+      "wordCount": 2409
+    },
+    {
       "slug": "is-your-ai-app-ready-to-publish",
       "path": "posts/is-your-ai-app-ready-to-publish.md",
       "title": "Is Your AI App Ready to Publish? You Might Be Missing Something",
