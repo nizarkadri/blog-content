@@ -3,6 +3,27 @@
   "blogIndexOgImage": "images/og/blog-index.jpg",
   "posts": [
     {
+      "slug": "claude-desktop-umber-finch-secret-scanner",
+      "path": "posts/claude-desktop-umber-finch-secret-scanner.md",
+      "title": "They Couldn't Catch the Thieves, So They Searched Everyone's House: Inside Claude Desktop's Hidden Scanner",
+      "excerpt": "Anthropic shipped a hidden scanner called Umber Finch in Claude Desktop on Windows and macOS running 153 OS queries. The evidence, GDPR risk, and fallout.",
+      "date": "2026-12-27T20:00:00.000Z",
+      "tags": [
+        "Claude Desktop",
+        "Umber Finch",
+        "Anthropic",
+        "AI Security",
+        "Privacy",
+        "GDPR"
+      ],
+      "coverImage": "images/umber-finch-claude-bot-scan.gif",
+      "ogImage": "images/og/claude-desktop-umber-finch-secret-scanner.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 9,
+      "featured": true,
+      "wordCount": 1955
+    },
+    {
       "slug": "gemini-ultra-free-96gb-gpu-local-llms",
       "path": "posts/gemini-ultra-free-96gb-gpu-local-llms.md",
       "title": "You're Paying for a 96 GB Blackwell GPU Inside Google AI Ultra (And Almost Nobody Uses It)",
@@ -40,6 +61,111 @@
       "readingTime": 8,
       "featured": true,
       "wordCount": 796
+    },
+    {
+      "slug": "inside-umber-finch-wasm-reverse-engineering-teardown",
+      "path": "posts/inside-umber-finch-wasm-reverse-engineering-teardown.md",
+      "title": "Inside Umber Finch: How Claude Desktop Decrypts and Runs Its 153-Query WASM Scanner",
+      "excerpt": "Technical teardown of Claude Desktop 20.3155.1's encrypted Umber Finch module: 4-block AES-256-GCM container, 61.7 KB WASM payload, and 153 Windows queries.",
+      "date": "2026-12-27T19:30:00.000Z",
+      "tags": [
+        "Claude Desktop",
+        "Umber Finch",
+        "Reverse Engineering",
+        "WebAssembly",
+        "AI Security",
+        "Cryptography"
+      ],
+      "coverImage": "images/umber-finch-wasm-teardown-hero.webp",
+      "ogImage": "images/og/inside-umber-finch-wasm-reverse-engineering-teardown.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 10,
+      "featured": false,
+      "wordCount": 2013
+    },
+    {
+      "slug": "glass-house-frontier-ai-blaming-china-encrypted-scanner",
+      "path": "posts/glass-house-frontier-ai-blaming-china-encrypted-scanner.md",
+      "title": "The Glass House of Frontier AI: Blaming China While Shipping an Encrypted Scanner",
+      "excerpt": "Western AI labs spent years warning against Chinese software while Anthropic shipped an encrypted 153-query scanner. The hypocrisy and AI power asymmetry.",
+      "date": "2026-12-27T19:00:00.000Z",
+      "tags": [
+        "Claude Desktop",
+        "Umber Finch",
+        "AI Security",
+        "Anthropic",
+        "Geopolitics",
+        "Privacy"
+      ],
+      "coverImage": "images/umber-finch-glass-house.webp",
+      "ogImage": "images/og/glass-house-frontier-ai-blaming-china-encrypted-scanner.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 9,
+      "featured": false,
+      "wordCount": 1762
+    },
+    {
+      "slug": "anti-abuse-app-engineering-not-endpoint-inspection",
+      "path": "posts/anti-abuse-app-engineering-not-endpoint-inspection.md",
+      "title": "Anti-Abuse Is an App Engineering Problem, Not a License to Inspect Your Users' Machines",
+      "excerpt": "Account farming is real, but turning Claude Desktop into a 153-query OS scanner is bad engineering. Why client probing fails and how server anti-abuse works.",
+      "date": "2026-12-27T18:00:00.000Z",
+      "tags": [
+        "Claude Desktop",
+        "Umber Finch",
+        "Software Engineering",
+        "AI Security",
+        "Anti-Abuse",
+        "Electron"
+      ],
+      "coverImage": "images/umber-finch-anti-abuse-hero.webp",
+      "ogImage": "images/og/anti-abuse-app-engineering-not-endpoint-inspection.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 8,
+      "featured": false,
+      "wordCount": 1486
+    },
+    {
+      "slug": "follow-the-margins-frontier-ai-anti-cheat-companies",
+      "path": "posts/follow-the-margins-frontier-ai-anti-cheat-companies.md",
+      "title": "Follow the Margins: Why Competitive Pressure Is Turning Frontier AI Labs Into Anti-Cheat Companies",
+      "excerpt": "Subsidized plans, cheaper Chinese models, and distillation fears pushed Anthropic into anti-cheat tactics. Follow the margins and avoid the proxy trap.",
+      "date": "2026-12-27T17:00:00.000Z",
+      "tags": [
+        "Claude Desktop",
+        "Umber Finch",
+        "AI Economics",
+        "AI Security",
+        "Anthropic",
+        "Privacy"
+      ],
+      "coverImage": "images/umber-finch-margins-hero.webp",
+      "ogImage": "images/og/follow-the-margins-frontier-ai-anti-cheat-companies.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 8,
+      "featured": false,
+      "wordCount": 1527
+    },
+    {
+      "slug": "what-happened-claude-desktop-umber-finch-turned-off-not-enough",
+      "path": "posts/what-happened-claude-desktop-umber-finch-turned-off-not-enough.md",
+      "title": "What Actually Happened With Claude Desktop's \"Umber Finch\"—and Why \"We Turned Off the Test\" Isn't Enough",
+      "excerpt": "Turning off Umber Finch's remote flag doesn't delete the binary. Why trading browser sandboxes for desktop AI apps is risky in 2027, plus how to harden now.",
+      "date": "2026-12-27T16:00:00.000Z",
+      "tags": [
+        "Claude Desktop",
+        "Umber Finch",
+        "AI Security",
+        "Privacy",
+        "Local LLM",
+        "Electron"
+      ],
+      "coverImage": "images/umber-finch-convenience-security.webp",
+      "ogImage": "images/og/what-happened-claude-desktop-umber-finch-turned-off-not-enough.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 8,
+      "featured": false,
+      "wordCount": 1568
     },
     {
       "slug": "uncensored-models-who-reads-your-prompts",
