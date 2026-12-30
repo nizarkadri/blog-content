@@ -3,6 +3,27 @@
   "blogIndexOgImage": "images/og/blog-index.jpg",
   "posts": [
     {
+      "slug": "google-gemini-4-carbon-hydrogen-christmas-hack",
+      "path": "posts/google-gemini-4-carbon-hydrogen-christmas-hack.md",
+      "title": "The Christmas Heist at Google: Hackers Stole Gemini 4 Carbon and Hydrogen Code. Should You Panic?",
+      "excerpt": "On December 24 and 25, 2026, an attacker used one employee credential to copy code from Gemini 4 Hydrogen and Carbon. Here is what Google confirmed, what it still won't say about model weights, and what it means if you build on Gemini.",
+      "date": "2026-12-29T00:00:00.000Z",
+      "tags": [
+        "Google",
+        "Gemini",
+        "AI Security",
+        "Cybersecurity",
+        "Data Breach",
+        "AI News"
+      ],
+      "coverImage": "images/gemini-heist-hero.webp",
+      "ogImage": "images/og/google-gemini-4-carbon-hydrogen-christmas-hack.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 7,
+      "featured": true,
+      "wordCount": 1577
+    },
+    {
       "slug": "claude-desktop-umber-finch-secret-scanner",
       "path": "posts/claude-desktop-umber-finch-secret-scanner.md",
       "title": "They Couldn't Catch the Thieves, So They Searched Everyone's House: Inside Claude Desktop's Hidden Scanner",
