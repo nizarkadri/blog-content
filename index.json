@@ -3,6 +3,27 @@
   "blogIndexOgImage": "images/og/blog-index.jpg",
   "posts": [
     {
+      "slug": "anthropic-blocked-hackers-google-gemini-breach",
+      "path": "posts/anthropic-blocked-hackers-google-gemini-breach.md",
+      "title": "Hackers Hit Google and Anthropic in the Same Week. Only One Got Robbed.",
+      "excerpt": "A day after Google admitted losing Gemini 4 code, Reuters reported that Anthropic blocked similar break-in attempts. Here is what that claim rests on, what Anthropic has published about its defenses, and why I'm not handing out a trophy yet.",
+      "date": "2026-12-30T18:00:00.000Z",
+      "tags": [
+        "Anthropic",
+        "Google",
+        "Gemini",
+        "AI Security",
+        "Cybersecurity",
+        "AI News"
+      ],
+      "coverImage": "images/anthropic-held-story.gif",
+      "ogImage": "images/og/anthropic-blocked-hackers-google-gemini-breach.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 5,
+      "featured": true,
+      "wordCount": 991
+    },
+    {
       "slug": "google-gemini-4-carbon-hydrogen-christmas-hack",
       "path": "posts/google-gemini-4-carbon-hydrogen-christmas-hack.md",
       "title": "The Christmas Heist at Google: Hackers Stole Gemini 4 Carbon and Hydrogen Code. Should You Panic?",
