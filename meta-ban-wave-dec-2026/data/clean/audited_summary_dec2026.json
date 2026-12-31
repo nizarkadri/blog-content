@@ -1,0 +1,495 @@
+{
+  "generated_at": "2026-12-31T21:05:12.282658+00:00",
+  "totals": {
+    "raw_dec2026_posts_deduped": 5315,
+    "filtered_ban_and_hack_posts": 3943,
+    "policy_ban_posts": 3871,
+    "pure_hack_posts_excluded": 72,
+    "comments_collected": 15672,
+    "unique_policy_ban_post_authors": 2499,
+    "additional_self_banned_commenters": 659,
+    "total_verified_unique_banned_users": 3158
+  },
+  "subreddit_counts": {
+    "InstagramDisabledBans": 1576,
+    "FixMyInstagram": 1175,
+    "Instagram": 365,
+    "facebook": 297,
+    "InstagramSupport": 287,
+    "facebookdisabledme": 66,
+    "MetaLawsuits": 64,
+    "ThreadsApp": 24,
+    "BannedByMetaAI": 16,
+    "FilipinosBannedByMeta": 1
+  },
+  "daily_counts": {
+    "2026-12-01": {
+      "total": 76,
+      "by_subreddit": {
+        "MetaLawsuits": 3,
+        "facebookdisabledme": 2,
+        "Instagram": 12,
+        "facebook": 8,
+        "InstagramDisabledBans": 21,
+        "FixMyInstagram": 16,
+        "InstagramSupport": 14
+      }
+    },
+    "2026-12-02": {
+      "total": 72,
+      "by_subreddit": {
+        "MetaLawsuits": 1,
+        "facebookdisabledme": 1,
+        "Instagram": 11,
+        "facebook": 3,
+        "InstagramDisabledBans": 22,
+        "FixMyInstagram": 25,
+        "InstagramSupport": 8,
+        "ThreadsApp": 1
+      }
+    },
+    "2026-12-03": {
+      "total": 79,
+      "by_subreddit": {
+        "MetaLawsuits": 3,
+        "facebookdisabledme": 1,
+        "Instagram": 14,
+        "facebook": 6,
+        "InstagramDisabledBans": 26,
+        "FixMyInstagram": 21,
+        "InstagramSupport": 8
+      }
+    },
+    "2026-12-04": {
+      "total": 77,
+      "by_subreddit": {
+        "MetaLawsuits": 2,
+        "facebookdisabledme": 2,
+        "Instagram": 7,
+        "facebook": 10,
+        "InstagramDisabledBans": 31,
+        "FixMyInstagram": 16,
+        "InstagramSupport": 9
+      }
+    },
+    "2026-12-05": {
+      "total": 96,
+      "by_subreddit": {
+        "MetaLawsuits": 1,
+        "facebookdisabledme": 5,
+        "Instagram": 11,
+        "facebook": 11,
+        "InstagramDisabledBans": 30,
+        "FixMyInstagram": 24,
+        "InstagramSupport": 13,
+        "ThreadsApp": 1
+      }
+    },
+    "2026-12-06": {
+      "total": 97,
+      "by_subreddit": {
+        "MetaLawsuits": 2,
+        "facebookdisabledme": 4,
+        "Instagram": 12,
+        "facebook": 11,
+        "InstagramDisabledBans": 29,
+        "FixMyInstagram": 25,
+        "InstagramSupport": 14
+      }
+    },
+    "2026-12-07": {
+      "total": 67,
+      "by_subreddit": {
+        "MetaLawsuits": 5,
+        "facebookdisabledme": 3,
+        "Instagram": 3,
+        "facebook": 10,
+        "InstagramDisabledBans": 23,
+        "FixMyInstagram": 18,
+        "InstagramSupport": 5
+      }
+    },
+    "2026-12-08": {
+      "total": 82,
+      "by_subreddit": {
+        "MetaLawsuits": 5,
+        "facebookdisabledme": 1,
+        "Instagram": 10,
+        "facebook": 11,
+        "InstagramDisabledBans": 31,
+        "FixMyInstagram": 18,
+        "InstagramSupport": 5,
+        "ThreadsApp": 1
+      }
+    },
+    "2026-12-09": {
+      "total": 77,
+      "by_subreddit": {
+        "facebookdisabledme": 2,
+        "Instagram": 7,
+        "facebook": 9,
+        "InstagramSupport": 7,
+        "InstagramDisabledBans": 32,
+        "FixMyInstagram": 19,
+        "ThreadsApp": 1
+      }
+    },
+    "2026-12-10": {
+      "total": 103,
+      "by_subreddit": {
+        "MetaLawsuits": 3,
+        "FixMyInstagram": 32,
+        "Instagram": 7,
+        "FilipinosBannedByMeta": 1,
+        "facebook": 9,
+        "InstagramSupport": 13,
+        "InstagramDisabledBans": 38
+      }
+    },
+    "2026-12-11": {
+      "total": 92,
+      "by_subreddit": {
+        "MetaLawsuits": 2,
+        "FixMyInstagram": 30,
+        "Instagram": 12,
+        "facebook": 10,
+        "InstagramSupport": 5,
+        "InstagramDisabledBans": 32,
+        "ThreadsApp": 1
+      }
+    },
+    "2026-12-12": {
+      "total": 111,
+      "by_subreddit": {
+        "MetaLawsuits": 3,
+        "FixMyInstagram": 52,
+        "facebookdisabledme": 1,
+        "Instagram": 10,
+        "facebook": 10,
+        "InstagramSupport": 6,
+        "InstagramDisabledBans": 29
+      }
+    },
+    "2026-12-13": {
+      "total": 120,
+      "by_subreddit": {
+        "MetaLawsuits": 2,
+        "Instagram": 13,
+        "FixMyInstagram": 60,
+        "facebookdisabledme": 2,
+        "facebook": 7,
+        "InstagramSupport": 14,
+        "InstagramDisabledBans": 22
+      }
+    },
+    "2026-12-14": {
+      "total": 141,
+      "by_subreddit": {
+        "Instagram": 23,
+        "FixMyInstagram": 46,
+        "facebookdisabledme": 1,
+        "facebook": 9,
+        "InstagramSupport": 16,
+        "InstagramDisabledBans": 45,
+        "ThreadsApp": 1
+      }
+    },
+    "2026-12-15": {
+      "total": 107,
+      "by_subreddit": {
+        "MetaLawsuits": 1,
+        "Instagram": 6,
+        "FixMyInstagram": 37,
+        "facebookdisabledme": 5,
+        "facebook": 13,
+        "InstagramSupport": 8,
+        "InstagramDisabledBans": 35,
+        "ThreadsApp": 2
+      }
+    },
+    "2026-12-16": {
+      "total": 119,
+      "by_subreddit": {
+        "MetaLawsuits": 5,
+        "Instagram": 10,
+        "FixMyInstagram": 46,
+        "facebookdisabledme": 1,
+        "facebook": 10,
+        "InstagramSupport": 8,
+        "InstagramDisabledBans": 38,
+        "ThreadsApp": 1
+      }
+    },
+    "2026-12-17": {
+      "total": 106,
+      "by_subreddit": {
+        "MetaLawsuits": 3,
+        "Instagram": 12,
+        "FixMyInstagram": 36,
+        "facebookdisabledme": 2,
+        "facebook": 5,
+        "InstagramSupport": 5,
+        "InstagramDisabledBans": 41,
+        "ThreadsApp": 2
+      }
+    },
+    "2026-12-18": {
+      "total": 133,
+      "by_subreddit": {
+        "MetaLawsuits": 2,
+        "Instagram": 20,
+        "FixMyInstagram": 48,
+        "facebookdisabledme": 1,
+        "facebook": 15,
+        "InstagramSupport": 11,
+        "InstagramDisabledBans": 35,
+        "ThreadsApp": 1
+      }
+    },
+    "2026-12-19": {
+      "total": 123,
+      "by_subreddit": {
+        "MetaLawsuits": 1,
+        "Instagram": 15,
+        "FixMyInstagram": 47,
+        "facebookdisabledme": 2,
+        "InstagramDisabledBans": 39,
+        "facebook": 9,
+        "InstagramSupport": 9,
+        "ThreadsApp": 1
+      }
+    },
+    "2026-12-20": {
+      "total": 161,
+      "by_subreddit": {
+        "MetaLawsuits": 1,
+        "Instagram": 11,
+        "FixMyInstagram": 52,
+        "facebookdisabledme": 1,
+        "InstagramDisabledBans": 79,
+        "facebook": 7,
+        "InstagramSupport": 8,
+        "ThreadsApp": 2
+      }
+    },
+    "2026-12-21": {
+      "total": 149,
+      "by_subreddit": {
+        "MetaLawsuits": 4,
+        "Instagram": 11,
+        "FixMyInstagram": 44,
+        "facebookdisabledme": 1,
+        "InstagramDisabledBans": 71,
+        "facebook": 9,
+        "InstagramSupport": 9
+      }
+    },
+    "2026-12-22": {
+      "total": 147,
+      "by_subreddit": {
+        "Instagram": 9,
+        "FixMyInstagram": 42,
+        "facebookdisabledme": 6,
+        "InstagramDisabledBans": 64,
+        "BannedByMetaAI": 2,
+        "facebook": 11,
+        "InstagramSupport": 12,
+        "ThreadsApp": 1
+      }
+    },
+    "2026-12-23": {
+      "total": 149,
+      "by_subreddit": {
+        "MetaLawsuits": 2,
+        "Instagram": 18,
+        "FixMyInstagram": 37,
+        "facebookdisabledme": 2,
+        "InstagramDisabledBans": 75,
+        "BannedByMetaAI": 2,
+        "facebook": 7,
+        "InstagramSupport": 6
+      }
+    },
+    "2026-12-24": {
+      "total": 149,
+      "by_subreddit": {
+        "MetaLawsuits": 3,
+        "Instagram": 12,
+        "FixMyInstagram": 39,
+        "facebookdisabledme": 1,
+        "InstagramDisabledBans": 71,
+        "BannedByMetaAI": 1,
+        "facebook": 10,
+        "InstagramSupport": 10,
+        "ThreadsApp": 2
+      }
+    },
+    "2026-12-25": {
+      "total": 162,
+      "by_subreddit": {
+        "Instagram": 15,
+        "FixMyInstagram": 45,
+        "facebookdisabledme": 2,
+        "InstagramDisabledBans": 80,
+        "facebook": 9,
+        "InstagramSupport": 10,
+        "ThreadsApp": 1
+      }
+    },
+    "2026-12-26": {
+      "total": 151,
+      "by_subreddit": {
+        "InstagramDisabledBans": 79,
+        "MetaLawsuits": 1,
+        "Instagram": 10,
+        "FixMyInstagram": 49,
+        "facebookdisabledme": 2,
+        "facebook": 9,
+        "ThreadsApp": 1
+      }
+    },
+    "2026-12-27": {
+      "total": 180,
+      "by_subreddit": {
+        "InstagramDisabledBans": 80,
+        "MetaLawsuits": 1,
+        "Instagram": 13,
+        "FixMyInstagram": 51,
+        "facebookdisabledme": 3,
+        "BannedByMetaAI": 4,
+        "facebook": 12,
+        "InstagramSupport": 15,
+        "ThreadsApp": 1
+      }
+    },
+    "2026-12-28": {
+      "total": 182,
+      "by_subreddit": {
+        "InstagramDisabledBans": 91,
+        "MetaLawsuits": 1,
+        "Instagram": 13,
+        "FixMyInstagram": 56,
+        "BannedByMetaAI": 2,
+        "facebook": 7,
+        "InstagramSupport": 11,
+        "ThreadsApp": 1
+      }
+    },
+    "2026-12-29": {
+      "total": 229,
+      "by_subreddit": {
+        "InstagramDisabledBans": 115,
+        "MetaLawsuits": 3,
+        "Instagram": 20,
+        "FixMyInstagram": 61,
+        "facebookdisabledme": 1,
+        "BannedByMetaAI": 2,
+        "facebook": 18,
+        "InstagramSupport": 9
+      }
+    },
+    "2026-12-30": {
+      "total": 213,
+      "by_subreddit": {
+        "InstagramDisabledBans": 109,
+        "MetaLawsuits": 3,
+        "Instagram": 11,
+        "FixMyInstagram": 56,
+        "facebookdisabledme": 4,
+        "BannedByMetaAI": 2,
+        "facebook": 15,
+        "InstagramSupport": 11,
+        "ThreadsApp": 2
+      }
+    },
+    "2026-12-31": {
+      "total": 121,
+      "by_subreddit": {
+        "InstagramDisabledBans": 63,
+        "MetaLawsuits": 1,
+        "Instagram": 7,
+        "FixMyInstagram": 27,
+        "facebookdisabledme": 7,
+        "BannedByMetaAI": 1,
+        "facebook": 7,
+        "InstagramSupport": 8
+      }
+    }
+  },
+  "platforms": {
+    "Instagram only": 2902,
+    "Both IG & FB (linked/cascade)": 639,
+    "Facebook only": 286,
+    "Meta (unspecified)": 44
+  },
+  "reasons": {
+    "CSE / CSAM / SOC (Child Safety)": 490,
+    "Community Guidelines / Standards (Generic)": 282,
+    "Impersonation / Fraud / Deception": 102,
+    "Linked Account / Device / IP Cascade": 128,
+    "Account Hacked / Compromised": 181,
+    "Spam / Automation / Third-Party Apps": 117,
+    "Account Integrity / Authenticity": 187,
+    "Drugs / Weapons / Dangerous Orgs": 14,
+    "Meta 'Cybersecurity' Policy Flag": 3
+  },
+  "outcomes": {
+    "Video Selfie / ID Verification": 400,
+    "Instant / Auto-Rejected (Perm Disabled)": 509,
+    "Stuck in Review / Waiting": 346,
+    "Paid Meta Verified Support": 437,
+    "Legal Escalation (Small Claims / AG / LegalShield)": 169,
+    "Regulatory (EU DSA / GDPR / OPC / OAIC / India Grievance)": 124,
+    "Recovered / Reinstated": 648,
+    "Re-banned After Recovery": 106
+  },
+  "locations_disclosed": {
+    "India": 127,
+    "United States": 80,
+    "Other Europe / EU": 50,
+    "Canada": 34,
+    "Australia": 33,
+    "United Kingdom": 26,
+    "Philippines": 18,
+    "Other Latin America": 17,
+    "Mexico": 11,
+    "Middle East (UAE/SA/TR/IL/EG)": 10,
+    "East Asia (JP/KR/TW/HK)": 7,
+    "Pakistan / Bangladesh": 7,
+    "Malaysia": 7,
+    "Singapore": 6,
+    "Brazil": 6,
+    "Nordics (SE/NO/DK/FI)": 5,
+    "Africa (NG/ZA/KE/etc.)": 5,
+    "Netherlands": 5,
+    "France": 5,
+    "Italy": 5,
+    "Germany": 5,
+    "New Zealand": 3,
+    "Indonesia": 3,
+    "Spain": 3,
+    "Ireland": 2,
+    "Poland": 2
+  },
+  "regions_disclosed": {
+    "India": 127,
+    "United States": 80,
+    "Europe / EU (excl. UK)": 80,
+    "Canada": 34,
+    "Southeast Asia": 32,
+    "Latin America": 33,
+    "Australia": 33,
+    "United Kingdom": 26,
+    "Middle East": 10,
+    "East Asia": 7,
+    "Pakistan / Bangladesh": 7,
+    "Africa": 5,
+    "New Zealand": 3
+  },
+  "locations_total_disclosed_users": 413,
+  "gender_disclosed": {
+    "Male": 7,
+    "Female": 1
+  },
+  "gender_total_disclosed_users": 8
+}

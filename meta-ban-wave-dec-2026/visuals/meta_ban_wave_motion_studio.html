@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meta Ban Wave 2026 — Live Motion Graphics Studio</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    :root {
+      --background: #07090f; --card: #0f1320; --border: #232a3d; --card-border: #1a2030;
+      --foreground: #f8fafc; --muted-foreground: #94a3b8; --primary: #38bdf8;
+      --primary-foreground: #ffffff; --error: #ff3b3b; --warning: #fbbf24; --success: #10b981;
+      --chart-1: #ff4d4f; --chart-2: #fbbf24; --chart-3: #38bdf8; --chart-4: #c084fc;
+      --chart-5: #f472b6; --chart-6: #2dd4bf;
+    }
+    body { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-6xl mx-auto px-3 sm:px-6 py-4 space-y-4">
+    <!-- Studio Header -->
+    <header class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[var(--border)]">
+      <div class="space-y-0.5">
+        <div class="flex items-center gap-2">
+          <span class="inline-block w-2.5 h-2.5 rounded-full bg-[var(--error)]" aria-hidden="true"></span>
+          <h1 class="text-base sm:text-xl font-bold tracking-tight">Meta Dec 2026 Ban Wave · Motion Graphics Studio</h1>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)]">
+          5 live 60fps looping GIF-style reels built from 3,871 audited ban posts, 3,158 unique victims &amp; 47 countries. Export any reel as a crisp WebM loop for X, Reels, or your article.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2 text-xs">
+        <div class="inline-flex rounded border border-[var(--border)] bg-[var(--card)] p-0.5" role="group" aria-label="Canvas aspect ratio">
+          <button type="button" data-aspect="16:9" class="asp-btn px-2 py-1 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-mono cursor-pointer">16:9 Wide</button>
+          <button type="button" data-aspect="1:1" class="asp-btn px-2 py-1 rounded text-[var(--muted-foreground)] font-mono cursor-pointer">1:1 X/IG</button>
+          <button type="button" data-aspect="9:16" class="asp-btn px-2 py-1 rounded text-[var(--muted-foreground)] font-mono cursor-pointer">9:16 Reel</button>
+        </div>
+        <button id="recBtn" type="button"
+          class="px-3 py-1.5 rounded font-semibold bg-[var(--error)] text-[var(--primary-foreground)] hover:opacity-90 cursor-pointer">
+          ● Record 12s Clip (.webm)
+        </button>
+      </div>
+    </header>
+
+    <!-- 5 Reel Selector Strip -->
+    <nav aria-label="Choose motion reel" class="grid grid-cols-2 sm:grid-cols-5 gap-2 text-xs">
+      <button type="button" data-reel="deluge" class="reel-tab p-2.5 rounded-lg border-2 border-[var(--error)] bg-[var(--card)] text-left cursor-pointer">
+        <div class="font-mono font-bold text-[var(--error)]">REEL 01</div>
+        <div class="font-bold text-[var(--foreground)] mt-0.5">Ban Deluge Storm</div>
+        <div class="text-[var(--muted-foreground)]">Falling accounts + Dec 29 spike</div>
+      </button>
+      <button type="button" data-reel="race" class="reel-tab p-2.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-left cursor-pointer">
+        <div class="font-mono font-bold text-[var(--warning)]">REEL 02</div>
+        <div class="font-bold text-[var(--foreground)] mt-0.5">Bar Chart Race</div>
+        <div class="text-[var(--muted-foreground)]">Spring rank swaps (Dec 1→31)</div>
+      </button>
+      <button type="button" data-reel="swarm" class="reel-tab p-2.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-left cursor-pointer">
+        <div class="font-mono font-bold text-[var(--primary)]">REEL 03</div>
+        <div class="font-bold text-[var(--foreground)] mt-0.5">Physics Swarm</div>
+        <div class="text-[var(--muted-foreground)]">500 dots morphing 4 acts</div>
+      </button>
+      <button type="button" data-reel="radar" class="reel-tab p-2.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-left cursor-pointer">
+        <div class="font-mono font-bold text-[var(--success)]">REEL 04</div>
+        <div class="font-bold text-[var(--foreground)] mt-0.5">Blackout Radar</div>
+        <div class="text-[var(--muted-foreground)]">47-country shockwave map</div>
+      </button>
+      <button type="button" data-reel="zoom" class="reel-tab p-2.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-left col-span-2 sm:col-span-1 cursor-pointer">
+        <div class="font-mono font-bold text-[var(--error)]">REEL 05</div>
+        <div class="font-bold text-[var(--foreground)] mt-0.5">Iceberg Zoom-Out</div>
+        <div class="text-[var(--muted-foreground)]">3,158 → 3.16M camera pull</div>
+      </button>
+    </nav>
+
+    <!-- Main Broadcast Canvas Stage -->
+    <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-3 sm:p-4 space-y-3">
+      <!-- Sub-controls bar -->
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div id="subControls" class="flex flex-wrap items-center gap-1.5"></div>
+        <div class="flex items-center gap-2">
+          <button id="restartBtn" type="button" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] cursor-pointer">↺ Restart</button>
+          <button id="playPauseBtn" type="button" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] cursor-pointer">Play</button>
+          <button id="speedBtn" type="button" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--background)] font-mono cursor-pointer">1.0×</button>
+          <span id="recStatus" class="font-mono text-[var(--muted-foreground)]">Stopped (Click Play)</span>
+        </div>
+      </div>
+
+      <!-- Responsive centered cinema frame -->
+      <div class="w-full flex justify-center bg-[var(--background)] rounded-lg border border-[var(--card-border)] p-2 overflow-hidden">
+        <canvas id="studioCanvas" class="block rounded max-w-full" aria-label="60fps interactive motion graphics stage"></canvas>
+      </div>
+
+      <!-- Interactive scrubber -->
+      <div class="flex flex-wrap items-center gap-3 text-xs">
+        <label for="scrub" class="font-mono text-[var(--muted-foreground)]">SCRUB:</label>
+        <input id="scrub" type="range" min="0" max="1000" value="0" class="flex-1 min-w-[160px] accent-[var(--error)]" />
+        <span id="scrubLabel" class="font-mono tabular-nums font-bold text-[var(--foreground)]">DEC 01</span>
+      </div>
+    </div>
+
+    <!-- Editorial Caption & Data Provenance -->
+    <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--card)] text-xs text-[var(--muted-foreground)] flex flex-wrap items-center justify-between gap-2">
+      <span>
+        <strong class="text-[var(--foreground)]">Audited Data Source:</strong> Dec 1–31, 2026 · 3,871 Meta policy-ban posts · 15,672 comments · 3,158 verified unique victims · 47 countries (India 127, US 80, EU 80, Canada 34, Australia 33, UK 26) · 40.8% named flags = Child Safety (CSE/SOC).
+      </span>
+      <span class="font-mono">Press Space to Pause · Keys 1–5 to Switch Reels</span>
+    </div>
+  </div>
+
+  <script>
+    // ========= AUDITED DECEMBER 2026 DATA =========
+    const DAYS = ["DEC 01","DEC 02","DEC 03","DEC 04","DEC 05","DEC 06","DEC 07","DEC 08","DEC 09","DEC 10","DEC 11","DEC 12","DEC 13","DEC 14","DEC 15","DEC 16","DEC 17","DEC 18","DEC 19","DEC 20","DEC 21","DEC 22","DEC 23","DEC 24","DEC 25","DEC 26","DEC 27","DEC 28","DEC 29","DEC 30","DEC 31"];
+    const PLAT = [[58,6,11,1],[58,13,1,0],[63,6,8,2],[55,13,8,1],[70,17,9,0],[66,19,10,2],[42,12,11,2],[59,10,10,3],[53,16,8,0],[79,16,7,1],[69,11,11,1],[80,20,10,1],[94,19,7,0],[109,26,6,0],[76,16,14,1],[85,23,7,4],[70,29,5,2],[93,27,13,0],[94,20,8,1],[127,26,8,0],[119,17,10,3],[102,32,12,1],[113,26,8,2],[119,19,9,2],[135,17,10,0],[117,24,9,1],[138,23,14,5],[142,32,6,2],[166,45,15,3],[161,35,14,3],[90,24,7,0]];
+    const TOTALS = PLAT.map(p => p[0] + p[1] + p[2] + p[3]);
+
+    const C_KEYS = ["India","United States","Europe / EU","Canada","Australia","United Kingdom","Philippines","Latin America","Mexico","Middle East","Malaysia","Brazil"];
+    const C_CUM = [[2,2,4,0,1,0,0,3,0,0,0,1],[9,5,9,3,3,1,0,5,1,0,0,1],[22,11,12,6,5,3,1,5,1,0,0,2],[29,17,17,8,5,5,1,7,2,2,0,3],[38,20,20,11,6,5,3,7,3,3,0,3],[43,23,22,13,7,6,5,8,3,3,1,3],[45,29,26,15,9,7,5,9,3,4,2,3],[47,32,28,16,11,8,8,9,3,4,2,3],[50,36,31,16,12,9,8,10,3,6,2,3],[53,37,34,17,12,11,9,11,3,6,2,4],[58,38,35,18,13,11,10,11,3,7,2,4],[60,39,38,19,15,13,10,11,3,7,2,4],[61,42,40,23,16,13,11,12,4,7,2,4],[64,44,41,23,18,15,11,12,6,7,2,4],[67,46,43,24,19,16,11,12,6,7,2,4],[72,54,45,25,20,16,11,15,7,7,3,4],[75,59,45,27,20,19,12,15,9,7,3,4],[80,62,50,27,23,20,13,15,9,8,3,4],[84,65,52,27,25,20,13,15,9,8,3,4],[88,65,56,28,27,21,13,15,9,8,3,4],[91,66,59,30,27,21,13,16,9,8,4,4],[92,69,60,31,27,22,14,16,9,8,5,4],[97,69,63,31,29,23,14,16,9,8,5,4],[103,71,64,31,29,23,14,16,10,9,5,4],[109,71,67,31,30,24,15,16,10,9,5,5],[113,73,69,31,32,24,15,16,10,9,5,5],[116,74,72,32,33,25,16,16,11,9,5,5],[119,74,74,34,33,26,16,16,11,10,6,6],[124,79,76,34,33,26,17,16,11,10,7,6],[126,80,80,34,33,26,17,17,11,10,7,6],[127,80,80,34,33,26,18,17,11,10,7,6]];
+
+    const R_KEYS = ["False CSE / Child Safety","Generic Guidelines","Hacked -> Ban","Account Integrity","Linked / Device Cascade","Spam / Automation","Impersonation / Fraud","Underage Flag"];
+    const R_CUM = [[18,12,2,12,2,0,4,0],[38,25,6,18,7,2,5,3],[64,38,8,28,11,9,8,4],[78,46,10,38,18,14,9,5],[94,64,17,48,24,19,12,6],[107,72,23,52,30,24,13,8],[126,76,31,59,37,25,19,9],[142,83,37,64,39,28,23,10],[159,88,43,67,42,29,26,11],[173,97,55,73,47,30,30,11],[188,105,62,80,54,36,32,14],[194,116,73,86,56,39,33,15],[207,124,87,95,62,45,34,17],[228,137,92,99,67,51,37,20],[238,146,99,102,70,52,41,22],[249,155,107,109,77,57,42,25],[261,161,115,113,82,61,44,25],[275,171,118,120,86,66,51,26],[287,183,126,125,90,69,56,26],[300,193,130,135,93,73,61,26],[310,201,134,139,95,79,62,26],[321,207,139,143,100,81,65,28],[330,216,142,146,105,84,67,28],[345,221,148,147,107,88,69,29],[360,230,152,150,113,91,70,30],[372,236,152,152,115,94,75,31],[389,248,154,156,123,98,79,31],[404,259,158,158,129,101,84,33],[426,267,169,164,132,105,87,35],[443,275,173,170,134,109,90,36],[450,279,174,173,138,111,93,36]];
+
+    // Real geographic hotspots (lon, lat) for dot-matrix radar map
+    const HOTSPOTS = [
+      {name:"INDIA",n:127,lon:78.9,lat:21.5,day:1,tag:"GAC Appeals"},
+      {name:"USA",n:80,lon:-98.5,lat:39.5,day:1,tag:"Small Claims / AG"},
+      {name:"EU / EUROPE",n:80,lon:10.5,lat:50.5,day:1,tag:"DSA / GDPR"},
+      {name:"CANADA",n:34,lon:-106.0,lat:56.0,day:2,tag:"Dec OPC Deal"},
+      {name:"AUSTRALIA",n:33,lon:134.0,lat:-25.5,day:1,tag:"OAIC"},
+      {name:"UK",n:26,lon:-2.5,lat:54.0,day:2,tag:"UK GDPR"},
+      {name:"PHILIPPINES",n:18,lon:122.0,lat:12.8,day:3,tag:"Chain Bans"},
+      {name:"MEXICO",n:11,lon:-102.5,lat:23.6,day:2,tag:"LatAm"},
+      {name:"MALAYSIA",n:7,lon:102.0,lat:4.2,day:6,tag:"SE Asia"},
+      {name:"BRAZIL",n:6,lon:-51.9,lat:-14.2,day:1,tag:"PROCON"},
+      {name:"CHILE",n:6,lon:-71.5,lat:-35.6,day:4,tag:"LatAm"},
+      {name:"ISRAEL",n:6,lon:35.0,lat:31.4,day:4,tag:"Middle East"},
+      {name:"SINGAPORE",n:6,lon:103.8,lat:1.3,day:7,tag:"SE Asia"},
+      {name:"PAKISTAN",n:5,lon:69.3,lat:30.4,day:8,tag:"South Asia"},
+      {name:"ECUADOR",n:4,lon:-78.2,lat:-1.8,day:10,tag:"LatAm"},
+      {name:"ARGENTINA",n:3,lon:-64.0,lat:-38.4,day:11,tag:"LatAm"},
+      {name:"S. KOREA",n:3,lon:127.8,lat:36.5,day:12,tag:"East Asia"},
+      {name:"INDONESIA",n:3,lon:114.0,lat:-2.5,day:14,tag:"SE Asia"},
+      {name:"NEW ZEALAND",n:3,lon:174.0,lat:-41.0,day:15,tag:"Oceania"},
+      {name:"UKRAINE",n:3,lon:31.2,lat:49.0,day:16,tag:"Europe"},
+      {name:"NIGERIA",n:2,lon:8.6,lat:9.1,day:18,tag:"Africa"},
+      {name:"S. AFRICA",n:2,lon:25.0,lat:-29.0,day:19,tag:"Africa"},
+      {name:"EGYPT",n:2,lon:30.8,lat:26.8,day:20,tag:"MENA"},
+      {name:"TAIWAN",n:2,lon:121.0,lat:23.7,day:21,tag:"East Asia"},
+      {name:"UAE",n:1,lon:54.3,lat:24.2,day:24,tag:"MENA"},
+      {name:"TURKEY",n:1,lon:35.2,lat:39.0,day:26,tag:"MENA"}
+    ];
+
+    const CHYRON = "   ●   DEC 09: 'Instagram disabled my deceased Father's account—all his messages hidden' (644↑)   ●   DEC 14 WAVE 2: 'Meta is banning everyone.' (468↑, 311 cmts)   ●   DEC 15: 'Lost 15 years of family photos of people who passed away'   ●   DEC 22: Victims launch r/BannedByMetaAI   ●   DEC 29 PEAK: 229 BAN POSTS IN 24 HOURS (+41% IDB · +31% FMI · +77% r/facebook)   ●   40.8% NAMED FLAGS = FALSE CHILD SAFETY (CSE/SOC)   ●   16.5% LOSE BOTH IG & FB TOGETHER   ";
+
+    // ========= CANVAS & THEME ENGINE =========
+    const canvas = document.getElementById("studioCanvas");
+    const ctx = canvas.getContext("2d");
+    const scrub = document.getElementById("scrub");
+    const scrubLabel = document.getElementById("scrubLabel");
+    const subControls = document.getElementById("subControls");
+
+    let W = 960, H = 540, dpr = 1;
+    let aspect = "16:9";
+    let reel = "deluge";
+    let paused = true;
+    let rafId = null;
+    let speed = 1;
+    let T = {};
+
+    function readTheme() {
+      const cs = getComputedStyle(document.documentElement);
+      const g = (v, fb) => cs.getPropertyValue(v).trim() || fb;
+      const isLight = document.documentElement.classList.contains("light");
+      T = {
+        bg: g("--background", isLight ? "#f8fafc" : "#0b0d12"),
+        card: g("--card", isLight ? "#ffffff" : "#131722"),
+        fg: g("--foreground", isLight ? "#0f172a" : "#f3f4f6"),
+        muted: g("--muted-foreground", isLight ? "#475569" : "#9ca3af"),
+        border: g("--border", isLight ? "#cbd5e1" : "#262c3d"),
+        err: g("--error", "#ef4444"),
+        warn: g("--warning", "#f59e0b"),
+        pri: g("--primary", "#3b82f6"),
+        ok: g("--success", "#10b981"),
+        c1: g("--chart-1", "#ef4444"),
+        c2: g("--chart-2", "#f59e0b"),
+        c3: g("--chart-3", "#3b82f6"),
+        c4: g("--chart-4", "#a855f7"),
+        c5: g("--chart-5", "#ec4899"),
+        c6: g("--chart-6", "#14b8a6"),
+        isLight
+      };
+    }
+
+    function sizeCanvas() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const parentW = Math.max(300, canvas.parentElement.clientWidth - 16);
+      if (aspect === "16:9") {
+        W = Math.min(parentW, 960);
+        H = Math.round(W * 9 / 16);
+      } else if (aspect === "1:1") {
+        W = Math.min(parentW, 560);
+        H = W;
+      } else {
+        W = Math.min(parentW, 360);
+        H = Math.round(W * 16 / 9);
+      }
+      canvas.style.width = W + "px";
+      canvas.style.height = H + "px";
+      canvas.width = Math.round(W * dpr);
+      canvas.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      buildWorldDotGrid();
+    }
+
+    // ========= REEL STATES =========
+    let progress = 0.94; // 0..1 normalized loop progress for current reel (static Dec 29 peak snapshot)
+    let delugeDrops = [], delugeSparks = [], chyronX = 0;
+    let raceMode = "countries"; // "countries" | "reasons"
+    let racePosC = C_KEYS.map((_, i) => i);
+    let racePosR = R_KEYS.map((_, i) => i);
+
+    // Physics Swarm (500 physical dots)
+    const SWARM_N = 500;
+    let swarmAuto = true, swarmForcedAct = -1;
+    const swarmDots = Array.from({ length: SWARM_N }, (_, i) => {
+      const plat = i < 375 ? 0 : (i < 458 ? 1 : 2); // 75% IG, 16.6% Both, 8.4% FB
+      const reason = i < 204 ? 0 : (i < 330 ? 1 : (i < 409 ? 2 : (i < 471 ? 3 : 4))); // CSE 40.8%, Gen 25.3%, Int/Hack 15.8%, Cascade 12.5%, Other
+      // Gauntlet fate: 0=Auto-Reject(130), 1=Paid Meta Verified(110), 2=Legal/Reg(75), 3=Recovered(135), 4=Re-Banned Boomerang(50)
+      const fate = i < 130 ? 0 : (i < 240 ? 1 : (i < 315 ? 2 : (i < 450 ? 3 : 4)));
+      return { x: 400 + (Math.random()-0.5)*120, y: 240 + (Math.random()-0.5)*120, vx: 0, vy: 0, plat, reason, fate, r: 2.6 + (i % 3) * 0.65 };
+    });
+
+    // Procedural Dot-Matrix World Continents (in lon/lat polygons -> crisp dotted map!)
+    const LAND_POLYS = [
+      // North America
+      [[-168,66],[-140,70],[-105,68],[-80,62],[-55,50],[-67,44],[-80,26],[-88,21],[-97,18],[-106,20],[-117,32],[-125,48],[-138,58],[-162,56]],
+      // Greenland
+      [[-52,60],[-20,70],[-22,82],[-55,80]],
+      // South America
+      [[-80,10],[-62,10],[-35,-6],[-38,-22],[-54,-35],[-68,-55],[-74,-46],[-72,-18],[-81,-4]],
+      // Europe
+      [[-10,36],[-9,43],[0,49],[8,54],[5,61],[20,70],[38,66],[42,50],[30,45],[22,37],[14,40],[4,43]],
+      // UK/Ireland
+      [[-10,51],[-6,58],[2,52],[-5,50]],
+      // Africa
+      [[-17,15],[-6,36],[10,37],[33,31],[43,12],[51,11],[40,-12],[32,-26],[20,-35],[12,-18],[8,4],[-8,5]],
+      // Asia
+      [[35,42],[44,68],[105,74],[170,66],[162,54],[140,48],[130,36],[122,30],[114,22],[106,10],[100,2],[96,16],[88,22],[78,8],[68,24],[58,24],[48,30],[36,36]],
+      // Japan / PH / Indonesia rough islands
+      [[130,31],[142,44],[145,42],[134,30]],
+      [[118,6],[126,18],[127,12],[120,5]],
+      [[96,5],[126,-8],[128,-2],[100,2]],
+      // Australia & NZ
+      [[114,-22],[130,-12],[144,-12],[154,-26],[148,-38],[136,-35],[115,-34]],
+      [[167,-46],[178,-37],[176,-42],[168,-47]]
+    ];
+    let worldDots = [];
+    let radarRings = [];
+
+    function pointInPoly(lon, lat, poly) {
+      let inside = false;
+      for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+        const xi = poly[i][0], yi = poly[i][1], xj = poly[j][0], yj = poly[j][1];
+        const inter = ((yi > lat) !== (yj > lat)) && (lon < ((xj - xi) * (lat - yi)) / (yj - yi + 1e-9) + xi);
+        if (inter) inside = !inside;
+      }
+      return inside;
+    }
+
+    function proj(lon, lat) {
+      const padX = W * 0.04, padTop = H * 0.16, padBot = H * 0.16;
+      const mapW = W - padX * 2, mapH = H - padTop - padBot;
+      const x = padX + ((lon + 180) / 360) * mapW;
+      const y = padTop + ((82 - lat) / 142) * mapH;
+      return [x, y];
+    }
+
+    function buildWorldDotGrid() {
+      worldDots = [];
+      const stepLon = W < 450 ? 6 : 4.2;
+      const stepLat = W < 450 ? 6 : 4.2;
+      for (let lon = -175; lon <= 178; lon += stepLon) {
+        for (let lat = -56; lat <= 80; lat += stepLat) {
+          if (LAND_POLYS.some(poly => pointInPoly(lon, lat, poly))) {
+            worldDots.push(proj(lon, lat));
+          }
+        }
+      }
+    }
+
+    // ========= SUB-CONTROLS PER REEL =========
+    function renderSubControls() {
+      if (reel === "race") {
+        subControls.innerHTML = `
+          <span class="font-mono text-[var(--muted-foreground)]">RACE:</span>
+          <button type="button" data-rm="countries" class="rm-btn px-2.5 py-1 rounded ${raceMode==='countries'?'bg-[var(--error)] text-[var(--primary-foreground)] font-semibold':'border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]'} cursor-pointer">Top 12 Countries (India→127)</button>
+          <button type="button" data-rm="reasons" class="rm-btn px-2.5 py-1 rounded ${raceMode==='reasons'?'bg-[var(--error)] text-[var(--primary-foreground)] font-semibold':'border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]'} cursor-pointer">Ban Reasons (False CSE→450)</button>
+        `;
+        subControls.querySelectorAll(".rm-btn").forEach(b => b.addEventListener("click", () => {
+          raceMode = b.dataset.rm; progress = 0; renderSubControls();
+        }));
+      } else if (reel === "swarm") {
+        const acts = ["Auto-Loop All 4 Acts", "1. All 3,158", "2. IG/FB Domino", "3. False CSE 40.8%", "4. Appeal Gauntlet"];
+        subControls.innerHTML = acts.map((lbl, idx) => {
+          const val = idx - 1;
+          const active = (swarmAuto && val === -1) || (!swarmAuto && swarmForcedAct === val);
+          return `<button type="button" data-act="${val}" class="act-btn px-2 py-1 rounded ${active?'bg-[var(--error)] text-[var(--primary-foreground)] font-semibold':'border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]'} cursor-pointer">${lbl}</button>`;
+        }).join("");
+        subControls.querySelectorAll(".act-btn").forEach(b => b.addEventListener("click", () => {
+          const v = Number(b.dataset.act);
+          if (v === -1) { swarmAuto = true; swarmForcedAct = -1; } else { swarmAuto = false; swarmForcedAct = v; }
+          renderSubControls();
+        }));
+      } else if (reel === "deluge") {
+        subControls.innerHTML = `<span class="font-mono text-[var(--error)] font-bold">LIVE PARTICLE ENGINE</span><span class="text-[var(--muted-foreground)]">· Glowing streaks = real daily volume (76 → 229 posts/day)</span>`;
+      } else if (reel === "radar") {
+        subControls.innerHTML = `<span class="font-mono text-[var(--success)] font-bold">WAR-ROOM RADAR</span><span class="text-[var(--muted-foreground)]">· 47 countries pulsing on exact report dates</span>`;
+      } else {
+        subControls.innerHTML = `<span class="font-mono text-[var(--warning)] font-bold">EXPONENTIAL CAMERA PULL</span><span class="text-[var(--muted-foreground)]">· 1 pixel = 1 account · 3,158 floor → 3.16M scenario</span>`;
+      }
+    }
+
+    // ========= REEL 1: BAN DELUGE PARTICLE STORM =========
+    function renderDeluge(dt) {
+      if (!paused) progress = (progress + dt * 0.085 * speed) % 1.08;
+      const clamped = Math.min(1, progress);
+      const dIdx = Math.min(30, Math.floor(clamped * 30.99));
+      const dayVal = TOTALS[dIdx];
+      const isPeak = dIdx >= 27 && dIdx <= 29;
+      const isMid = dIdx >= 12 && dIdx <= 14;
+      scrub.value = Math.round(clamped * 1000);
+      scrubLabel.textContent = `${DAYS[dIdx]} · ${dayVal} posts/day`;
+
+      ctx.fillStyle = T.bg;
+      ctx.fillRect(0, 0, W, H);
+
+      // Subtle scan grid
+      ctx.strokeStyle = T.border;
+      ctx.globalAlpha = 0.28;
+      ctx.lineWidth = 1;
+      for (let gx = 0; gx < W; gx += 48) { ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, H); ctx.stroke(); }
+      for (let gy = 0; gy < H; gy += 48) { ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(W, gy); ctx.stroke(); }
+      ctx.globalAlpha = 1;
+
+      if (isPeak) {
+        const g = ctx.createRadialGradient(W/2, H/2, W*0.14, W/2, H/2, W*0.62);
+        g.addColorStop(0, "transparent");
+        g.addColorStop(1, "rgba(239,68,68,0.28)");
+        ctx.fillStyle = g;
+        ctx.fillRect(0, 0, W, H);
+      }
+
+      // Spawn falling account streaks
+      if (!paused) {
+        const spawn = Math.ceil((dayVal / 36) * speed);
+        const pr = PLAT[dIdx];
+        for (let s = 0; s < spawn; s++) {
+          const r = Math.random() * dayVal;
+          const col = r < pr[0] ? T.err : (r < pr[0] + pr[1] ? T.c4 : T.pri);
+          delugeDrops.push({
+            x: 24 + Math.random() * (W - 48), y: -12,
+            vy: 170 + Math.random() * 190 + (isPeak ? 120 : 0),
+            len: 14 + Math.random() * 18, col
+          });
+        }
+      }
+
+      const floorY = H - 38;
+      const chartH = H * 0.40;
+      const bw = (W - 44) / 31;
+      let cum = 0;
+
+      // Daily stacked energy bars
+      for (let i = 0; i <= dIdx; i++) {
+        cum += TOTALS[i];
+        const x = 22 + i * bw;
+        const p = PLAT[i];
+        let yCur = floorY;
+        const segs = [[p[0], i>=27&&i<=29?T.err:T.c1], [p[1], T.c4], [p[2]+p[3], T.pri]];
+        segs.forEach(([v, col]) => {
+          const sh = (v / 245) * chartH;
+          ctx.fillStyle = col;
+          ctx.globalAlpha = i === dIdx ? 0.96 : 0.62;
+          ctx.fillRect(x + 1.5, yCur - sh, Math.max(4, bw - 3), sh);
+          yCur -= sh;
+        });
+      }
+      ctx.globalAlpha = 1;
+
+      // Seismograph neon line
+      ctx.beginPath();
+      for (let i = 0; i <= dIdx; i++) {
+        const x = 22 + i * bw + bw / 2;
+        const y = floorY - (TOTALS[i] / 245) * chartH;
+        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      }
+      ctx.strokeStyle = isPeak ? T.err : T.warn;
+      ctx.lineWidth = 3;
+      ctx.stroke();
+
+      // Peak callout tags
+      if (dIdx >= 13) {
+        const x14 = 22 + 13 * bw + bw/2, y14 = floorY - (141 / 245) * chartH;
+        ctx.fillStyle = T.warn; ctx.font = "700 12px ui-monospace, monospace"; ctx.textAlign = "center";
+        ctx.fillText("WAVE 2 · 141", x14, y14 - 10);
+      }
+      if (dIdx >= 28) {
+        const x29 = 22 + 28 * bw + bw/2, y29 = floorY - (229 / 245) * chartH;
+        ctx.fillStyle = T.err; ctx.font = "800 13px ui-monospace, monospace"; ctx.textAlign = "center";
+        ctx.fillText("DEC 29 PEAK · 229", Math.min(W - 72, x29), y29 - 12);
+      }
+      ctx.textAlign = "left";
+
+      // Animate drops & impact sparks
+      for (let i = delugeDrops.length - 1; i >= 0; i--) {
+        const d = delugeDrops[i];
+        if (!paused) d.y += d.vy * dt;
+        const ci = Math.min(30, Math.max(0, Math.floor((d.x - 22) / bw)));
+        const hitY = ci <= dIdx ? floorY - (TOTALS[ci] / 245) * chartH : floorY;
+        ctx.strokeStyle = d.col; ctx.lineWidth = 2.2;
+        ctx.beginPath(); ctx.moveTo(d.x, d.y - d.len); ctx.lineTo(d.x, d.y); ctx.stroke();
+        if (d.y >= hitY) {
+          for (let k = 0; k < 4; k++) {
+            delugeSparks.push({ x: d.x, y: hitY, vx: (Math.random()-0.5)*130, vy: -35 - Math.random()*75, life: 0.4, col: d.col });
+          }
+          delugeDrops.splice(i, 1);
+        }
+      }
+      for (let i = delugeSparks.length - 1; i >= 0; i--) {
+        const s = delugeSparks[i];
+        if (!paused) { s.x += s.vx * dt; s.y += s.vy * dt; s.vy += 220 * dt; s.life -= dt; }
+        if (s.life <= 0) { delugeSparks.splice(i, 1); continue; }
+        ctx.globalAlpha = Math.max(0, s.life * 2.2);
+        ctx.fillStyle = s.col;
+        ctx.fillRect(s.x, s.y, 3, 3);
+      }
+      ctx.globalAlpha = 1;
+
+      // Giant Broadcast HUD
+      const bigFont = W < 440 ? 34 : 52;
+      ctx.fillStyle = isPeak ? T.err : T.warn;
+      ctx.font = "800 13px ui-monospace, monospace";
+      ctx.fillText(isPeak ? "▲ RED ALERT · SYNCHRONIZED DEC 29 MELTDOWN (+77% FB · +41% IDB)" : (isMid ? "▲ WAVE 2 · MID-DECEMBER SURGE" : "● LIVE DECEMBER 2026 META BAN STREAM"), 22, 32);
+
+      ctx.fillStyle = T.fg;
+      ctx.font = `900 ${bigFont}px ui-monospace, monospace`;
+      ctx.fillText(cum.toLocaleString(), 22, 36 + bigFont);
+      ctx.fillStyle = T.muted;
+      ctx.font = "700 12px ui-monospace, monospace";
+      ctx.fillText(`BAN POSTS  ·  ~${Math.round(cum * 3158 / 3871).toLocaleString()} UNIQUE VERIFIED VICTIMS`, 22, 56 + bigFont);
+
+      // Right Giant Date Stamp
+      ctx.textAlign = "right";
+      ctx.fillStyle = isPeak ? T.err : T.fg;
+      ctx.font = `900 ${W < 440 ? 28 : 42}px ui-monospace, monospace`;
+      ctx.fillText(DAYS[dIdx], W - 22, 36 + (W < 440 ? 28 : 42));
+      ctx.fillStyle = isPeak ? T.err : T.warn;
+      ctx.font = "700 14px ui-monospace, monospace";
+      ctx.fillText(`${dayVal} REPORTS / 24H`, W - 22, 58 + (W < 440 ? 28 : 42));
+      ctx.textAlign = "left";
+
+      // Legend
+      const legY = 78 + bigFont;
+      const leg = [["Instagram Only (75.0%)", T.err], ["IG+FB Linked Cascade (16.5%)", T.c4], ["Facebook Only (7.4%)", T.pri]];
+      let lx = 22;
+      ctx.font = "600 12px ui-sans-serif, system-ui, sans-serif";
+      leg.forEach(([lbl, col]) => {
+        if (lx + 160 > W) return;
+        ctx.fillStyle = col; ctx.fillRect(lx, legY - 9, 10, 10);
+        ctx.fillStyle = T.muted; ctx.fillText(lbl, lx + 14, legY);
+        lx += ctx.measureText(lbl).width + 28;
+      });
+
+      // Bottom News Chyron Ticker
+      ctx.fillStyle = T.card;
+      ctx.fillRect(0, H - 30, W, 30);
+      ctx.strokeStyle = T.border; ctx.beginPath(); ctx.moveTo(0, H - 30); ctx.lineTo(W, H - 30); ctx.stroke();
+      ctx.fillStyle = T.fg;
+      ctx.font = "600 12px ui-monospace, monospace";
+      const tw = ctx.measureText(CHYRON).width;
+      if (!paused) chyronX = (chyronX - 88 * dt * speed) % tw;
+      ctx.fillText(CHYRON, chyronX, H - 11);
+      ctx.fillText(CHYRON, chyronX + tw, H - 11);
+    }
+
+    // ========= REEL 2: SPRING-PHYSICS BAR CHART RACE =========
+    function renderRace(dt) {
+      if (!paused) progress = (progress + dt * 0.08 * speed) % 1.12;
+      const clamped = Math.min(1, progress);
+      const fDay = clamped * 30;
+      const i0 = Math.floor(fDay), i1 = Math.min(30, i0 + 1), frac = fDay - i0;
+      scrub.value = Math.round(clamped * 1000);
+      scrubLabel.textContent = `${DAYS[i0]} · ${raceMode === "countries" ? "Countries Race" : "Ban Reasons Race"}`;
+
+      ctx.fillStyle = T.bg;
+      ctx.fillRect(0, 0, W, H);
+
+      const keys = raceMode === "countries" ? C_KEYS : R_KEYS;
+      const data = raceMode === "countries" ? C_CUM : R_CUM;
+      const posArr = raceMode === "countries" ? racePosC : racePosR;
+      const maxVisible = Math.min(keys.length, H < 420 ? 8 : (raceMode === "countries" ? 10 : 8));
+
+      const vals = keys.map((k, idx) => ({
+        idx, name: k,
+        val: data[i0][idx] + (data[i1][idx] - data[i0][idx]) * frac
+      }));
+      const ranked = [...vals].sort((a, b) => b.val - a.val);
+      const maxVal = Math.max(25, ranked[0].val * 1.18);
+
+      ranked.forEach((it, rk) => {
+        posArr[it.idx] += (rk - posArr[it.idx]) * Math.min(1, dt * 11);
+      });
+
+      // Header
+      ctx.fillStyle = T.err;
+      ctx.font = "800 13px ui-monospace, monospace";
+      ctx.fillText(raceMode === "countries" ? "LIVE BAR CHART RACE · GLOBAL FALLOUT BY COUNTRY" : "LIVE BAR CHART RACE · WHAT META'S AI ACCUSED USERS OF", 22, 30);
+      ctx.fillStyle = T.muted;
+      ctx.font = "600 12px ui-sans-serif, system-ui, sans-serif";
+      ctx.fillText(raceMode === "countries" ? "Watch India pull away while Europe catches the US (80–80) & Canada edges Australia (34–33)" : "Watch False CSE / Child Safety (450) rocket past every other policy flag while Integrity & Hacked duel", 22, 49);
+
+      const padL = W < 480 ? 132 : 196;
+      const padR = 72;
+      const topY = 70;
+      const availH = H - topY - 36;
+      const rowH = availH / maxVisible;
+      const barH = Math.max(16, Math.min(30, rowH * 0.68));
+      const palette = [T.err, T.pri, T.warn, T.c4, T.ok, T.c5, T.c6, T.c2, T.c3, T.muted, T.pri, T.ok];
+
+      // Dynamic vertical grid ticks
+      const gridStep = maxVal > 300 ? 100 : (maxVal > 100 ? 50 : 20);
+      for (let g = gridStep; g < maxVal; g += gridStep) {
+        const gx = padL + ((W - padL - padR) * g) / maxVal;
+        ctx.strokeStyle = T.border; ctx.globalAlpha = 0.4; ctx.lineWidth = 1;
+        ctx.beginPath(); ctx.moveTo(gx, topY - 6); ctx.lineTo(gx, H - 28); ctx.stroke();
+        ctx.globalAlpha = 1; ctx.fillStyle = T.muted; ctx.font = "600 12px ui-monospace, monospace";
+        ctx.textAlign = "center"; ctx.fillText(g.toString(), gx, topY - 10);
+      }
+
+      vals.forEach(item => {
+        const slot = posArr[item.idx];
+        if (slot > maxVisible - 0.35) return;
+        const y = topY + slot * rowH;
+        const bw = Math.max(4, ((W - padL - padR) * item.val) / maxVal);
+        const col = palette[item.idx % palette.length];
+
+        // Label
+        ctx.textAlign = "right";
+        ctx.fillStyle = item.idx === 0 ? T.err : T.fg;
+        ctx.font = item.idx === 0 ? "700 13px ui-sans-serif, system-ui, sans-serif" : "600 12px ui-sans-serif, system-ui, sans-serif";
+        ctx.fillText(item.name, padL - 12, y + barH * 0.72);
+
+        // Glowing bar
+        ctx.fillStyle = col;
+        ctx.globalAlpha = item.idx === 0 ? 0.96 : 0.84;
+        ctx.beginPath();
+        ctx.roundRect(padL, y + 2, bw, barH, 4);
+        ctx.fill();
+
+        // Bright leading edge flare
+        ctx.fillStyle = "#ffffff";
+        ctx.globalAlpha = 0.35;
+        ctx.fillRect(padL + Math.max(0, bw - 4), y + 2, 4, barH);
+        ctx.globalAlpha = 1;
+
+        // Value readout
+        ctx.textAlign = "left";
+        ctx.fillStyle = T.fg;
+        ctx.font = "800 13px ui-monospace, monospace";
+        ctx.fillText(Math.round(item.val).toString(), padL + bw + 10, y + barH * 0.72);
+      });
+
+      // Giant Watermark Date & Total Bottom-Right
+      ctx.textAlign = "right";
+      ctx.fillStyle = T.err;
+      ctx.globalAlpha = 0.9;
+      ctx.font = `900 ${W < 460 ? 36 : 58}px ui-monospace, monospace`;
+      ctx.fillText(DAYS[i0], W - 24, H - 54);
+      ctx.globalAlpha = 1;
+      ctx.fillStyle = T.muted;
+      ctx.font = "700 13px ui-monospace, monospace";
+      const subLbl = raceMode === "countries" ? `DISCLOSED USERS: ${Math.round(414 * (clamped * 0.85 + 0.15))} · 47 COUNTRIES` : `NAMED BAN REASONS: n=1,102 UNIQUE USERS`;
+      ctx.fillText(subLbl, W - 24, H - 28);
+      ctx.textAlign = "left";
+    }
+
+    // ========= REEL 3: 500-PARTICLE PHYSICS BEESWARM MORPH =========
+    function renderSwarm(dt) {
+      if (!paused && swarmAuto) progress = (progress + dt * 0.055 * speed) % 1;
+      const act = swarmAuto ? Math.min(3, Math.floor(progress * 4)) : swarmForcedAct;
+      scrub.value = Math.round(progress * 1000);
+      const actNames = ["ACT 1: ALL 3,158 VICTIMS", "ACT 2: IG→FB DOMINO", "ACT 3: FALSE CSE 40.8%", "ACT 4: APPEAL GAUNTLET"];
+      scrubLabel.textContent = actNames[act];
+
+      ctx.fillStyle = T.bg;
+      ctx.fillRect(0, 0, W, H);
+
+      const headlines = [
+        ["ACT 1 / 4 · 3,158 VERIFIED VICTIMS IN 31 DAYS", "Each glowing particle ≈ 6 real Redditors locked out of Meta in December 2026"],
+        ["ACT 2 / 4 · THE ACCOUNTS CENTER DOMINO SPLIT", "75.0% Instagram Only  ·  16.5% BOTH IG & FB Wiped Together  ·  7.4% Facebook Only"],
+        ["ACT 3 / 4 · THE FALSE ACCUSATION CONSTELLATION", "40.8% of named bans hit with Child Safety (CSE/SOC)—dwarfing every other category"],
+        ["ACT 4 / 4 · THE KAFKAESQUE APPEAL GAUNTLET", "Auto-Rejected Bots → Pay Meta Verified → Small Claims/Regulators → 106 Re-Banned Boomerang"]
+      ];
+      ctx.fillStyle = T.err;
+      ctx.font = "800 13px ui-monospace, monospace";
+      ctx.fillText(headlines[act][0], 22, 30);
+      ctx.fillStyle = T.muted;
+      ctx.font = "600 12px ui-sans-serif, system-ui, sans-serif";
+      ctx.fillText(headlines[act][1], 22, 50);
+
+      const cy = H * 0.54;
+      const timeSec = performance.now() * 0.001;
+      const isNarrow = W < 500;
+
+      // Define cluster hubs per act
+      let hubs = [];
+      if (act === 0) {
+        hubs = [{x: W*0.5, y: cy, r: Math.min(W,H)*0.24, col: T.err, lbl: "3,158 UNIQUE VICTIMS"}];
+      } else if (act === 1) {
+        hubs = isNarrow
+          ? [{x:W*0.5,y:H*0.32,r:62,col:T.err,lbl:"Instagram Only (75.0%)"},{x:W*0.32,y:H*0.68,r:34,col:T.c4,lbl:"BOTH IG+FB (16.5%)"},{x:W*0.72,y:H*0.68,r:24,col:T.pri,lbl:"FB Only (7.4%)"}]
+          : [{x:W*0.26,y:cy,r:92,col:T.err,lbl:"Instagram Only · 75.0%"},{x:W*0.62,y:cy,r:48,col:T.c4,lbl:"BOTH IG+FB · 16.5%"},{x:W*0.85,y:cy,r:32,col:T.pri,lbl:"FB Only · 7.4%"}];
+      } else if (act === 2) {
+        hubs = isNarrow
+          ? [{x:W*0.5,y:H*0.30,r:54,col:T.err,lbl:"FALSE CSE · 40.8%"},{x:W*0.28,y:H*0.58,r:36,col:T.warn,lbl:"Generic 25.3%"},{x:W*0.74,y:H*0.58,r:30,col:T.pri,lbl:"Integrity/Hack 15.8%"},{x:W*0.32,y:H*0.80,r:24,col:T.c4,lbl:"Cascade 12.5%"},{x:W*0.72,y:H*0.80,r:20,col:T.c6,lbl:"Spam/Other"}]
+          : [{x:W*0.18,y:cy,r:76,col:T.err,lbl:"FALSE CSE · 40.8%"},{x:W*0.43,y:cy,r:56,col:T.warn,lbl:"Generic · 25.3%"},{x:W*0.63,y:cy,r:44,col:T.pri,lbl:"Integrity/Hack · 15.8%"},{x:W*0.80,y:cy,r:36,col:T.c4,lbl:"Cascade · 12.5%"},{x:W*0.92,y:cy,r:26,col:T.c6,lbl:"Other"}];
+      } else {
+        hubs = isNarrow
+          ? [{x:W*0.28,y:H*0.32,r:34,col:T.err,lbl:"Auto-Reject (509)"},{x:W*0.72,y:H*0.32,r:32,col:T.warn,lbl:"Paid Verified (437)"},{x:W*0.28,y:H*0.58,r:26,col:T.pri,lbl:"Sued/Reg (293)"},{x:W*0.72,y:H*0.58,r:36,col:T.ok,lbl:"Recovered (648)"},{x:W*0.5,y:H*0.82,r:24,col:T.err,lbl:"Re-Banned! (106)"}]
+          : [{x:W*0.13,y:cy,r:44,col:T.err,lbl:"Auto-Reject (509)"},{x:W*0.32,y:cy,r:40,col:T.warn,lbl:"Paid Verified (437)"},{x:W*0.50,y:cy,r:32,col:T.pri,lbl:"Legal/Reg (293)"},{x:W*0.69,y:cy,r:48,col:T.ok,lbl:"Recovered (648)"},{x:W*0.88,y:cy,r:30,col:T.err,lbl:"Re-Banned! (106)"}];
+      }
+
+      // Draw subtle halo rings around hubs
+      hubs.forEach(h => {
+        ctx.strokeStyle = h.col;
+        ctx.globalAlpha = 0.22;
+        ctx.lineWidth = 1.5;
+        ctx.beginPath(); ctx.arc(h.x, h.y, h.r + 10, 0, Math.PI * 2); ctx.stroke();
+        ctx.globalAlpha = 1;
+      });
+
+      // Boomerang arc in Act 4 showing Re-Banned snapping back from Recovered!
+      if (act === 3 && !isNarrow) {
+        const hRec = hubs[3], hReb = hubs[4];
+        ctx.strokeStyle = T.err; ctx.lineWidth = 2; ctx.setLineDash([5, 4]);
+        ctx.beginPath();
+        ctx.moveTo(hRec.x, hRec.y - hRec.r - 12);
+        ctx.quadraticCurveTo((hRec.x + hReb.x)/2, hRec.y - 105, hReb.x, hReb.y - hReb.r - 12);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.fillStyle = T.err; ctx.font = "700 12px ui-monospace, monospace"; ctx.textAlign = "center";
+        ctx.fillText("BOOMERANG RE-BAN", (hRec.x + hReb.x)/2, hRec.y - 78);
+      }
+
+      // Update & draw 500 physical dots
+      for (let i = 0; i < SWARM_N; i++) {
+        const d = swarmDots[i];
+        const hubIdx = act === 0 ? 0 : (act === 1 ? d.plat : (act === 2 ? d.reason : d.fate));
+        const h = hubs[Math.min(hubs.length - 1, hubIdx)];
+        const ang = i * 2.39996 + timeSec * (act === 0 ? 0.35 : 0.15);
+        const rad = Math.sqrt(((i * 37) % 100) / 100) * h.r;
+        const tx = h.x + Math.cos(ang) * rad;
+        const ty = h.y + Math.sin(ang) * rad;
+        if (!paused) {
+          d.vx = (d.vx + (tx - d.x) * 8.5 * dt) * 0.84;
+          d.vy = (d.vy + (ty - d.y) * 8.5 * dt) * 0.84;
+          d.x += d.vx * dt * 14;
+          d.y += d.vy * dt * 14;
+        }
+        ctx.fillStyle = h.col;
+        ctx.globalAlpha = 0.88;
+        ctx.beginPath(); ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+
+      // Hub labels
+      ctx.textAlign = "center";
+      ctx.font = "800 12px ui-monospace, monospace";
+      hubs.forEach(h => {
+        ctx.fillStyle = h.col;
+        ctx.fillText(h.lbl, h.x, h.y + h.r + 26);
+      });
+      ctx.textAlign = "left";
+    }
+
+    // ========= REEL 4: GLOBAL BLACKOUT RADAR (47 COUNTRIES) =========
+    function renderRadar(dt) {
+      if (!paused) progress = (progress + dt * 0.08 * speed) % 1.08;
+      const clamped = Math.min(1, progress);
+      const dIdx = Math.min(30, Math.floor(clamped * 30.99));
+      scrub.value = Math.round(clamped * 1000);
+      scrubLabel.textContent = `${DAYS[dIdx]} · Global Shockwave Radar`;
+
+      ctx.fillStyle = T.bg;
+      ctx.fillRect(0, 0, W, H);
+
+      // High-density dot-matrix world continents
+      ctx.fillStyle = T.muted;
+      ctx.globalAlpha = T.isLight ? 0.28 : 0.24;
+      for (let i = 0; i < worldDots.length; i++) {
+        ctx.fillRect(worldDots[i][0], worldDots[i][1], 2.2, 2.2);
+      }
+      ctx.globalAlpha = 1;
+
+      // Sweeping vertical cyber scanline
+      const scanX = ((performance.now() * 0.14 * speed) % (W + 120)) - 60;
+      const sg = ctx.createLinearGradient(scanX - 50, 0, scanX + 10, 0);
+      sg.addColorStop(0, "transparent");
+      sg.addColorStop(1, "rgba(239,68,68,0.18)");
+      ctx.fillStyle = sg;
+      ctx.fillRect(scanX - 50, 52, 60, H - 90);
+
+      // Glowing arcs connecting Meta Menlo Park HQ (-122.1, 37.4) to active hotspots
+      const [hqX, hqY] = proj(-122.1, 37.4);
+      const activeSpots = HOTSPOTS.filter(h => h.day <= dIdx + 1);
+      const timeSec = performance.now() * 0.001;
+
+      activeSpots.forEach((h, idx) => {
+        const [x, y] = proj(h.lon, h.lat);
+        const grow = Math.min(1, (dIdx + 1 - h.day + 1) / 14);
+        const curN = Math.max(1, Math.round(h.n * (0.25 + 0.75 * grow)));
+        const r = Math.max(4, Math.min(22, 3.2 + Math.sqrt(curN) * 1.65));
+        const col = h.n >= 80 ? T.err : (h.n >= 18 ? T.warn : T.pri);
+
+        // Arc from Meta HQ
+        if (h.n >= 11) {
+          ctx.strokeStyle = col; ctx.globalAlpha = 0.25; ctx.lineWidth = 1.2;
+          ctx.beginPath(); ctx.moveTo(hqX, hqY);
+          ctx.quadraticCurveTo((hqX + x)/2, Math.min(hqY, y) - 45, x, y);
+          ctx.stroke();
+          ctx.globalAlpha = 1;
+        }
+
+        // Expanding radar pulse ring
+        const ph = (timeSec * 0.85 + idx * 0.27) % 1;
+        ctx.strokeStyle = col;
+        ctx.globalAlpha = (1 - ph) * 0.75;
+        ctx.lineWidth = 1.8;
+        ctx.beginPath(); ctx.arc(x, y, r + ph * (h.n >= 80 ? 34 : 18), 0, Math.PI * 2); ctx.stroke();
+
+        // Core glowing node
+        ctx.globalAlpha = 0.9;
+        ctx.fillStyle = col;
+        ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+        ctx.globalAlpha = 1;
+
+        if (h.n >= 18) {
+          ctx.fillStyle = T.fg;
+          ctx.font = "800 12px ui-monospace, monospace";
+          ctx.textAlign = "center";
+          ctx.fillText(`${h.name} (${curN})`, x, y - r - 6);
+        }
+      });
+      ctx.textAlign = "left";
+
+      // HUD Header
+      ctx.fillStyle = T.err;
+      ctx.font = "800 13px ui-monospace, monospace";
+      ctx.fillText("GLOBAL BLACKOUT RADAR · 47 COUNTRIES DETECTED", 22, 28);
+      ctx.fillStyle = T.muted;
+      ctx.font = "600 12px ui-sans-serif, system-ui, sans-serif";
+      ctx.fillText("India #1 (127 · 30.7%) overtakes US (80) & EU (80) — pulsing from Meta HQ", 22, 46);
+
+      ctx.textAlign = "right";
+      ctx.fillStyle = T.fg;
+      ctx.font = "900 28px ui-monospace, monospace";
+      ctx.fillText(DAYS[dIdx], W - 22, 38);
+      ctx.textAlign = "left";
+
+      // Bottom live regional status strip
+      const stripY = H - 24;
+      ctx.fillStyle = T.muted;
+      ctx.font = "700 12px ui-monospace, monospace";
+      ctx.fillText(`INDIA 127  ·  USA 80  ·  EU 80  ·  CANADA 34  ·  AUSTRALIA 33  ·  UK 26  ·  PHILIPPINES 18  ·  +40 MORE`, 22, stripY);
+    }
+
+    // ========= REEL 5: EXPONENTIAL ICEBERG CAMERA ZOOM-OUT =========
+    function renderZoom(dt) {
+      if (!paused) progress = (progress + dt * 0.065 * speed) % 1.15;
+      const clamped = Math.min(1, progress);
+      // Exponential multiplier from 1x -> 1000x
+      const mult = Math.pow(1000, clamped);
+      const implied = Math.round(3158 * mult);
+      const perHour = Math.max(4, Math.round(implied / (31 * 24)));
+      scrub.value = Math.round(clamped * 1000);
+      scrubLabel.textContent = `${mult < 10 ? mult.toFixed(1) : Math.round(mult)}× · ~${implied.toLocaleString()} accounts`;
+
+      ctx.fillStyle = T.bg;
+      ctx.fillRect(0, 0, W, H);
+
+      const cx = W / 2, cy = H * 0.54;
+      // Total implied square side in screen px fills ~72% of viewport height
+      const seaSize = Math.min(W * 0.72, H * 0.62);
+      // Visible Reddit floor square shrinks as 1 / sqrt(mult)!
+      const tipSize = Math.max(4, seaSize / Math.sqrt(mult));
+
+      // Draw massive crimson implied sea grid
+      const sx = cx - seaSize / 2, sy = cy - seaSize / 2;
+      ctx.fillStyle = T.err;
+      ctx.globalAlpha = 0.16 + 0.16 * clamped;
+      ctx.fillRect(sx, sy, seaSize, seaSize);
+      ctx.globalAlpha = 1;
+      ctx.strokeStyle = T.err;
+      ctx.lineWidth = 2;
+      ctx.strokeRect(sx, sy, seaSize, seaSize);
+
+      // Animated pixel subdivisions inside the sea to sell massive scale
+      const cells = Math.min(44, Math.max(8, Math.round(8 + clamped * 36)));
+      const cellStep = seaSize / cells;
+      ctx.strokeStyle = T.err;
+      ctx.globalAlpha = 0.18;
+      ctx.lineWidth = 0.8;
+      for (let i = 1; i < cells; i++) {
+        ctx.beginPath(); ctx.moveTo(sx + i * cellStep, sy); ctx.lineTo(sx + i * cellStep, sy + seaSize); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(sx, sy + i * cellStep); ctx.lineTo(sx + seaSize, sy + i * cellStep); ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+
+      // Glowing white-hot core = 3,158 REAL VERIFIED REDDITORS
+      const tx = cx - tipSize / 2, ty = cy - tipSize / 2;
+      ctx.fillStyle = T.fg;
+      ctx.fillRect(tx, ty, tipSize, tipSize);
+      ctx.strokeStyle = T.warn;
+      ctx.lineWidth = 2.5;
+      ctx.strokeRect(tx, ty, tipSize, tipSize);
+
+      // Pointer callout to shrinking Reddit core
+      if (mult > 4) {
+        ctx.strokeStyle = T.warn; ctx.lineWidth = 1.5;
+        ctx.beginPath(); ctx.moveTo(cx + tipSize/2 + 4, cy); ctx.lineTo(sx + seaSize + 18, cy - 30); ctx.stroke();
+        ctx.fillStyle = T.warn; ctx.font = "800 12px ui-monospace, monospace";
+        ctx.fillText("3,158 VERIFIED", Math.min(W - 125, sx + seaSize + 20), cy - 34);
+        ctx.fillStyle = T.muted; ctx.font = "600 12px ui-monospace, monospace";
+        ctx.fillText("REDDIT FLOOR", Math.min(W - 125, sx + seaSize + 20), cy - 18);
+      }
+
+      // Giant Dramatic Counter Overlay
+      ctx.fillStyle = T.warn;
+      ctx.font = "800 13px ui-monospace, monospace";
+      const pctPost = (100 / mult).toFixed(mult > 200 ? 2 : (mult > 20 ? 1 : 0));
+      ctx.fillText(`SCENARIO ZOOM-OUT · IF ${pctPost}% OF BANNED USERS POST ON REDDIT (${Math.round(mult)}×)`, 22, 28);
+
+      ctx.fillStyle = T.fg;
+      ctx.font = `900 ${W < 460 ? 34 : 52}px ui-monospace, monospace`;
+      ctx.fillText(mult < 1.2 ? "3,158" : "~" + implied.toLocaleString(), 22, 82);
+
+      ctx.fillStyle = T.err;
+      ctx.font = "700 14px ui-monospace, monospace";
+      ctx.fillText(`≈ ${perHour.toLocaleString()} ACCOUNTS WIPED EVERY HOUR IN DEC 2026`, 22, 104);
+
+      ctx.fillStyle = T.muted;
+      ctx.font = "600 12px ui-sans-serif, system-ui, sans-serif";
+      const stageTxt = mult < 10 ? "Starting point: 3,158 verified unique banned Redditors collected across 10 subs."
+        : (mult < 120 ? "Moderate scenario (1% report on Reddit): larger than an entire mid-sized city locked out."
+        : (mult < 600 ? "Mass-wave scenario (0.2% report on Reddit): >1.5M people swept up in 31 days."
+        : "Silent-majority scenario (0.1% report on Reddit): >3.1M locked out — Reddit is just a speck."));
+      ctx.fillText(stageTxt, 22, H - 14);
+    }
+
+    // ========= MAIN 60FPS LOOP (ON-DEMAND ONLY) =========
+    let lastT = performance.now();
+    function renderCurrent(dt) {
+      if (reel === "deluge") renderDeluge(dt);
+      else if (reel === "race") renderRace(dt);
+      else if (reel === "swarm") renderSwarm(dt);
+      else if (reel === "radar") renderRadar(dt);
+      else renderZoom(dt);
+    }
+    function frame(ts) {
+      if (paused) { rafId = null; return; }
+      const dt = Math.min(0.05, (ts - lastT) / 1000);
+      lastT = ts;
+      renderCurrent(dt);
+      rafId = requestAnimationFrame(frame);
+    }
+    function startStudio() {
+      paused = false;
+      document.getElementById("playPauseBtn").textContent = "Pause";
+      recStatus.textContent = "60fps Loop";
+      if (!rafId) {
+        lastT = performance.now();
+        rafId = requestAnimationFrame(frame);
+      }
+    }
+    function stopStudio() {
+      paused = true;
+      if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
+      document.getElementById("playPauseBtn").textContent = "Play";
+      recStatus.textContent = "Stopped";
+    }
+
+    // ========= WIRE CONTROLS =========
+    function selectReel(r) {
+      reel = r; progress = paused ? 0.94 : 0; delugeDrops = []; delugeSparks = [];
+      document.querySelectorAll(".reel-tab").forEach(b => {
+        const on = b.dataset.reel === reel;
+        b.className = on
+          ? "reel-tab p-2.5 rounded-lg border-2 border-[var(--error)] bg-[var(--card)] text-left cursor-pointer"
+          : "reel-tab p-2.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-left cursor-pointer";
+      });
+      renderSubControls();
+      if (paused) renderCurrent(0);
+    }
+
+    document.querySelectorAll(".reel-tab").forEach(b => b.addEventListener("click", () => selectReel(b.dataset.reel)));
+    document.querySelectorAll(".asp-btn").forEach(b => b.addEventListener("click", () => {
+      aspect = b.dataset.aspect;
+      document.querySelectorAll(".asp-btn").forEach(x => {
+        const on = x.dataset.aspect === aspect;
+        x.className = on
+          ? "asp-btn px-2 py-1 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-mono cursor-pointer"
+          : "asp-btn px-2 py-1 rounded text-[var(--muted-foreground)] font-mono cursor-pointer";
+      });
+      sizeCanvas();
+      if (paused) renderCurrent(0);
+    }));
+
+    document.getElementById("restartBtn").addEventListener("click", () => { progress = 0; delugeDrops = []; delugeSparks = []; startStudio(); });
+    document.getElementById("playPauseBtn").addEventListener("click", () => { if (paused) startStudio(); else stopStudio(); });
+    document.getElementById("speedBtn").addEventListener("click", e => {
+      speed = speed === 1 ? 2 : (speed === 2 ? 0.5 : 1);
+      e.target.textContent = speed.toFixed(1) + "×";
+    });
+    scrub.addEventListener("input", () => { progress = Number(scrub.value) / 1000; if (paused) renderCurrent(0); });
+
+    document.addEventListener("keydown", e => {
+      if (e.code === "Space" && document.activeElement.tagName !== "INPUT") { e.preventDefault(); if (paused) startStudio(); else stopStudio(); }
+      const map = {"1":"deluge","2":"race","3":"swarm","4":"radar","5":"zoom"};
+      if (map[e.key]) selectReel(map[e.key]);
+    });
+
+    // Built-in 60fps WebM Clip Recorder
+    let recorder = null;
+    const recBtn = document.getElementById("recBtn");
+    const recStatus = document.getElementById("recStatus");
+    recBtn.addEventListener("click", () => {
+      if (recorder && recorder.state === "recording") { recorder.stop(); return; }
+      if (!canvas.captureStream || typeof MediaRecorder === "undefined") {
+        recStatus.textContent = "MediaRecorder unavailable in this browser";
+        return;
+      }
+      const chunks = [];
+      const stream = canvas.captureStream(60);
+      const mime = MediaRecorder.isTypeSupported("video/webm;codecs=vp9") ? "video/webm;codecs=vp9" : "video/webm";
+      recorder = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 6000000 });
+      recorder.ondataavailable = ev => { if (ev.data.size) chunks.push(ev.data); };
+      recorder.onstop = () => {
+        const blob = new Blob(chunks, { type: "video/webm" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `meta-ban-wave-${reel}-${aspect.replace(":","x")}.webm`;
+        a.click();
+        recBtn.textContent = "● Record 12s Clip (.webm)";
+        stopStudio();
+        recStatus.textContent = "Clip exported (Stopped)";
+      };
+      progress = 0; delugeDrops = []; delugeSparks = [];
+      startStudio();
+      recorder.start();
+      recBtn.textContent = "■ Stop Recording";
+      recStatus.textContent = "REC ● 60fps...";
+      setTimeout(() => { if (recorder && recorder.state === "recording") recorder.stop(); }, 12000);
+    });
+
+    readTheme();
+    sizeCanvas();
+    renderSubControls();
+    renderCurrent(0);
+    window.addEventListener("resize", () => { sizeCanvas(); if (paused) renderCurrent(0); });
+    window.addEventListener("themechange", () => { readTheme(); if (paused) renderCurrent(0); });
+  </script>
+</body>
+</html>

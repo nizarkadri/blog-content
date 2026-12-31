@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inside Meta's December 2026 Ban Wave — Interactive Presentation</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    :root {
+      --background: #0b0d12; --card: #131722; --border: #262c3d; --card-border: #1e2433;
+      --foreground: #f3f4f6; --muted-foreground: #9ca3af; --primary: #3b82f6;
+      --primary-foreground: #ffffff; --error: #ef4444; --warning: #f59e0b; --success: #10b981;
+      --chart-1: #60a5fa; --chart-2: #34d399; --chart-3: #fb923c; --chart-4: #a78bfa;
+      --chart-5: #f472b6; --chart-6: #94a3b8;
+    }
+    body { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    @keyframes pulseRing {
+      0% { transform: scale(1); opacity: 0.7; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      opacity: 0.35;
+    }
+    .bar-fill {
+      transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .slide-section {
+      transition: opacity 0.25s ease;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <!-- Sticky Editorial Header + Mode Switcher -->
+  <header class="sticky top-0 z-30 bg-[var(--background)] border-b border-[var(--border)] px-4 sm:px-6 py-3">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <span class="inline-block w-2.5 h-2.5 rounded-full bg-[var(--error)]" aria-hidden="true"></span>
+        <span class="text-xs font-mono uppercase tracking-wider text-[var(--error)] font-bold">December 2026 Investigation</span>
+        <span class="hidden sm:inline text-xs text-[var(--muted-foreground)]">· 3,871 Ban Posts · 3,158 Unique Victims · 47 Countries</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <div role="tablist" aria-label="Presentation mode" class="inline-flex rounded border border-[var(--border)] bg-[var(--card)] p-0.5">
+          <button id="modeReport" role="tab" aria-selected="true" type="button"
+            class="px-2.5 py-1 rounded font-medium bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer">
+            Full Report
+          </button>
+          <button id="modeDeck" role="tab" aria-selected="false" type="button"
+            class="px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer">
+            Slide Deck
+          </button>
+        </div>
+        <div id="deckControls" class="hidden items-center gap-1.5">
+          <button id="prevSlide" type="button" aria-label="Previous slide"
+            class="px-2 py-1 rounded border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer">←</button>
+          <span id="slideCounter" class="font-mono tabular-nums text-[var(--muted-foreground)] px-1">1 / 5</span>
+          <button id="nextSlide" type="button" aria-label="Next slide"
+            class="px-2 py-1 rounded border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer">→</button>
+        </div>
+      </div>
+    </div>
+    <!-- Quick section jump pills -->
+    <nav aria-label="Section navigation" class="max-w-6xl mx-auto mt-2 flex gap-2 overflow-x-auto whitespace-nowrap pb-1 text-xs">
+      <button type="button" data-slide="0" class="nav-pill px-2.5 py-1 rounded border border-[var(--error)] text-[var(--foreground)] bg-[var(--card)] font-medium cursor-pointer">1. The Dec 29 Surge</button>
+      <button type="button" data-slide="1" class="nav-pill px-2.5 py-1 rounded border border-[var(--border)] text-[var(--muted-foreground)] bg-[var(--card)] cursor-pointer">2. Tip of the Iceberg</button>
+      <button type="button" data-slide="2" class="nav-pill px-2.5 py-1 rounded border border-[var(--border)] text-[var(--muted-foreground)] bg-[var(--card)] cursor-pointer">3. False CSE &amp; Domino Bans</button>
+      <button type="button" data-slide="3" class="nav-pill px-2.5 py-1 rounded border border-[var(--border)] text-[var(--muted-foreground)] bg-[var(--card)] cursor-pointer">4. 47-Country Blackout</button>
+      <button type="button" data-slide="4" class="nav-pill px-2.5 py-1 rounded border border-[var(--border)] text-[var(--muted-foreground)] bg-[var(--card)] cursor-pointer">5. Appeal Gauntlet &amp; Voices</button>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 space-y-8">
+    <!-- SLIDE 1: HERO + LIVE PROGRESSIVE DECEMBER SURGE -->
+    <section id="slide-0" class="slide-section space-y-5">
+      <div class="space-y-2 border-l-4 border-[var(--error)] pl-4">
+        <p class="text-xs font-mono uppercase tracking-wider text-[var(--error)] font-semibold">Live Data Audit · Dec 1–31, 2026</p>
+        <h1 class="text-2xl sm:text-4xl font-bold tracking-tight leading-tight">
+          Meta's Automated Ban Wave Didn't Slow Down—It Exploded Into New Year's Eve.
+        </h1>
+        <p class="text-sm sm:text-base text-[var(--muted-foreground)] max-w-3xl">
+          Across 10 Reddit communities and 15,672 comments in December 2026, <strong class="text-[var(--foreground)]">3,158 unique users</strong> reported losing Instagram or Facebook accounts—culminating in a synchronized <strong class="text-[var(--error)]">Dec 29 spike (+31% to +77%)</strong> across every independent feed.
+        </p>
+      </div>
+
+      <!-- Dramatic Live-Ticking KPI Banner -->
+      <div class="grid grid-cols-2 lg:grid-cols-5 gap-3">
+        <div class="p-4 rounded-lg border border-[var(--border)] bg-[var(--card)]">
+          <div class="text-xs text-[var(--muted-foreground)]">Verified Unique Victims</div>
+          <div id="kpiUsers" class="text-2xl sm:text-3xl font-bold font-mono tabular-nums text-[var(--error)] mt-1">3,158</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-1">2,499 posters + 659 commenters</div>
+        </div>
+        <div class="p-4 rounded-lg border border-[var(--border)] bg-[var(--card)]">
+          <div class="text-xs text-[var(--muted-foreground)]">Dec 29 Single-Day Peak</div>
+          <div id="kpiPeak" class="text-2xl sm:text-3xl font-bold font-mono tabular-nums text-[var(--error)] mt-1">229</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-1">~1 ban post every 6 minutes</div>
+        </div>
+        <div class="p-4 rounded-lg border border-[var(--border)] bg-[var(--card)]">
+          <div class="text-xs text-[var(--muted-foreground)]">All r/facebook Posts = Bans</div>
+          <div class="text-2xl sm:text-3xl font-bold font-mono tabular-nums text-[var(--warning)] mt-1">29.4%</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-1">Nearly 1 in 3 posts (unbiased /new)</div>
+        </div>
+        <div class="p-4 rounded-lg border border-[var(--border)] bg-[var(--card)]">
+          <div class="text-xs text-[var(--muted-foreground)]">Named Flag = Child Safety</div>
+          <div class="text-2xl sm:text-3xl font-bold font-mono tabular-nums text-[var(--error)] mt-1">40.8%</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-1">450 users hit by false CSE/SOC</div>
+        </div>
+        <div class="p-4 rounded-lg border border-[var(--border)] bg-[var(--card)] col-span-2 lg:col-span-1">
+          <div class="text-xs text-[var(--muted-foreground)]">Global Footprint</div>
+          <div class="text-2xl sm:text-3xl font-bold font-mono tabular-nums text-[var(--primary)] mt-1">47</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-1">Countries · India #1 (30.7%)</div>
+        </div>
+      </div>
+
+      <!-- Progressive Day-by-Day Chart Card -->
+      <div class="p-4 sm:p-5 rounded-lg border border-[var(--border)] bg-[var(--card)] space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold">Watch the Wave Accelerate Across December 2026</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Three distinct pulses: Dec 5–6 early bump, Dec 12–14 mid-month wave (141/day), and Dec 27–30 meltdown (229/day).</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <button id="wavePlay" type="button"
+              class="px-3 py-1.5 rounded font-semibold bg-[var(--error)] text-[var(--primary-foreground)] hover:opacity-90 cursor-pointer">
+              Replay Live
+            </button>
+            <button id="wavePause" type="button"
+              class="px-2.5 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+              Pause
+            </button>
+            <div class="inline-flex rounded border border-[var(--border)] bg-[var(--background)] p-0.5" role="group" aria-label="Chart view">
+              <button type="button" data-view="daily" class="wave-view px-2 py-1 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-medium cursor-pointer">Daily Bars</button>
+              <button type="button" data-view="cumulative" class="wave-view px-2 py-1 rounded text-[var(--muted-foreground)] cursor-pointer">Cumulative</button>
+              <button type="button" data-view="unbiased" class="wave-view px-2 py-1 rounded text-[var(--muted-foreground)] cursor-pointer">3-Sub Surge</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scrubber & Live Readout -->
+        <div class="flex flex-wrap items-center gap-3 text-xs bg-[var(--background)] px-3 py-2 rounded border border-[var(--card-border)]">
+          <label for="daySlider" class="font-semibold text-[var(--muted-foreground)]">Timeline Scrubber:</label>
+          <input id="daySlider" type="range" min="0" max="30" value="30" class="flex-1 min-w-[140px] accent-[var(--error)]" />
+          <span id="waveReadout" class="font-mono tabular-nums font-bold text-[var(--foreground)]">Dec 31 · 3,871 cumulative posts</span>
+        </div>
+
+        <div class="w-full overflow-x-auto">
+          <svg id="mainWaveSvg" viewBox="0 0 880 280" class="w-full min-w-[540px] h-auto block" role="img" aria-label="Daily Meta ban reports December 1 to 31, 2026"></svg>
+        </div>
+
+        <!-- Event callout strip -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs pt-2 border-t border-[var(--card-border)]">
+          <div class="p-2.5 rounded bg-[var(--background)] border border-[var(--card-border)]">
+            <span class="font-mono font-bold text-[var(--warning)]">Dec 12–14 · Wave 2</span>
+            <p class="text-[var(--muted-foreground)] mt-0.5">r/FixMyInstagram surges to 60/day; r/Instagram hits monthly peak (23). Viral thread: <em>"Meta is banning everyone."</em></p>
+          </div>
+          <div class="p-2.5 rounded bg-[var(--background)] border border-[var(--card-border)]">
+            <span class="font-mono font-bold text-[var(--primary)]">Dec 22 · Revolt Forms</span>
+            <p class="text-[var(--muted-foreground)] mt-0.5">With r/InstagramDisabledHelp already banned on Reddit, victims launch <strong>r/BannedByMetaAI</strong> to organize class-action &amp; media push.</p>
+          </div>
+          <div class="p-2.5 rounded bg-[var(--background)] border border-[var(--error)]">
+            <span class="font-mono font-bold text-[var(--error)]">Dec 29 · Peak Meltdown (229)</span>
+            <p class="text-[var(--muted-foreground)] mt-0.5">Synchronized unbiased surge: r/InstagramDisabledBans <strong>+41%</strong> (114), r/FixMyInstagram <strong>+31%</strong> (61), r/facebook <strong>+77%</strong> (18).</p>
+          </div>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)]">
+          *Method note: Dec 31 reflects a partial day (through 13:03 UTC). Early-Dec counts in r/InstagramDisabledBans (Dec 1–19) reflect backfill recovery below Reddit's 1,000-post /new cap; switch to <strong>3-Sub Surge</strong> to inspect 100% uncapped /new baselines only.
+        </p>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: TIP OF THE ICEBERG SCALE AMPLIFIER -->
+    <section id="slide-1" class="slide-section space-y-5">
+      <div class="space-y-1.5 border-l-4 border-[var(--warning)] pl-4">
+        <p class="text-xs font-mono uppercase tracking-wider text-[var(--warning)] font-semibold">The Hidden Scale Problem</p>
+        <h2 class="text-xl sm:text-3xl font-bold tracking-tight">3,158 Redditors Is Just the Surface. How Big Is the Real Iceberg?</h2>
+        <p class="text-sm text-[var(--muted-foreground)] max-w-3xl">
+          Meta doesn't disclose monthly false-positive ban totals. Only a tiny, English-speaking, tech-literate fraction of locked-out users ever finds a niche Reddit support forum—yet our uncapped Reddit estimate alone reaches <strong class="text-[var(--foreground)]">~5,200 ban posts in one month</strong>. Drag the reporting-rate slider to see what that visible floor implies globally.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- Interactive Controls + Big Dramatic Counter -->
+        <div class="lg:col-span-5 p-5 rounded-lg border border-[var(--border)] bg-[var(--card)] flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div>
+              <label for="icebergSlider" class="block text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">
+                Assumption: Share of Banned Users Who Post on Reddit
+              </label>
+              <div class="flex items-baseline justify-between mt-1">
+                <span id="icebergRateLabel" class="text-lg font-bold font-mono text-[var(--warning)]">1 in 200 (0.5%)</span>
+                <span class="text-xs text-[var(--muted-foreground)] font-mono">Base: 3,158 verified</span>
+              </div>
+              <input id="icebergSlider" type="range" min="0" max="4" step="1" value="2" class="w-full mt-2 accent-[var(--error)]" />
+              <div class="flex justify-between text-xs font-mono text-[var(--muted-foreground)] mt-1">
+                <span>4%</span><span>1%</span><span>0.5%</span><span>0.2%</span><span>0.1%</span>
+              </div>
+            </div>
+
+            <!-- Preset buttons -->
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <button type="button" data-idx="0" class="ice-preset p-2 rounded border border-[var(--border)] bg-[var(--background)] text-left hover:border-[var(--primary)] cursor-pointer">
+                <div class="font-bold">Conservative (1 in 25)</div>
+                <div class="text-[var(--muted-foreground)]">~79K / month</div>
+              </button>
+              <button type="button" data-idx="1" class="ice-preset p-2 rounded border border-[var(--border)] bg-[var(--background)] text-left hover:border-[var(--primary)] cursor-pointer">
+                <div class="font-bold">Moderate (1 in 100)</div>
+                <div class="text-[var(--muted-foreground)]">~316K / month</div>
+              </button>
+              <button type="button" data-idx="3" class="ice-preset p-2 rounded border border-[var(--border)] bg-[var(--background)] text-left hover:border-[var(--primary)] cursor-pointer">
+                <div class="font-bold">Global Mass Wave (1 in 500)</div>
+                <div class="text-[var(--muted-foreground)]">~1.58M / month</div>
+              </button>
+              <button type="button" data-idx="4" class="ice-preset p-2 rounded border border-[var(--border)] bg-[var(--background)] text-left hover:border-[var(--primary)] cursor-pointer">
+                <div class="font-bold">Silent Majority (1 in 1,000)</div>
+                <div class="text-[var(--muted-foreground)]">~3.16M / month</div>
+              </button>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-lg bg-[var(--background)] border-2 border-[var(--error)] space-y-2">
+            <div class="text-xs uppercase font-mono tracking-wider text-[var(--error)] font-bold">Implied December 2026 Global Victims</div>
+            <div id="icebergTotal" class="text-3xl sm:text-4xl font-extrabold font-mono tabular-nums text-[var(--foreground)]">631,600</div>
+            <div id="icebergPace" class="text-xs font-mono text-[var(--warning)] font-semibold">≈ 849 accounts wiped out every single hour</div>
+            <p id="icebergAnalogy" class="text-xs text-[var(--muted-foreground)] pt-1 border-t border-[var(--card-border)]">
+              Equivalent to deleting the entire population of Boston or Glasgow from Meta in 31 days.
+            </p>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)]">
+            <strong>Transparency note:</strong> Illustrative scenario model anchored strictly to our verified floor of 3,158 unique December Redditors (and uncapped ~5,200 Reddit posts). Meta does not publish monthly account-disablement counts.
+          </p>
+        </div>
+
+        <!-- Dramatic SVG Iceberg Graphic -->
+        <div class="lg:col-span-7 p-5 rounded-lg border border-[var(--border)] bg-[var(--card)] flex flex-col justify-between">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <h3 class="text-sm font-bold">Visible Reddit Floor vs. Unseen Global Footprint</h3>
+            <span class="text-xs font-mono text-[var(--muted-foreground)]">Area scaled dynamically</span>
+          </div>
+          <svg id="icebergSvg" viewBox="0 0 600 340" class="w-full h-auto block" role="img" aria-label="Tip of the iceberg diagram comparing 3,158 observed Reddit victims to implied global scale"></svg>
+          <div class="grid grid-cols-3 gap-2 pt-3 border-t border-[var(--card-border)] text-xs">
+            <div>
+              <div class="text-[var(--muted-foreground)]">r/InstagramDisabledBans</div>
+              <div class="font-bold font-mono">29,168 members</div>
+              <div class="text-[var(--muted-foreground)]">Born Nov 13, 2025</div>
+            </div>
+            <div>
+              <div class="text-[var(--muted-foreground)]">r/FixMyInstagram</div>
+              <div class="font-bold font-mono">19,721 members</div>
+              <div class="text-[var(--muted-foreground)]">Born Nov 14, 2025</div>
+            </div>
+            <div>
+              <div class="text-[var(--muted-foreground)]">r/MetaLawsuits</div>
+              <div class="font-bold font-mono">10,625 members</div>
+              <div class="text-[var(--muted-foreground)]">Active Small Claims hub</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: FALSE CSE ACCUSATIONS + IG->FB DOMINO CASCADE -->
+    <section id="slide-2" class="slide-section space-y-5">
+      <div class="space-y-1.5 border-l-4 border-[var(--error)] pl-4">
+        <p class="text-xs font-mono uppercase tracking-wider text-[var(--error)] font-semibold">The Accusation Machine</p>
+        <h2 class="text-xl sm:text-3xl font-bold tracking-tight">2 in 5 Victims Naming a Ban Reason Were Flagged for Child Safety (CSE/SOC)</h2>
+        <p class="text-sm text-[var(--muted-foreground)] max-w-3xl">
+          Among <strong class="text-[var(--foreground)]">1,102 unique users</strong> who stated Meta's cited violation in text, automated child-safety flags towered over every other policy category—and <strong class="text-[var(--foreground)]">1 in 6 ban posts</strong> wiped out linked Instagram and Facebook accounts simultaneously.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- Progressive Horizontal Bars: Reasons -->
+        <div class="lg:col-span-7 p-5 rounded-lg border border-[var(--border)] bg-[var(--card)] space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-sm font-bold">Cited Ban Reasons (Unique Users Naming a Reason, n = 1,102)</h3>
+            <button id="replayReasons" type="button" class="text-xs px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] cursor-pointer">Replay Bars</button>
+          </div>
+          <div id="reasonsBars" class="space-y-3"></div>
+          <p class="text-xs text-[var(--muted-foreground)] pt-2 border-t border-[var(--card-border)]">
+            Multi-label per unique user (34.9% of 3,158 users named a specific flag in text; the remaining 65.1% posted screenshot-only alerts or generic lockouts). Note: 362 IG-only + 109 IG&amp;FB posts cited CSE vs. only 11 Facebook-only posts.
+          </p>
+        </div>
+
+        <!-- Cross-Platform Domino Cascade Card -->
+        <div class="lg:col-span-5 p-5 rounded-lg border border-[var(--border)] bg-[var(--card)] flex flex-col justify-between space-y-4">
+          <div>
+            <h3 class="text-sm font-bold">The Meta Accounts Center "Domino Effect"</h3>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">
+              One automated flag on Instagram doesn't stay on Instagram—linked Facebook, Messenger, and Threads profiles fall together.
+            </p>
+          </div>
+
+          <svg viewBox="0 0 420 220" class="w-full h-auto block" role="img" aria-label="Platform split showing 75.0% Instagram only, 16.5% both Instagram and Facebook wiped together, and 7.4% Facebook only">
+            <!-- Stacked dramatic proportional bar -->
+            <rect x="10" y="16" width="300" height="38" rx="4" fill="var(--chart-1)" />
+            <rect x="313" y="16" width="66" height="38" rx="4" fill="var(--error)" />
+            <rect x="382" y="16" width="28" height="38" rx="4" fill="var(--chart-3)" />
+            <text x="160" y="40" text-anchor="middle" font-size="13" font-weight="700" fill="var(--primary-foreground)">75.0% Instagram (2,902)</text>
+            <text x="346" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="var(--primary-foreground)">16.5%</text>
+
+            <!-- Domino flow diagram -->
+            <rect x="15" y="92" width="112" height="54" rx="6" fill="var(--background)" stroke="var(--error)" stroke-width="2" />
+            <text x="71" y="114" text-anchor="middle" font-size="12" font-weight="700" fill="var(--error)">1 AI Flag</text>
+            <text x="71" y="132" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">e.g. False CSE</text>
+
+            <line x1="127" y1="119" x2="162" y2="119" stroke="var(--error)" stroke-width="2.5" />
+            <polygon points="162,113 172,119 162,125" fill="var(--error)" />
+
+            <rect x="174" y="84" width="110" height="70" rx="6" fill="var(--background)" stroke="var(--warning)" stroke-width="2" />
+            <text x="229" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="var(--foreground)">Accounts Center</text>
+            <text x="229" y="125" text-anchor="middle" font-size="12" fill="var(--warning)">639 Cascade</text>
+            <text x="229" y="142" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">Posts (16.5%)</text>
+
+            <line x1="284" y1="103" x2="314" y2="88" stroke="var(--error)" stroke-width="2" />
+            <line x1="284" y1="119" x2="314" y2="119" stroke="var(--error)" stroke-width="2" />
+            <line x1="284" y1="135" x2="314" y2="150" stroke="var(--error)" stroke-width="2" />
+
+            <rect x="316" y="72" width="94" height="26" rx="4" fill="var(--error)" opacity="0.18" stroke="var(--error)" />
+            <text x="363" y="89" text-anchor="middle" font-size="12" font-weight="600" fill="var(--foreground)">Instagram</text>
+
+            <rect x="316" y="106" width="94" height="26" rx="4" fill="var(--error)" opacity="0.18" stroke="var(--error)" />
+            <text x="363" y="123" text-anchor="middle" font-size="12" font-weight="600" fill="var(--foreground)">Facebook</text>
+
+            <rect x="316" y="140" width="94" height="26" rx="4" fill="var(--error)" opacity="0.18" stroke="var(--error)" />
+            <text x="363" y="157" text-anchor="middle" font-size="12" font-weight="600" fill="var(--foreground)">Threads / Alts</text>
+
+            <text x="210" y="202" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">Facebook-only: 286 (7.4%) · Unspecified Meta: 44 (1.1%)</text>
+          </svg>
+
+          <div class="p-3 rounded bg-[var(--background)] border border-[var(--warning)] text-xs space-y-1">
+            <div class="font-bold text-[var(--warning)]">Collateral Damage on r/facebook</div>
+            <p class="text-[var(--muted-foreground)]">
+              In a 100% unbiased sample of <strong>988 newest r/facebook posts</strong> across Dec 1–31, <strong>290 (29.4%)</strong> were Meta policy/AI bans (+4.0% pure hacks = <strong>33.4%</strong> of the entire subreddit).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: 47-COUNTRY GLOBAL HOTSPOT MAP -->
+    <section id="slide-3" class="slide-section space-y-5">
+      <div class="space-y-1.5 border-l-4 border-[var(--primary)] pl-4">
+        <p class="text-xs font-mono uppercase tracking-wider text-[var(--primary)] font-semibold">Global Fallout · 47 Countries &amp; Territories</p>
+        <h2 class="text-xl sm:text-3xl font-bold tracking-tight">India Leads Even on English-Heavy Reddit—With 47 Countries Caught in the Net</h2>
+        <p class="text-sm text-[var(--muted-foreground)] max-w-3xl">
+          Among <strong class="text-[var(--foreground)]">414 unique banned users</strong> who disclosed their country (13.1% of 3,158), <strong class="text-[var(--error)]">India accounts for 30.7% (127 users)</strong>—outpacing both the United States (80) and all of Europe/EU combined (80). Click or hover any hotspot on the map to inspect.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- Custom SVG World Hotspot Map -->
+        <div class="lg:col-span-8 p-4 sm:p-5 rounded-lg border border-[var(--border)] bg-[var(--card)] space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span class="font-bold">Pulsing Ban-Wave Hotspots (Disclosed Users, n = 414)</span>
+            <span id="mapTooltip" class="font-mono font-semibold text-[var(--error)]">Hover or click any pulse marker</span>
+          </div>
+          <div class="w-full overflow-x-auto">
+            <svg id="worldMapSvg" viewBox="0 0 800 390" class="w-full min-w-[520px] h-auto block rounded bg-[var(--background)] border border-[var(--card-border)]" role="img" aria-label="World map showing pulsing hotspots across 47 countries led by India (127), United States (80), Europe (80), Canada (34), Australia (33), and UK (26)"></svg>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+            <span>Note: 40 additional EU users specified "EU/Europe" without a single country (total EU/Europe = 80 users, 19.3%).</span>
+            <span class="font-mono">86.9% did not disclose location</span>
+          </div>
+        </div>
+
+        <!-- Filterable Country Leaderboard -->
+        <div class="lg:col-span-4 p-4 sm:p-5 rounded-lg border border-[var(--border)] bg-[var(--card)] flex flex-col space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="text-sm font-bold">All 47 Countries Ranked</h3>
+            <input id="countrySearch" type="search" aria-label="Filter countries" placeholder="Search country..."
+              class="text-xs px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] w-36 focus:outline-none focus:border-[var(--primary)]" />
+          </div>
+          <div id="countryList" class="space-y-1.5 max-h-[330px] overflow-y-auto pr-1 text-xs"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: KAFKAESQUE APPEAL GAUNTLET + REAL DECEMBER HEADLINES -->
+    <section id="slide-4" class="slide-section space-y-5">
+      <div class="space-y-1.5 border-l-4 border-[var(--error)] pl-4">
+        <p class="text-xs font-mono uppercase tracking-wider text-[var(--error)] font-semibold">The Pay-to-Appeal Trap</p>
+        <h2 class="text-xl sm:text-3xl font-bold tracking-tight">Rejected by Bots in Minutes—Forcing Victims to Pay Meta Verified or Sue</h2>
+        <p class="text-sm text-[var(--muted-foreground)] max-w-3xl">
+          Across 3,871 December ban posts, users describe an automated dead end: hand over biometric video selfies and government IDs, get instantly rejected, pay Meta for support, or turn to Small Claims Court and national regulators—only for <strong class="text-[var(--error)]">106 reinstated users to get re-banned again</strong>.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- Progressive Appeal Gauntlet -->
+        <div class="lg:col-span-5 p-5 rounded-lg border border-[var(--border)] bg-[var(--card)] space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="text-sm font-bold">The Appeal Gauntlet (N = 3,871 Posts)</h3>
+            <span class="text-xs font-mono text-[var(--muted-foreground)]">Signal Mentions</span>
+          </div>
+          <div id="gauntletList" class="space-y-2.5 text-xs"></div>
+          <div class="p-3 rounded bg-[var(--background)] border border-[var(--card-border)] text-xs text-[var(--muted-foreground)] mt-2">
+            <strong class="text-[var(--foreground)]">Regulatory Flashpoint (Dec 2026):</strong> Canada's Privacy Commissioner (OPC) extracted a PIPEDA compliance commitment from Meta in December to give clearer ban reasons and resolve appeals within 15 days; in India, users flooded the federal Grievance Appellate Committee (GAC).
+          </div>
+        </div>
+
+        <!-- Filterable Real Verbatim Headlines Wall -->
+        <div class="lg:col-span-7 p-5 rounded-lg border border-[var(--border)] bg-[var(--card)] space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-sm font-bold">Real December 2026 Headlines From Our Dataset</h3>
+            <div class="flex flex-wrap gap-1 text-xs" role="group" aria-label="Filter headlines by category">
+              <button type="button" data-cat="all" class="q-filter px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-medium cursor-pointer">All</button>
+              <button type="button" data-cat="loss" class="q-filter px-2 py-0.5 rounded border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer">Memories Lost</button>
+              <button type="button" data-cat="cse" class="q-filter px-2 py-0.5 rounded border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer">False CSE</button>
+              <button type="button" data-cat="surge" class="q-filter px-2 py-0.5 rounded border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer">Wave &amp; Anger</button>
+              <button type="button" data-cat="fight" class="q-filter px-2 py-0.5 rounded border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer">Fighting Back</button>
+            </div>
+          </div>
+          <div id="quotesWall" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs"></div>
+        </div>
+      </div>
+
+      <!-- Methodology Footer -->
+      <footer class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--card)] text-xs text-[var(--muted-foreground)] space-y-1">
+        <div class="font-bold text-[var(--foreground)]">Audit &amp; Methodology Footnote</div>
+        <p>
+          Collected Dec 31, 2026 across 10 active Reddit communities (r/InstagramDisabledBans, r/FixMyInstagram, r/Instagram, r/facebook, r/InstagramSupport, r/facebookdisabledme, r/MetaLawsuits, r/ThreadsApp, r/BannedByMetaAI, r/FilipinosBannedByMeta). Pure non-ban account hacks (72 posts) were separated out. Location cues exclude Meta HQ (Menlo Park/California) and Meta Platforms Ireland mentions. Self-disclosed gender appeared in only 8 of 3,158 unique users (0.25%) and is excluded from charts.
+        </p>
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    // ========= 1. REAL AUDITED DECEMBER 2026 DATA =========
+    const DAILY = [
+      {d:"Dec 1",tot:76,idb:null,fmi:null,fb:1},{d:"Dec 2",tot:72,idb:null,fmi:null,fb:3},
+      {d:"Dec 3",tot:79,idb:null,fmi:null,fb:6},{d:"Dec 4",tot:77,idb:null,fmi:null,fb:10},
+      {d:"Dec 5",tot:96,idb:null,fmi:null,fb:11},{d:"Dec 6",tot:97,idb:null,fmi:null,fb:11},
+      {d:"Dec 7",tot:67,idb:null,fmi:null,fb:10},{d:"Dec 8",tot:82,idb:null,fmi:null,fb:11},
+      {d:"Dec 9",tot:77,idb:null,fmi:null,fb:9},{d:"Dec 10",tot:103,idb:null,fmi:26,fb:9},
+      {d:"Dec 11",tot:92,idb:null,fmi:30,fb:10},{d:"Dec 12",tot:111,idb:null,fmi:52,fb:10},
+      {d:"Dec 13",tot:120,idb:null,fmi:60,fb:7},{d:"Dec 14",tot:141,idb:null,fmi:46,fb:9,note:"Wave 2 (141)"},
+      {d:"Dec 15",tot:107,idb:null,fmi:37,fb:13},{d:"Dec 16",tot:119,idb:null,fmi:46,fb:10},
+      {d:"Dec 17",tot:106,idb:null,fmi:34,fb:5},{d:"Dec 18",tot:133,idb:null,fmi:48,fb:15},
+      {d:"Dec 19",tot:123,idb:18,fmi:47,fb:9},{d:"Dec 20",tot:161,idb:79,fmi:52,fb:7},
+      {d:"Dec 21",tot:149,idb:71,fmi:44,fb:9},{d:"Dec 22",tot:147,idb:64,fmi:41,fb:11},
+      {d:"Dec 23",tot:149,idb:75,fmi:36,fb:7},{d:"Dec 24",tot:149,idb:71,fmi:39,fb:10},
+      {d:"Dec 25",tot:162,idb:80,fmi:43,fb:9},{d:"Dec 26",tot:151,idb:79,fmi:49,fb:9},
+      {d:"Dec 27",tot:180,idb:80,fmi:51,fb:12},{d:"Dec 28",tot:182,idb:91,fmi:56,fb:7},
+      {d:"Dec 29",tot:229,idb:114,fmi:61,fb:18,note:"PEAK 229"},{d:"Dec 30",tot:213,idb:108,fmi:56,fb:15},
+      {d:"Dec 31*",tot:121,idb:57,fmi:27,fb:7}
+    ];
+
+    const REASONS = [
+      {name:"CSE / CSAM / SOC / SOM (Child Safety)", users:450, pct:40.8, accent:"var(--error)", note:"Overwhelmingly Instagram (362 IG-only + 109 IG/FB vs 11 FB-only)"},
+      {name:"Generic Community Guidelines / Standards", users:279, pct:25.3, accent:"var(--warning)", note:"No specific post or violation cited"},
+      {name:"Account Hacked / Compromised → Meta Ban", users:174, pct:15.8, accent:"var(--chart-3)", note:"Hacker links spam/rogue account, triggering permanent AI ban"},
+      {name:"Account Integrity / Authenticity", users:173, pct:15.7, accent:"var(--chart-1)", note:"False bot/identity flags despite years of normal activity"},
+      {name:"Linked Account / Device / IP Cascade", users:138, pct:12.5, accent:"var(--error)", note:"New accounts and linked family/business profiles auto-banned"},
+      {name:"Spam / Automation / Third-Party Apps", users:111, pct:10.1, accent:"var(--chart-2)", note:"Flagged for automated behavior or routine engagement"},
+      {name:"Impersonation / Fraud / Deception", users:93, pct:8.4, accent:"var(--chart-4)", note:"Includes creators flagged for impersonating themselves"},
+      {name:"Underage / Age Verification Flag", users:36, pct:3.3, accent:"var(--chart-5)", note:"Adults wrongly locked out as under 13"},
+      {name:"Drugs / Weapons / Dangerous Orgs", users:21, pct:1.9, accent:"var(--chart-6)", note:"Benign posts or jokes caught by strict safety filters"}
+    ];
+
+    const GAUNTLET = [
+      {step:"1. Hand Over Biometrics", label:"Video Selfie / Gov ID Submitted", count:400, pct:10.3, color:"var(--chart-1)"},
+      {step:"2. Automated Wall", label:"Instant Auto-Rejection → Permanently Disabled", count:509, pct:13.1, color:"var(--error)"},
+      {step:"3. Infinite Limbo", label:"Stuck in Appeal Review / 180-Day Countdown", count:346, pct:8.9, color:"var(--warning)"},
+      {step:"4. Pay-to-Appeal", label:"Paid for Meta Verified Just to Reach a Human", count:437, pct:11.3, color:"var(--error)"},
+      {step:"5. Legal & Regulators", label:"Small Claims / State AG (169) + Regulators/GAC/DSA (124)", count:293, pct:7.6, color:"var(--primary)"},
+      {step:"6. Partial Recovery", label:"Mentioned Account Reinstated / Recovered", count:648, pct:16.7, color:"var(--success)"},
+      {step:"7. The Boomerang", label:"Re-Banned AGAIN After Getting Reinstated", count:106, pct:2.7, color:"var(--error)"}
+    ];
+
+    const COUNTRIES = [
+      {name:"India",n:127,x:562,y:202,region:"South Asia",note:"Driven by IT Rules & Grievance Appellate Committee (GAC) appeals"},
+      {name:"United States",n:80,x:165,y:148,region:"North America",note:"Small Claims (San Mateo), State AG letters, LegalShield"},
+      {name:"EU / Europe (unspecified)",n:40,x:412,y:118,region:"Europe",note:"Total EU/Europe incl. named countries = 80 users (19.3%)"},
+      {name:"Canada",n:34,x:182,y:96,region:"North America",note:"Dec 2026 OPC/PIPEDA compliance agreement with Meta"},
+      {name:"Australia",n:33,x:678,y:296,region:"Oceania",note:"OAIC / ACCC complaints & Meta Verified tickets"},
+      {name:"United Kingdom",n:26,x:378,y:106,region:"Europe",note:"UK GDPR / ICO escalations"},
+      {name:"Philippines",n:18,x:656,y:214,region:"SE Asia",note:"Dedicated r/FilipinosBannedByMeta + chain bans"},
+      {name:"Mexico",n:11,x:155,y:198,region:"LatAm"},
+      {name:"Malaysia",n:7,x:614,y:240,region:"SE Asia"},
+      {name:"Brazil",n:6,x:276,y:276,region:"LatAm"},
+      {name:"Chile",n:6,x:234,y:318,region:"LatAm"},
+      {name:"Israel",n:6,x:462,y:172,region:"Middle East"},
+      {name:"Singapore",n:6,x:618,y:248,region:"SE Asia"},
+      {name:"France",n:5,x:388,y:126,region:"Europe"},
+      {name:"Germany",n:5,x:412,y:112,region:"Europe"},
+      {name:"Italy",n:5,x:416,y:138,region:"Europe"},
+      {name:"Netherlands",n:5,x:398,y:108,region:"Europe"},
+      {name:"Pakistan",n:5,x:535,y:184,region:"South Asia"},
+      {name:"Ecuador",n:4,x:210,y:248,region:"LatAm"},
+      {name:"Greece",n:4,x:440,y:150,region:"Europe"},
+      {name:"Argentina",n:3,x:246,y:328,region:"LatAm"},
+      {name:"Denmark",n:3,x:410,y:95,region:"Europe"},
+      {name:"Indonesia",n:3,x:638,y:256,region:"SE Asia"},
+      {name:"New Zealand",n:3,x:742,y:332,region:"Oceania"},
+      {name:"Peru",n:3,x:216,y:272,region:"LatAm"},
+      {name:"South Korea",n:3,x:664,y:156,region:"East Asia"},
+      {name:"Spain",n:3,x:374,y:144,region:"Europe"},
+      {name:"Ukraine",n:3,x:458,y:114,region:"Europe"},
+      {name:"Bangladesh",n:2,x:586,y:198,region:"South Asia"},
+      {name:"Belgium",n:2,x:394,y:114,region:"Europe"},
+      {name:"Egypt",n:2,x:454,y:184,region:"Middle East"},
+      {name:"Hong Kong",n:2,x:636,y:196,region:"East Asia"},
+      {name:"Ireland",n:2,x:364,y:105,region:"Europe"},
+      {name:"Nigeria",n:2,x:402,y:228,region:"Africa"},
+      {name:"Poland",n:2,x:432,y:108,region:"Europe"},
+      {name:"South Africa",n:2,x:444,y:318,region:"Africa"},
+      {name:"Taiwan",n:2,x:654,y:192,region:"East Asia"},
+      {name:"Austria",n:1,x:422,y:124,region:"Europe"},
+      {name:"Bulgaria",n:1,x:444,y:136,region:"Europe"},
+      {name:"Colombia",n:1,x:220,y:234,region:"LatAm"},
+      {name:"Hungary",n:1,x:432,y:126,region:"Europe"},
+      {name:"Morocco",n:1,x:370,y:168,region:"Africa"},
+      {name:"Norway",n:1,x:406,y:82,region:"Europe"},
+      {name:"Saudi Arabia",n:1,x:482,y:200,region:"Middle East"},
+      {name:"Sweden",n:1,x:420,y:84,region:"Europe"},
+      {name:"Turkey",n:1,x:462,y:146,region:"Middle East"},
+      {name:"UAE",n:1,x:504,y:198,region:"Middle East"},
+      {name:"Uruguay",n:1,x:260,y:324,region:"LatAm"}
+    ];
+
+    const QUOTES = [
+      {date:"Dec 9", sub:"r/Instagram", up:644, cmts:20, cat:"loss", title:"Instagram disabled my deceased Father's instagram account—now all his messages to me are hidden."},
+      {date:"Dec 15", sub:"r/facebookdisabledme", up:190, cmts:133, cat:"loss", title:"Facebook disabled my account and Lost 15 years of family photos / photos of people who've passed away I didn't save."},
+      {date:"Dec 20", sub:"r/InstagramDisabledBans", up:579, cmts:187, cat:"loss", title:"10y of life gone for ai?"},
+      {date:"Dec 14", sub:"r/InstagramDisabledBans", up:468, cmts:311, cat:"surge", title:"Meta is banning everyone."},
+      {date:"Dec 10", sub:"r/Instagram", up:410, cmts:338, cat:"surge", title:"IS EVERYONE LOOSING THEIR ACCOUNT?!?!"},
+      {date:"Dec 25", sub:"r/InstagramDisabledBans", up:343, cmts:103, cat:"surge", title:"Thank you Instagram for ruining our Christmas"},
+      {date:"Dec 22", sub:"r/InstagramDisabledBans", up:155, cmts:103, cat:"cse", title:"My account has been permanently disabled for a false cse."},
+      {date:"Dec 31", sub:"r/InstagramDisabledBans", up:12, cmts:6, cat:"cse", title:"[False CSE Ban] Permanently disabled on Instagram/Threads over an UNPUBLISHED draft condemning child abuse"},
+      {date:"Dec 29", sub:"r/MetaLawsuits", up:18, cmts:24, cat:"fight", title:"CSE Ban – Meta Rejected Me Twice Despite Passport Evidence Proving Both Individuals Were Adults. Court Hearing in 6 Days."},
+      {date:"Dec 15", sub:"r/InstagramDisabledBans", up:224, cmts:204, cat:"fight", title:"My 10+ Year-Old Instagram Account Was Permanently Disabled, But Meta Verified Support Helped Me Get It Back Within 24–48 Hours!"},
+      {date:"Dec 6", sub:"r/InstagramDisabledBans", up:290, cmts:34, cat:"fight", title:"New law in CA requiring access to customer service reps"},
+      {date:"Dec 20", sub:"r/InstagramDisabledBans", up:212, cmts:54, cat:"surge", title:"I thought I was alone, everyone's been banned."}
+    ];
+
+    // ========= 2. MODE SWITCHING (REPORT vs SLIDE DECK) =========
+    let deckMode = false;
+    let activeSlide = 0;
+    const slides = Array.from(document.querySelectorAll(".slide-section"));
+    const navPills = Array.from(document.querySelectorAll(".nav-pill"));
+    const deckControls = document.getElementById("deckControls");
+    const slideCounter = document.getElementById("slideCounter");
+
+    function updateSlideView() {
+      slides.forEach((s, i) => {
+        s.classList.toggle("hidden", deckMode && i !== activeSlide);
+      });
+      navPills.forEach((p, i) => {
+        const active = i === activeSlide;
+        p.classList.toggle("border-[var(--error)]", active);
+        p.classList.toggle("text-[var(--foreground)]", active);
+        p.classList.toggle("font-semibold", active);
+        p.classList.toggle("border-[var(--border)]", !active);
+        p.classList.toggle("text-[var(--muted-foreground)]", !active);
+      });
+      slideCounter.textContent = `${activeSlide + 1} / ${slides.length}`;
+    }
+
+    function setMode(isDeck) {
+      deckMode = isDeck;
+      document.getElementById("modeReport").setAttribute("aria-selected", String(!isDeck));
+      document.getElementById("modeDeck").setAttribute("aria-selected", String(isDeck));
+      document.getElementById("modeReport").className = !isDeck
+        ? "px-2.5 py-1 rounded font-medium bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer"
+        : "px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer";
+      document.getElementById("modeDeck").className = isDeck
+        ? "px-2.5 py-1 rounded font-medium bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer"
+        : "px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer";
+      deckControls.classList.toggle("hidden", !isDeck);
+      deckControls.classList.toggle("flex", isDeck);
+      updateSlideView();
+      if (isDeck) window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.getElementById("modeReport").addEventListener("click", () => setMode(false));
+    document.getElementById("modeDeck").addEventListener("click", () => setMode(true));
+    document.getElementById("prevSlide").addEventListener("click", () => {
+      activeSlide = (activeSlide - 1 + slides.length) % slides.length;
+      updateSlideView();
+    });
+    document.getElementById("nextSlide").addEventListener("click", () => {
+      activeSlide = (activeSlide + 1) % slides.length;
+      updateSlideView();
+    });
+    navPills.forEach(p => {
+      p.addEventListener("click", () => {
+        activeSlide = Number(p.dataset.slide);
+        updateSlideView();
+        if (!deckMode) {
+          document.getElementById(`slide-${activeSlide}`).scrollIntoView({ behavior: "smooth", block: "start" });
+        } else {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      });
+    });
+    document.addEventListener("keydown", e => {
+      if (!deckMode) return;
+      if (e.key === "ArrowRight") { activeSlide = Math.min(slides.length - 1, activeSlide + 1); updateSlideView(); }
+      if (e.key === "ArrowLeft") { activeSlide = Math.max(0, activeSlide - 1); updateSlideView(); }
+    });
+
+    // ========= 3. PROGRESSIVE DECEMBER WAVE CHART =========
+    let waveIdx = 30;
+    let waveView = "daily";
+    let waveTimer = null;
+    const waveSvg = document.getElementById("mainWaveSvg");
+    const daySlider = document.getElementById("daySlider");
+    const waveReadout = document.getElementById("waveReadout");
+
+    function drawWave(upto) {
+      const W = 880, H = 280, padL = 52, padR = 24, padT = 32, padB = 34;
+      const plotW = W - padL - padR, plotH = H - padT - padB;
+      const step = plotW / DAILY.length;
+
+      let cum = 0;
+      const cumArr = DAILY.map(d => (cum += d.tot));
+      waveReadout.textContent = `${DAILY[upto].d} · ${DAILY[upto].tot} posts that day · ${cumArr[upto].toLocaleString()} cumulative`;
+
+      let svg = "";
+      if (waveView === "daily") {
+        const maxV = 245;
+        [0, 50, 100, 150, 200].forEach(g => {
+          const y = padT + plotH - (g / maxV) * plotH;
+          svg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="var(--card-border)" stroke-dasharray="3 3" />`;
+          svg += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="12" fill="var(--muted-foreground)">${g}</text>`;
+        });
+
+        let pts = [];
+        for (let i = 0; i < DAILY.length; i++) {
+          const d = DAILY[i];
+          const x = padL + i * step + 3;
+          const bw = Math.max(step - 6, 10);
+          const h = (d.tot / maxV) * plotH;
+          const y = padT + plotH - h;
+          const active = i <= upto;
+          const fill = !active ? "var(--border)" : (i >= 27 && i <= 29 ? "var(--error)" : (i >= 11 && i <= 14 ? "var(--warning)" : "var(--chart-1)"));
+          const op = active ? (i === upto ? "1" : "0.86") : "0.16";
+          svg += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="3" fill="${fill}" opacity="${op}">
+            <title>${d.d}: ${d.tot} policy-ban posts (Cumulative: ${cumArr[i]})</title></rect>`;
+          if (active) pts.push(`${(x + bw / 2).toFixed(1)},${y.toFixed(1)}`);
+          if (active && d.note) {
+            svg += `<text x="${(x + bw / 2).toFixed(1)}" y="${Math.max(18, y - 9).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="700" fill="${i === 28 ? 'var(--error)' : 'var(--warning)'}">${d.note}</text>`;
+          }
+          if (i % 3 === 0 || i === 28 || i === 30) {
+            svg += `<text x="${(x + bw / 2).toFixed(1)}" y="${H - 8}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${d.d.replace("Dec ", "12/")}</text>`;
+          }
+        }
+        if (pts.length > 1) {
+          svg += `<polyline fill="none" stroke="var(--error)" stroke-width="2.5" points="${pts.join(" ")}" />`;
+        }
+      } else if (waveView === "cumulative") {
+        const maxC = 4000;
+        [0, 1000, 2000, 3000, 4000].forEach(g => {
+          const y = padT + plotH - (g / maxC) * plotH;
+          svg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="var(--card-border)" stroke-dasharray="3 3" />`;
+          svg += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="12" fill="var(--muted-foreground)">${g.toLocaleString()}</text>`;
+        });
+        let pts = [];
+        for (let i = 0; i <= upto; i++) {
+          const x = padL + i * step + step / 2;
+          const y = padT + plotH - (cumArr[i] / maxC) * plotH;
+          pts.push(`${x.toFixed(1)},${y.toFixed(1)}`);
+        }
+        if (pts.length > 1) {
+          const firstX = padL + step / 2;
+          const lastX = padL + upto * step + step / 2;
+          const baseY = padT + plotH;
+          svg += `<polygon points="${firstX},${baseY} ${pts.join(" ")} ${lastX},${baseY}" fill="var(--error)" opacity="0.16" />`;
+          svg += `<polyline fill="none" stroke="var(--error)" stroke-width="3" points="${pts.join(" ")}" />`;
+          const lastY = padT + plotH - (cumArr[upto] / maxC) * plotH;
+          svg += `<circle cx="${lastX}" cy="${lastY}" r="5" fill="var(--error)" />`;
+          svg += `<text x="${Math.min(W - 80, lastX)}" y="${Math.max(18, lastY - 12)}" text-anchor="middle" font-size="13" font-weight="700" fill="var(--error)">${cumArr[upto].toLocaleString()} posts</text>`;
+        }
+        DAILY.forEach((d, i) => {
+          if (i % 5 === 0 || i === 30) {
+            const x = padL + i * step + step / 2;
+            svg += `<text x="${x.toFixed(1)}" y="${H - 8}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${d.d.replace("Dec ", "12/")}</text>`;
+          }
+        });
+      } else {
+        // 3-Sub Unbiased /new Surge Comparison (Zero backfill distortion!)
+        const maxV = 125;
+        [0, 30, 60, 90, 120].forEach(g => {
+          const y = padT + plotH - (g / maxV) * plotH;
+          svg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="var(--card-border)" stroke-dasharray="3 3" />`;
+          svg += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="12" fill="var(--muted-foreground)">${g}</text>`;
+        });
+        const series = [
+          {key:"idb", label:"r/InstagramDisabledBans (/new Dec 20–30: +41%)", color:"var(--error)"},
+          {key:"fmi", label:"r/FixMyInstagram (/new Dec 11–30: +31%)", color:"var(--warning)"},
+          {key:"fb",  label:"r/facebook Policy Bans (/new Dec 2–30: +77%)", color:"var(--primary)"}
+        ];
+        series.forEach((s, si) => {
+          let pts = [];
+          for (let i = 0; i <= upto && i <= 29; i++) {
+            const v = DAILY[i][s.key];
+            if (v === null) continue;
+            // Skip partial first edge days (Dec 1 FB, Dec 10 FMI, Dec 19 IDB)
+            if ((s.key === "idb" && i < 19) || (s.key === "fmi" && i < 10) || (s.key === "fb" && i < 1)) continue;
+            const x = padL + i * step + step / 2;
+            const y = padT + plotH - (v / maxV) * plotH;
+            pts.push(`${x.toFixed(1)},${y.toFixed(1)}`);
+            if (i === 28) {
+              svg += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.5" fill="${s.color}" />`;
+            }
+          }
+          if (pts.length > 1) {
+            svg += `<polyline fill="none" stroke="${s.color}" stroke-width="2.75" points="${pts.join(" ")}" />`;
+          }
+          // Legend
+          svg += `<rect x="${padL + 8}" y="${10 + si * 18}" width="10" height="10" rx="2" fill="${s.color}" />`;
+          svg += `<text x="${padL + 24}" y="${19 + si * 18}" font-size="12" fill="var(--foreground)">${s.label}</text>`;
+        });
+        // Vertical marker on Dec 29
+        const x29 = padL + 28 * step + step / 2;
+        if (upto >= 28) {
+          svg += `<line x1="${x29}" y1="${padT}" x2="${x29}" y2="${padT + plotH}" stroke="var(--error)" stroke-dasharray="4 3" />`;
+          svg += `<text x="${x29}" y="${padT - 8}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--error)">Dec 29 Triple Peak</text>`;
+        }
+        DAILY.forEach((d, i) => {
+          if (i % 5 === 0 || i === 28 || i === 29) {
+            const x = padL + i * step + step / 2;
+            svg += `<text x="${x.toFixed(1)}" y="${H - 8}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${d.d.replace("Dec ", "12/")}</text>`;
+          }
+        });
+      }
+      waveSvg.innerHTML = svg;
+    }
+
+    function playWave() {
+      if (waveTimer) clearInterval(waveTimer);
+      waveIdx = 0;
+      daySlider.value = 0;
+      drawWave(0);
+      waveTimer = setInterval(() => {
+        waveIdx++;
+        daySlider.value = waveIdx;
+        drawWave(waveIdx);
+        if (waveIdx >= DAILY.length - 1) {
+          clearInterval(waveTimer);
+          waveTimer = null;
+        }
+      }, 85);
+    }
+
+    document.getElementById("wavePlay").addEventListener("click", playWave);
+    document.getElementById("wavePause").addEventListener("click", () => {
+      if (waveTimer) { clearInterval(waveTimer); waveTimer = null; }
+    });
+    daySlider.addEventListener("input", () => {
+      if (waveTimer) { clearInterval(waveTimer); waveTimer = null; }
+      waveIdx = Number(daySlider.value);
+      drawWave(waveIdx);
+    });
+    document.querySelectorAll(".wave-view").forEach(btn => {
+      btn.addEventListener("click", () => {
+        waveView = btn.dataset.view;
+        document.querySelectorAll(".wave-view").forEach(b => {
+          const on = b.dataset.view === waveView;
+          b.className = on
+            ? "wave-view px-2 py-1 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-medium cursor-pointer"
+            : "wave-view px-2 py-1 rounded text-[var(--muted-foreground)] cursor-pointer";
+        });
+        drawWave(waveIdx);
+      });
+    });
+
+    // ========= 4. TIP OF THE ICEBERG SCALE AMPLIFIER =========
+    const ICE_SCENARIOS = [
+      {mult:25,   label:"1 in 25 (4.0%)",   analogy:"Equivalent to wiping out every resident of a small U.S. city in a single month."},
+      {mult:100,  label:"1 in 100 (1.0%)",  analogy:"Larger than the entire population of Pittsburgh, Orlando, or Newcastle locked out in 31 days."},
+      {mult:200,  label:"1 in 200 (0.5%)",  analogy:"Equivalent to deleting the entire population of Boston or Glasgow from Meta in December."},
+      {mult:500,  label:"1 in 500 (0.2%)",  analogy:"Roughly the entire population of Philadelphia or Barcelona swept up in one month."},
+      {mult:1000, label:"1 in 1,000 (0.1%)",analogy:"Over 3.1 million people—more than the entire population of Chicago or Madrid."}
+    ];
+    const icebergSlider = document.getElementById("icebergSlider");
+    const icebergSvg = document.getElementById("icebergSvg");
+
+    function updateIceberg(idx) {
+      const sc = ICE_SCENARIOS[idx];
+      const implied = 3158 * sc.mult;
+      const perHour = Math.round(implied / (31 * 24));
+      document.getElementById("icebergRateLabel").textContent = sc.label;
+      document.getElementById("icebergTotal").textContent = implied.toLocaleString();
+      document.getElementById("icebergPace").textContent = `≈ ${perHour.toLocaleString()} accounts locked out every single hour`;
+      document.getElementById("icebergAnalogy").textContent = sc.analogy;
+
+      // Dynamic underwater iceberg width/depth scaling
+      const scaleF = 0.42 + (idx / 4) * 0.58;
+      const underW = Math.round(180 + scaleF * 290);
+      const underH = Math.round(120 + scaleF * 100);
+      const cx = 300;
+      const waterY = 104;
+
+      icebergSvg.innerHTML = `
+        <!-- Sky & Ocean split -->
+        <rect x="0" y="0" width="600" height="${waterY}" fill="var(--background)" />
+        <rect x="0" y="${waterY}" width="600" height="${340 - waterY}" fill="var(--primary)" opacity="0.10" />
+        <line x1="0" y1="${waterY}" x2="600" y2="${waterY}" stroke="var(--primary)" stroke-width="2" stroke-dasharray="6 4" />
+        <text x="14" y="${waterY - 8}" font-size="12" font-weight="600" fill="var(--muted-foreground)">SURFACE: VISIBLE ON REDDIT</text>
+        <text x="14" y="${waterY + 18}" font-size="12" font-weight="600" fill="var(--primary)">BELOW SURFACE: UNREPORTED GLOBAL VICTIMS</text>
+
+        <!-- Visible Tip -->
+        <polygon points="${cx},26 ${cx - 42},${waterY} ${cx + 46},${waterY}" fill="var(--error)" opacity="0.92" />
+        <text x="${cx}" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="var(--primary-foreground)">3,158</text>
+        <text x="${cx + 62}" y="58" font-size="12" font-weight="700" fill="var(--error)">3,158 Verified Redditors</text>
+        <text x="${cx + 62}" y="75" font-size="12" fill="var(--muted-foreground)">(10 subs · Dec 1–31, 2026)</text>
+
+        <!-- Massive Submerged Iceberg -->
+        <polygon points="${cx - 42},${waterY} ${cx + 46},${waterY} ${cx + underW/2},${waterY + underH * 0.55} ${cx + underW*0.32},${waterY + underH} ${cx - underW*0.36},${waterY + underH * 0.94} ${cx - underW/2},${waterY + underH * 0.45}"
+          fill="var(--error)" opacity="0.24" stroke="var(--error)" stroke-width="2" />
+        <text x="${cx}" y="${waterY + underH * 0.48}" text-anchor="middle" font-size="24" font-weight="800" fill="var(--foreground)">~${implied.toLocaleString()}</text>
+        <text x="${cx}" y="${waterY + underH * 0.48 + 22}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--error)">Implied Global Dec Victims (${sc.mult}× multiplier)</text>
+        <text x="${cx}" y="${waterY + underH * 0.48 + 40}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${perHour.toLocaleString()} accounts / hour · Scenario Model</text>
+      `;
+    }
+
+    icebergSlider.addEventListener("input", () => updateIceberg(Number(icebergSlider.value)));
+    document.querySelectorAll(".ice-preset").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const idx = Number(btn.dataset.idx);
+        icebergSlider.value = idx;
+        updateIceberg(idx);
+      });
+    });
+
+    // ========= 5. PROGRESSIVE REASON BARS =========
+    const reasonsEl = document.getElementById("reasonsBars");
+    function renderReasons(animate = true) {
+      reasonsEl.innerHTML = REASONS.map((r, i) => `
+        <div class="space-y-1">
+          <div class="flex items-baseline justify-between gap-2 text-xs">
+            <span class="font-semibold text-[var(--foreground)]">${i === 0 ? "⚠ " : ""}${r.name}</span>
+            <span class="font-mono tabular-nums font-bold" style="color:${r.accent}">${r.users} users (${r.pct}%)</span>
+          </div>
+          <div class="w-full h-3 rounded bg-[var(--background)] overflow-hidden border border-[var(--card-border)]">
+            <div class="bar-fill h-full rounded" data-target="${(r.pct / 45 * 100).toFixed(1)}" style="width:${animate ? '0%' : (r.pct / 45 * 100).toFixed(1) + '%'}; background:${r.accent}"></div>
+          </div>
+          <div class="text-xs text-[var(--muted-foreground)]">${r.note}</div>
+        </div>
+      `).join("");
+      if (animate) {
+        requestAnimationFrame(() => {
+          setTimeout(() => {
+            reasonsEl.querySelectorAll(".bar-fill").forEach(el => {
+              el.style.width = el.dataset.target + "%";
+            });
+          }, 40);
+        });
+      }
+    }
+    document.getElementById("replayReasons").addEventListener("click", () => renderReasons(true));
+
+    // ========= 6. 47-COUNTRY WORLD HOTSPOT MAP =========
+    const worldSvg = document.getElementById("worldMapSvg");
+    const mapTooltip = document.getElementById("mapTooltip");
+    const countryList = document.getElementById("countryList");
+
+    function renderWorldMap() {
+      // Clean minimalist continent silhouettes (schematic Mercator/Robinson projection in 800x390)
+      const continents = `
+        <g fill="var(--card)" stroke="var(--border)" stroke-width="1.2">
+          <!-- North America -->
+          <path d="M55,62 L135,44 L235,54 L268,94 L232,142 L192,188 L178,215 L154,212 L132,175 L96,144 L66,102 Z" />
+          <!-- Greenland -->
+          <path d="M262,24 L318,22 L332,56 L290,72 L264,54 Z" />
+          <!-- South America -->
+          <path d="M196,222 L248,226 L296,262 L286,312 L252,362 L230,360 L214,310 L196,264 Z" />
+          <!-- Europe -->
+          <path d="M356,96 L392,70 L452,66 L488,92 L476,138 L442,158 L404,154 L366,146 L354,120 Z" />
+          <!-- Africa -->
+          <path d="M358,168 L434,162 L472,192 L494,244 L458,328 L424,332 L396,274 L356,224 Z" />
+          <!-- Asia -->
+          <path d="M478,66 L615,52 L726,84 L718,154 L678,202 L638,242 L592,232 L564,228 L532,196 L484,186 L466,144 Z" />
+          <!-- SE Asia Islands -->
+          <path d="M614,246 L678,248 L684,264 L616,264 Z" />
+          <!-- Australia & NZ -->
+          <path d="M628,274 L716,272 L726,322 L668,334 L624,310 Z" />
+          <path d="M736,322 L754,328 L746,348 L732,340 Z" />
+        </g>
+        <!-- Subtle lat/lon grid -->
+        <g stroke="var(--card-border)" stroke-width="0.6" stroke-dasharray="3 4" opacity="0.7">
+          <line x1="0" y1="195" x2="800" y2="195" />
+          <line x1="400" y1="0" x2="400" y2="390" />
+        </g>
+      `;
+
+      let pins = "";
+      // Render smallest first so biggest hubs sit cleanly on top
+      const sortedPins = [...COUNTRIES].sort((a, b) => a.n - b.n);
+      sortedPins.forEach((c, idx) => {
+        const r = Math.max(3.5, Math.min(20, 2.8 + Math.sqrt(c.n) * 1.55));
+        const isMajor = c.n >= 18;
+        const fill = c.n >= 80 ? "var(--error)" : (c.n >= 18 ? "var(--warning)" : "var(--primary)");
+        if (isMajor) {
+          pins += `<circle cx="${c.x}" cy="${c.y}" r="${r.toFixed(1)}" fill="none" stroke="${fill}" stroke-width="1.5" class="pulse-ring" style="animation-delay:${(idx % 5) * 0.35}s" />`;
+        }
+        pins += `<circle cx="${c.x}" cy="${c.y}" r="${r.toFixed(1)}" fill="${fill}" opacity="${isMajor ? '0.82' : '0.7'}" stroke="var(--background)" stroke-width="1.2"
+          class="map-pin cursor-pointer" tabindex="0" role="button" aria-label="${c.name}: ${c.n} unique banned users"
+          data-name="${c.name}" data-n="${c.n}" data-note="${c.note || c.region}" />`;
+      });
+
+      // Top 6 crisp labels
+      const topLabels = [
+        {name:"India: 127", x:562, y:176, color:"var(--error)"},
+        {name:"US: 80", x:165, y:126, color:"var(--error)"},
+        {name:"EU: 80", x:418, y:96, color:"var(--warning)"},
+        {name:"Canada: 34", x:182, y:76, color:"var(--foreground)"},
+        {name:"Australia: 33", x:678, y:278, color:"var(--foreground)"},
+        {name:"UK: 26", x:336, y:102, color:"var(--foreground)"}
+      ];
+      topLabels.forEach(l => {
+        pins += `<text x="${l.x}" y="${l.y}" text-anchor="middle" font-size="12" font-weight="700" fill="${l.color}">${l.name}</text>`;
+      });
+
+      worldSvg.innerHTML = continents + pins;
+      worldSvg.querySelectorAll(".map-pin").forEach(pin => {
+        const show = () => {
+          const pct = ((Number(pin.dataset.n) / 414) * 100).toFixed(1);
+          mapTooltip.textContent = `${pin.dataset.name}: ${pin.dataset.n} users (${pct}% of disclosed) — ${pin.dataset.note}`;
+        };
+        pin.addEventListener("mouseenter", show);
+        pin.addEventListener("click", show);
+        pin.addEventListener("focus", show);
+      });
+    }
+
+    function renderCountryList(filter = "") {
+      const q = filter.trim().toLowerCase();
+      const filtered = COUNTRIES.filter(c => c.name.toLowerCase().includes(q) || c.region.toLowerCase().includes(q));
+      if (!filtered.length) {
+        countryList.innerHTML = `<div class="p-3 text-center text-[var(--muted-foreground)]">No countries match "${filter}".</div>`;
+        return;
+      }
+      countryList.innerHTML = filtered.map(c => {
+        const pct = ((c.n / 414) * 100).toFixed(1);
+        const w = Math.max(3, (c.n / 127) * 100).toFixed(1);
+        const col = c.n >= 80 ? "var(--error)" : (c.n >= 20 ? "var(--warning)" : "var(--primary)");
+        return `
+          <div class="p-1.5 rounded bg-[var(--background)] border border-[var(--card-border)]">
+            <div class="flex justify-between gap-2">
+              <span class="font-medium truncate">${c.name}</span>
+              <span class="font-mono tabular-nums font-bold shrink-0">${c.n} <span class="text-[var(--muted-foreground)] font-normal">(${pct}%)</span></span>
+            </div>
+            <div class="w-full h-1.5 rounded bg-[var(--card)] mt-1 overflow-hidden">
+              <div class="h-full rounded" style="width:${w}%; background:${col}"></div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+    document.getElementById("countrySearch").addEventListener("input", e => renderCountryList(e.target.value));
+
+    // ========= 7. APPEAL GAUNTLET + REAL QUOTES =========
+    function renderGauntlet() {
+      document.getElementById("gauntletList").innerHTML = GAUNTLET.map(g => `
+        <div class="p-2.5 rounded bg-[var(--background)] border border-[var(--card-border)] space-y-1">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-mono font-bold" style="color:${g.color}">${g.step}</span>
+            <span class="font-mono tabular-nums font-bold">${g.count} posts (${g.pct}%)</span>
+          </div>
+          <div class="text-[var(--foreground)] font-medium">${g.label}</div>
+          <div class="w-full h-2 rounded bg-[var(--card)] overflow-hidden">
+            <div class="h-full rounded" style="width:${(g.pct / 18 * 100).toFixed(1)}%; background:${g.color}"></div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderQuotes(cat = "all") {
+      const list = cat === "all" ? QUOTES : QUOTES.filter(q => q.cat === cat);
+      document.getElementById("quotesWall").innerHTML = list.map(q => `
+        <article class="p-3 rounded bg-[var(--background)] border border-[var(--card-border)] flex flex-col justify-between gap-2">
+          <p class="font-semibold text-[var(--foreground)] leading-snug">“${q.title}”</p>
+          <div class="flex items-center justify-between text-[var(--muted-foreground)] font-mono">
+            <span>${q.sub} · ${q.date}</span>
+            <span>↑${q.up} · ${q.cmts} cmts</span>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    document.querySelectorAll(".q-filter").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const cat = btn.dataset.cat;
+        document.querySelectorAll(".q-filter").forEach(b => {
+          const on = b.dataset.cat === cat;
+          b.className = on
+            ? "q-filter px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-medium cursor-pointer"
+            : "q-filter px-2 py-0.5 rounded border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer";
+        });
+        renderQuotes(cat);
+      });
+    });
+
+    // ========= INIT ALL (static, no auto-run) =========
+    updateIceberg(2);
+    renderReasons(false);
+    renderWorldMap();
+    renderCountryList("");
+    renderGauntlet();
+    renderQuotes("all");
+    drawWave(DAILY.length - 1);
+  </script>
+</body>
+</html>
