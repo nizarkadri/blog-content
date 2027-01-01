@@ -18,12 +18,23 @@ See **[FINDINGS.md](./FINDINGS.md)** for the complete audited report, methodolog
 
 ---
 
+## Active Publishable Blog Post
+
+The publish-ready article and active visuals live at the repository paths required by `scripts/build-index.mjs` and `nizarsway.com`:
+
+- Article: **[`posts/meta-ai-ban-wave-dec-2026.md`](../posts/meta-ai-ban-wave-dec-2026.md)**
+- Active media: `../images/meta-ban-no-human.webp`, `../images/meta-ban-no-human-cover.webp`, `../images/meta-ban-reasons.webp`, `../images/meta-ban-scale.webp`, `../images/meta-ban-every-6-minutes.webp`, and `../images/og/meta-ai-ban-wave-dec-2026.jpg`
+
+---
+
 ## Directory Structure
 
 ```text
 meta-ban-wave-dec-2026/
 ├── README.md                                  # This index
 ├── FINDINGS.md                                # Complete audited findings & methodology report
+├── drafts/
+│   └── meta-ai-ban-wave-dec-2026.charts-version.md  # Preserved earlier 5-chart draft version
 ├── data/
 │   ├── clean/
 │   │   ├── meta_bans_dec2026_clean.csv        # 3,871 verified Meta policy/AI ban posts (15 columns)
@@ -42,10 +53,19 @@ meta-ban-wave-dec-2026/
 │   ├── analyze_dataset.py                     # Full merge, dedup, incident/platform/reason/location/gender audit
 │   ├── collect_redditapis.py                  # RedditAPIs Phase 1–3 collector (requires local REDDITAPIS_API_KEY)
 │   ├── backfill_early_dec.py                  # Geography-neutral Dec 1–19 backfill collector
-│   └── collect_early_dec_comments.py          # Dec 1–19 thread comment collector
+│   ├── collect_early_dec_comments.py          # Dec 1–19 thread comment collector
+│   ├── mine_stories.py                        # Story/quote miner across clean & raw Dec 2026 Reddit posts
+│   └── render_visuals.mjs                     # Renders the archived 5 static editorial charts + OG card
 └── visuals/
     ├── meta_ban_wave_motion_studio.html       # Standalone dark 5-reel canvas motion studio (paused by default)
-    └── meta_ban_wave_web_embed.html           # Standalone dark 5-section interactive report (paused by default)
+    ├── meta_ban_wave_web_embed.html           # Standalone dark 5-section interactive report (paused by default)
+    └── charts/                                # Archived earlier 5-chart static visuals & chart OG card
+        ├── meta-ai-ban-wave-hero.webp
+        ├── meta-ai-appeal-loop.webp
+        ├── meta-ban-reasons-chart.webp
+        ├── meta-dec2026-surge-chart.webp
+        ├── meta-ban-patterns-cascade-geo.webp
+        └── meta-ai-ban-wave-dec-2026-og-charts.jpg
 ```
 
 ## Reproducing the Audit Locally
