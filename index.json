@@ -54,12 +54,12 @@
         "AI Safety",
         "Digital Rights"
       ],
-      "coverImage": "images/meta-ai-ban-wave-hero.webp",
+      "coverImage": "images/meta-ban-no-human-cover.webp",
       "ogImage": "images/og/meta-ai-ban-wave-dec-2026.jpg",
       "author": "Nizar Kadri",
       "readingTime": 12,
       "featured": false,
-      "wordCount": 2457
+      "wordCount": 2356
     },
     {
       "slug": "uncensored-models-who-reads-your-prompts",
