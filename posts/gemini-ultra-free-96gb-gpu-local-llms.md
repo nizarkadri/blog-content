@@ -1,5 +1,6 @@
 ---
 title: "You're Paying for a 96 GB Blackwell GPU Inside Google AI Ultra (And Almost Nobody Uses It)"
+seoTitle: "Google AI Ultra Includes a 96 GB Colab GPU for Local LLMs"
 date: 2026-12-05
 slug: gemini-ultra-free-96gb-gpu-local-llms
 excerpt: "Google AI Ultra quietly bundles 1,000–2,000 monthly Colab compute units, 96 GB NVIDIA RTX PRO 6000 Blackwell GPUs, and 20 TB of Drive. Here's the real math—and how to run private, uncensored, and abliterated local LLMs on it for $0 extra."

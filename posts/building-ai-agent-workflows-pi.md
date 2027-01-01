@@ -1,5 +1,6 @@
 ---
 title: "Building AI Agent Workflows with Pi: Small Models, Sharp Tools"
+seoTitle: "How to Build AI Agent Workflows with Pi and Small Models"
 date: 2025-10-26
 slug: building-ai-agent-workflows-pi
 excerpt: "How I design agent workflows that stay cheap and reliable, deterministic tools, tiny models for routing, and human checkpoints before anything ships."

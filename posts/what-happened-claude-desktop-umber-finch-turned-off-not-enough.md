@@ -1,5 +1,6 @@
 ---
 title: "What Actually Happened With Claude Desktop's \"Umber Finch\"—and Why \"We Turned Off the Test\" Isn't Enough"
+seoTitle: "Umber Finch Is Off, but Is It Still on Your Computer?"
 date: 2026-12-27T16:00:00Z
 slug: what-happened-claude-desktop-umber-finch-turned-off-not-enough
 excerpt: "Turning off Umber Finch's remote flag doesn't delete the binary. Why trading browser sandboxes for desktop AI apps is risky in 2027, plus how to harden now."

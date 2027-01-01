@@ -1,5 +1,6 @@
 ---
 title: "The Glass House of Frontier AI: Blaming China While Shipping an Encrypted Scanner"
+seoTitle: "Umber Finch and China: The AI Privacy Double Standard"
 date: 2026-12-27T19:00:00Z
 slug: glass-house-frontier-ai-blaming-china-encrypted-scanner
 excerpt: "Western AI labs spent years warning against Chinese software while Anthropic shipped an encrypted 153-query scanner. The hypocrisy and AI power asymmetry."

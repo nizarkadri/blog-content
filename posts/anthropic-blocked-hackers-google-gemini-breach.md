@@ -1,5 +1,6 @@
 ---
 title: "Hackers Hit Google and Anthropic in the Same Week. Only One Got Robbed."
+seoTitle: "Anthropic Hack Attempt: What Reuters Says Was Blocked"
 date: 2026-12-30T18:00:00Z
 slug: anthropic-blocked-hackers-google-gemini-breach
 excerpt: "A day after Google admitted losing Gemini 4 code, Reuters reported that Anthropic blocked similar break-in attempts. Here is what that claim rests on, what Anthropic has published about its defenses, and why I'm not handing out a trophy yet."

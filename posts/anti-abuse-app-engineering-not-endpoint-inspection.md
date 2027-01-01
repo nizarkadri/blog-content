@@ -1,5 +1,6 @@
 ---
 title: "Anti-Abuse Is an App Engineering Problem, Not a License to Inspect Your Users' Machines"
+seoTitle: "How to Stop AI Account Farming Without Scanning Users"
 date: 2026-12-27T18:00:00Z
 slug: anti-abuse-app-engineering-not-endpoint-inspection
 excerpt: "Account farming is real, but turning Claude Desktop into a 153-query OS scanner is bad engineering. Why client probing fails and how server anti-abuse works."

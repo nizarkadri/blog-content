@@ -1,5 +1,6 @@
 ---
 title: "105 Tokens/Sec on a 180B Model: Running Giant Open-Weight LLMs on Colab's 96 GB Blackwell GPU"
+seoTitle: "Run a 180B LLM on Google Colab's 96 GB GPU at 105 Tokens/Sec"
 date: 2026-12-04
 slug: 180b-moe-local-llm-colab-blackwell-speedups
 excerpt: "Real measured benchmarks from running a 79 GB 180B MoE model at 256K context on Google Colab's RTX PRO 6000—plus two-stage Drive-to-NVMe caching, 5-second cold loads, and surviving peak-hour GPU contention."

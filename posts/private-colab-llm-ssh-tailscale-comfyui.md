@@ -1,5 +1,6 @@
 ---
 title: "Zero-Tunnel Private AI: Wire Colab's 96 GB GPU Straight to Localhost (SSH, Tailscale & ComfyUI Bonus)"
+seoTitle: "Connect Google Colab's GPU to Localhost with SSH, No ngrok"
 date: 2026-12-03
 slug: private-colab-llm-ssh-tailscale-comfyui
 excerpt: "Stop piping private code through ngrok. How to bridge Google Colab's 96 GB GPU straight to localhost:8000 over encrypted SSH + Tailscale, connect coding agents, and flip it into a Wan 2.2 video studio."

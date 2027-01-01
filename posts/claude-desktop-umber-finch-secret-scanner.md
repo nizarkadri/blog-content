@@ -1,5 +1,6 @@
 ---
 title: "They Couldn't Catch the Thieves, So They Searched Everyone's House: Inside Claude Desktop's Hidden Scanner"
+seoTitle: "Claude Desktop's Hidden Scanner: What Umber Finch Checked"
 date: 2026-12-27T20:00:00Z
 slug: claude-desktop-umber-finch-secret-scanner
 excerpt: "Anthropic shipped a hidden scanner called Umber Finch in Claude Desktop on Windows and macOS running 153 OS queries. The evidence, GDPR risk, and fallout."

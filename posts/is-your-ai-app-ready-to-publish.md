@@ -1,5 +1,6 @@
 ---
 title: "Is Your AI App Ready to Publish? You Might Be Missing Something"
+seoTitle: "Google OAuth Error 403 access_denied: Fix Your AI App"
 date: 2026-12-16
 slug: is-your-ai-app-ready-to-publish
 excerpt: "Your AI app works on your laptop. Then someone else connects Google Drive and gets Error 403: access_denied. Here's what to fix before you launch."

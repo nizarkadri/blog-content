@@ -1,5 +1,6 @@
 ---
 title: "Follow the Margins: Why Competitive Pressure Is Turning Frontier AI Labs Into Anti-Cheat Companies"
+seoTitle: "Why Anthropic Built Umber Finch: Margins and Resellers"
 date: 2026-12-27T17:00:00Z
 slug: follow-the-margins-frontier-ai-anti-cheat-companies
 excerpt: "Subsidized plans, cheaper Chinese models, and distillation fears pushed Anthropic into anti-cheat tactics. Follow the margins and avoid the proxy trap."

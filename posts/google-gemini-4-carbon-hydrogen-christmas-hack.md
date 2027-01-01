@@ -1,5 +1,6 @@
 ---
 title: "The Christmas Heist at Google: Hackers Stole Gemini 4 Carbon and Hydrogen Code. Should You Panic?"
+seoTitle: "Gemini 4 Code Stolen: What Google Has and Hasn't Confirmed"
 date: 2026-12-29
 slug: google-gemini-4-carbon-hydrogen-christmas-hack
 excerpt: "On December 24 and 25, 2026, an attacker used one employee credential to copy code from Gemini 4 Hydrogen and Carbon. Here is what Google confirmed, what it still won't say about model weights, and what it means if you build on Gemini."

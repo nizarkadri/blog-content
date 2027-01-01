@@ -8,6 +8,7 @@ const ROOT = path.resolve(__dirname, '..');
 const POSTS_DIR = path.join(ROOT, 'posts');
 const INDEX_PATH = path.join(ROOT, 'index.json');
 const SLUG_RE = /^[a-z0-9-]+$/;
+const SEO_TITLE_MAX = 60; // Google usually cuts search titles off around here
 
 function parseYamlScalar(raw) {
   const s = raw.trim();
@@ -161,6 +162,7 @@ function buildIndex() {
     .sort((a, b) => a.localeCompare(b));
 
   const seenSlugs = new Set();
+  const seenSeoTitles = new Map();
   const posts = files.map((fileName) => {
     const fileSlug = fileName.replace(/\.md$/, '');
     const raw = fs.readFileSync(path.join(POSTS_DIR, fileName), 'utf8');
@@ -182,6 +184,18 @@ function buildIndex() {
     const excerpt = String(data.excerpt ?? '').trim();
     if (!title) throw new Error(`${fileName}: missing required "title"`);
     if (!excerpt) throw new Error(`${fileName}: missing required "excerpt"`);
+
+    // Every post needs its own search title. See "Search titles" in README.md.
+    const seoTitle = String(data.seoTitle ?? '').trim();
+    if (!seoTitle) {
+      throw new Error(`${fileName}: missing required "seoTitle" (the title Google shows, see "Search titles" in README.md)`);
+    }
+    if (seoTitle.length > SEO_TITLE_MAX) {
+      throw new Error(`${fileName}: "seoTitle" has ${seoTitle.length} characters, the limit is ${SEO_TITLE_MAX}`);
+    }
+    const sameSeoTitle = seenSeoTitles.get(seoTitle.toLowerCase());
+    if (sameSeoTitle) throw new Error(`${fileName}: "seoTitle" is already used by ${sameSeoTitle}`);
+    seenSeoTitles.set(seoTitle.toLowerCase(), fileName);
 
     const parsedDate = data.date ? new Date(String(data.date)) : null;
     if (!parsedDate || Number.isNaN(parsedDate.getTime())) {

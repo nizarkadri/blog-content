@@ -1,5 +1,6 @@
 ---
 title: "Inside Umber Finch: How Claude Desktop Decrypts and Runs Its 153-Query WASM Scanner"
+seoTitle: "Umber Finch Teardown: Claude Desktop's WASM Scanner Decoded"
 date: 2026-12-27T19:30:00Z
 slug: inside-umber-finch-wasm-reverse-engineering-teardown
 excerpt: "Technical teardown of Claude Desktop 20.3155.1's encrypted Umber Finch module: 4-block AES-256-GCM container, 61.7 KB WASM payload, and 153 Windows queries."

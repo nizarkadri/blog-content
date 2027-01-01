@@ -32,6 +32,7 @@ To publish a new post:
 ```yaml
 ---
 title: "Post Title"
+seoTitle: "Plain Search Title, 60 Characters or Less"
 date: 2026-12-06
 slug: my-post-slug
 excerpt: "One or two concise sentences shown in cards, SEO, and OG descriptions."
@@ -45,6 +46,17 @@ featured: false
 
 - **Inline images**: place images in `images/` and reference them in `posts/<slug>.md` as `![Alt text](../images/my-diagram.webp)` (so they preview cleanly on GitHub and resolve to `https://raw.githubusercontent.com/nizarkadri/blog-content/main/images/my-diagram.webp` on `nizarsway.com`).
 - **Social cards (`og:image` / `twitter:image`)**: drop an optional `1200x630` JPEG at `images/og/<slug>.jpg`. If omitted, `nizarsway.com` automatically generates a dynamic 1200x630 PNG card via `app/(root)/blog/[slug]/opengraph-image.tsx`.
+
+## Search titles (required)
+
+Every post needs a `seoTitle`. It is the title Google and the browser tab show. The `title` stays as the headline on the page, in the blog list and on social cards, so it can be as creative as you like.
+
+- Start with the words people type into search, such as "Gemini 4 Code Stolen" or "Error 403 access_denied".
+- Keep it to 60 characters. Google cuts off longer ones.
+- Promise only what the post delivers. Google may swap in its own title if yours doesn't match the page.
+- Give each post a different one. Posts on the same topic should target different searches.
+
+`scripts/build-index.mjs` stops with an error if a `seoTitle` is missing, too long or already used, and the post will not be added to the blog list until that is fixed.
 
 ## Local Validation
 

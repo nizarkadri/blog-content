@@ -1,5 +1,6 @@
 ---
 title: "Uncensored models won’t block you, but whoever hosts them could be reading your prompts"
+seoTitle: "Are Uncensored LLMs Private? Who Can Read Your Prompts"
 date: 2026-12-24
 slug: uncensored-models-who-reads-your-prompts
 excerpt: "Uncensored models answer what other models refuse. But if yours runs on a rented GPU or someone’s API, the host could be reading every word. Here’s the catch, and what I’d do about it."
