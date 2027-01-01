@@ -45,7 +45,7 @@
       "slug": "meta-ai-ban-wave-dec-2026",
       "path": "posts/meta-ai-ban-wave-dec-2026.md",
       "title": "Meta’s AI can erase ten years of your life in seconds, and there is no human left to call",
-      "excerpt": "I tracked 3,871 Meta ban reports across ten subreddits in December 2026. Over 40% of people who got a reason were accused of child sexual exploitation, appeals were rejected in minutes, and regulators are only now starting to push back.",
+      "excerpt": "I tracked 3,871 Meta ban reports across ten subreddits in December 2026. Over 40% of people who got a reason were accused of child sexual exploitation, appeals were rejected in minutes, and there is no human left to call.",
       "date": "2026-12-31T00:00:00.000Z",
       "tags": [
         "AI Moderation",
@@ -57,9 +57,9 @@
       "coverImage": "images/meta-ai-ban-wave-hero.webp",
       "ogImage": "images/og/meta-ai-ban-wave-dec-2026.jpg",
       "author": "Nizar Kadri",
-      "readingTime": 17,
+      "readingTime": 13,
       "featured": false,
-      "wordCount": 3376
+      "wordCount": 2508
     },
     {
       "slug": "uncensored-models-who-reads-your-prompts",
