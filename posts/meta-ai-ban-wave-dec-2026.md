@@ -13,111 +13,111 @@ featured: false
 
 On December 20, someone posted on Reddit under a six-word title: *“10y of life gone for ai?”*
 
-Eleven days earlier, another user wrote that Instagram had disabled their father’s account — locking away the only chat archive they still had from him, eight years after his death. Days later, someone else lost fifteen years of family photos and pictures of relatives who had passed away. Another creator watched a twenty-year Facebook account and a ten-year Instagram account — client contacts, personal history, and business income — vanish overnight with no explanation.
+Eleven days earlier, another user wrote that Instagram had disabled their father’s account. He died eight years ago, and that chat was the only archive of his messages they had left. Days later, someone else lost fifteen years of family photos, including pictures of relatives who had passed away. A creator watched a twenty-year Facebook account and a ten-year Instagram account disappear, along with client contacts, personal history and business income.
 
-It’s easy to brush off stories like these as rare glitches until you see how fast they pile up. Across December 2026 alone, **4,442 ban reports** from **3,469 people** surfaced across Reddit’s Instagram and Facebook communities — in one month, only on one platform.
+It’s easy to brush off stories like these as a few unlucky cases, so I decided to measure instead of guess. I collected the public ban reports from ten Reddit communities for all of December 2026 and took out the spam and the plain hacked accounts. What was left was **4,442 ban reports** from **3,469 people**. That’s one month, on one website.
 
-**And that is only the users who reported their ban on Reddit.** Most people who lose an Instagram or Facebook account never post on Reddit at all, so there are almost certainly many others who didn’t speak up publicly. *(If Meta’s AI banned you too, you can [add yourself to the live count below](#live-ban-count).)*
+And those are only the people who posted about it. Most people who lose an Instagram or Facebook account never go to Reddit, so there are almost certainly many more. *(If Meta’s AI banned you too, you can [add yourself to the live count below](#live-ban-count).)*
 
-What these reports expose isn’t a harmless software bug. It is what happens when a platform automates both moderation and customer support, strips the human out of the loop, and leaves innocent users pleading with a bot.
+The bans bothered me. What bothered me more was that nobody at Meta seemed to be reading the appeals.
 
 ## How bad is Meta’s AI monitoring?
 
-Most people still assume that if an automated filter makes a mistake, you hit **Appeal**, a person glances at your account for thirty seconds, and you get it back.
+Most people still assume that if an automated filter gets it wrong, you hit **Appeal**, a person glances at your account for thirty seconds, and you get it back.
 
-In practice, Meta hasn’t just automated moderation — it has automated support too. The appeal button doesn’t reach a human. It drops you into a closed machine loop built to exhaust you until you leave:
+The reports describe something else. Meta has automated the support as well, so the appeal button leads to another machine, and that machine wears you down until you give up:
 
-- **Forced to hand over government IDs and facial scans — for a social app.** To even request a review, locked-out users are routinely ordered to upload a **passport or driver’s license** and record a **video selfie facial scan**, turning their head for a biometric check as if logging into Instagram were a border crossing or a legal filing. In **465 reports (10.5%)**, people complied. Nearly a quarter of them (**22.6%**) were **permanently disabled anyway** — often minutes later. One user with a 15-year-old account submitted the selfie and watched Instagram lock them out for good; another was permanently disabled 38 minutes after appealing. You surrender sensitive biometric and legal identity data to a private company, get zero clarity on where it goes, and still lose your account.
-- **AI grading its own homework — no human in the loop.** In **563 reports (12.7%)**, hitting Appeal triggered an instant or near-instant permanent rejection ending in the same wall: *you cannot request another review*. Another **402 (9.0%)** sit frozen in a 180-day countdown with no ticket number, no case owner, and nowhere to explain what happened.
-- **Automated support so broken people pay Meta — or mail paper letters.** With real support gone, users try anything to reach a human. In **507 reports (11.4%)**, locked-out people paid for **Meta Verified** — often through a relative’s profile or a surviving Facebook account — just to open a live chat, only to hit copy-paste scripts saying agents cannot touch an automated decision. One user in New Zealand who failed the video-selfie loop only got their account back after mailing a physical paper letter across the ocean to Meta’s legal department so a real person would finally read it.
-- **Cleared by email, then wiped again by the bot.** In **115 reports (2.6%)**, people got their accounts reinstated — some with an official email confirming they had followed Community Guidelines — only for the same AI to disable them again hours or days later.
+- **You hand over your ID and your face, for a social app.** To even request a review, locked-out users are often told to upload a passport or driver’s license, or to record a video selfie, turning their head for the camera as if logging into Instagram were a border crossing. This came up in 465 reports (10.5%), and nearly a quarter of those also describe being disabled for good. One person with 15 years of history on their account sent the selfie, felt hopeful, and was told soon after that it was gone. Another was permanently disabled within 38 minutes. That one did come back nine days later, when Meta emailed to admit the mistake.
+- **AI grades its own homework.** In 563 reports (12.7%), people describe being permanently disabled almost instantly, often with the same final message: *you cannot request another review*. Another 402 (9.0%) are stuck waiting, some on a 180-day countdown, with no ticket number and nobody to explain things to.
+- **People pay Meta, or mail it a letter.** In 507 reports (11.4%), locked-out people turned to **Meta Verified**, often through a relative’s profile or a Facebook account that survived, just to open a live chat. Many got copy-paste replies saying agents can’t touch an automated decision. One user in New Zealand had already appealed and done the video selfie. They mailed a paper letter to Meta’s legal department, politely asking for a human to look. The account was back about three weeks later.
+- **Cleared, then banned again.** In 115 reports (2.6%), people got their accounts back, some with an email confirming they had followed the rules, and then lost them again.
 
-Outside reviewers confirm this isn’t just angry users venting online. Europe’s certified independent dispute body, [Appeals Centre Europe](https://www.appealscentre.eu/impact/), reviewed Meta’s moderation decisions from October 2025 to September 2026 and overturned **75% of Instagram’s** and **67% of Facebook’s** content rulings — plus roughly one in five reviewed account suspensions where Meta supplied evidence, alongside procedural rulings in users’ favor when Meta failed to hand over files on time.
+You could say this is just angry people on Reddit. But [Appeals Centre Europe](https://www.appealscentre.eu/impact/), a certified independent body that settles these disputes, ran into the same wall. In the year to March 2026 it looked at more than 4,600 cases from people who said they were wrongly banned from Facebook, Instagram or Threads. Meta sent over the relevant content for [fewer than 100 of them](https://www.myjoyonline.com/meta-repeatedly-snubs-eu-body-over-facebook-and-instagram-user-bans/).
 
-Even Meta’s own Oversight Board called it out. On June 4, 2026, in its [first-ever case on a permanent account ban](https://techcrunch.com/2026/06/04/metas-oversight-board-says-account-bans-lack-due-process-transparency/) (Case `2026-006-IG-MR`), the Board upheld that specific ban for severe harassment — then warned that Meta’s broader ban system lacks due process, transparent rules, and fair appeals, even for paying Meta Verified subscribers.
-
-When an independent European review body and your own oversight board both say the appeal system fails basic fairness, that’s not a bad week. That’s what happens when you take humans out of support.
+Even Meta’s own Oversight Board has raised it. On June 4, 2026, in its [first-ever case on a permanent account ban](https://techcrunch.com/2026/06/04/metas-oversight-board-says-account-bans-lack-due-process-transparency/) (Case `2026-006-IG-MR`), the Board upheld that specific ban, for severe harassment. Then it warned that Meta’s wider ban system lacks due process, transparent rules and fair appeals, even for people who pay for Meta Verified.
 
 ## Accused of child abuse, with no proof
 
-Getting kicked off an app for spam is annoying. Being permanently erased and accused of child sexual exploitation — with zero evidence shown and nobody to contest it — is a completely different level of harm.
+Getting kicked off an app for spam is annoying. Being accused of child sexual exploitation, with no evidence shown and nobody to contest it with, is a completely different level of harm.
 
-Nearly two-thirds of banned users (**64.9%**) never even get a clear reason, just a generic lockout screen. Among the **1,217 people** who *were* shown a specific violation, two in five — **498 people in a single month** — were accused of **Child Sexual Exploitation, Child Sexual Abuse Material, or Sexualization of Minors (CSE / CSAM / SOC / SOM)**. Others were branded with “fraud,” “impersonation,” or “account integrity” without ever being shown a single offending post, comment, or message.
+Most of the banned users (64.9%) never named a clear reason, and many only got a generic lockout screen. Among the 1,217 people who were given one, two in five were accused of child sexual exploitation, abuse material or sexualizing minors, which Meta’s notices shorten to labels like CSE. **That’s 498 people in a single month.** Others were labelled “fraud”, “impersonation” or “account integrity” without being shown a single post, comment or message that broke a rule.
 
 ![Chart of cited Instagram and Facebook AI ban reasons in Dec 2026: 498 child abuse, 297 generic guidelines, 191 hacked, 182 fake account.](../images/meta-ban-reasons.webp)
 
-What each label actually means when it hits your screen:
+Here’s what each label means when it’s on your screen:
 
-- **Child safety (40.9%).** Zero-tolerance lock, severe personal stigma, and no path to clear your name.
-- **Community Guidelines (24.4%).** No post or rule cited — nothing concrete you can even defend yourself against.
-- **Hacked (15.7%).** An attacker breaches your account, and Meta’s AI permanently punishes the victim.
-- **Fake account (15.0%) or fraud (8.3%).** Brands real, decade-old users as bots or scammers — often right before demanding their government ID.
-- **Linked account (12.4%).** One flag drags your connected profiles down with it.
+- **Child safety (40.9%).** Zero tolerance, a terrible stigma, and no clear way to clear your name.
+- **Community Guidelines (24.4%).** No post or rule cited, so there’s nothing concrete to defend.
+- **Hacked (15.7%).** Someone else breaks into your account, and you’re the one who gets banned.
+- **Fake account (15.0%) or fraud (8.3%).** A real person, sometimes with a decade-old account, gets called a bot or a scammer.
+- **Linked account (12.4%).** One flag takes your connected profiles down with it.
 
-*(Smaller flags include spam/automation at 125 users, underage flags at 45, drugs/weapons/dangerous orgs at 27, and a vague “cybersecurity” label at 4.)*
+*(Smaller flags: spam/automation at 125 users, underage at 45, drugs/weapons/dangerous orgs at 27, and a vague “cybersecurity” label at 4.)*
 
-A false child-safety accusation hits far harder than an ordinary ban for two reasons:
+A false child-safety accusation hits harder than any other ban, for two reasons:
 
-1. **The stigma sticks.** One December 14 thread with 262 upvotes put it bluntly: trying to explain to friends that an AI glitch killed your account *“and also that I’m not a pedophile.”* When your profile vanishes under that label, “a bot got it wrong” is a humiliating thing to have to defend with zero proof in hand.
-2. **The label bolts the door shut.** Child-safety flags trigger zero-tolerance pipelines. Nearly a quarter (**24.4%**) of those cases ended in instant or permanent disablement, and front-line support agents are routinely blocked from overriding the flag even if you somehow reach one.
+1. **The stigma sticks.** One December 14 thread with 262 upvotes was about trying to explain to your friends that an AI got your account disabled, *“and also that I’m not a pedophile.”* Imagine having that conversation with nothing to prove it.
+2. **The label bolts the door shut.** Nearly a quarter of these reports (24.4%) describe being disabled instantly or permanently. And if you do manage to reach a support agent, they often say they can’t override the flag.
 
-Fighting real child exploitation online is non-negotiable. Flooding zero-tolerance enforcement with noisy AI false positives doesn’t protect children — it buries real harm in junk while traumatizing innocent people.
+Fighting real child exploitation online is non-negotiable. Every false flag makes that harder, because it buries the real cases and hurts an innocent person along the way.
 
 ## How big is this problem?
 
-Reddit skews young, English-speaking, and tech-literate. Small shop owners, parents, teenagers, and non-English speakers who wake up locked out of Instagram rarely open a Reddit thread — they just lose access quietly.
+Reddit skews young, English-speaking and tech-literate. A shop owner, a parent or a teenager who wakes up locked out of Instagram usually won’t open a Reddit thread about it. They just lose access quietly.
 
-Even inside that narrow slice of the internet, the fallout is spilling out everywhere:
+<!-- live-ban-count: 3469 -->
 
-- **It has taken over general spaces too.** Even outside dedicated ban-support groups, roughly **one in three posts** in the main Facebook subreddit throughout December came from someone locked out or banned.
-- **Makeshift support groups are overflowing.** Tens of thousands of displaced users are crowding into recovery communities just to trade tips on reaching a real person at Meta — with 150 newly locked-out people joining the largest one in a single 24-hour stretch over New Year’s.
+Even in that narrow slice of the internet, you can see it spilling over:
 
-Meta doesn’t publish monthly false-positive ban counts, so any global number is a scenario model — not a confirmed total:
+- **It reached the general spaces.** About one in three posts on the main Facebook subreddit in December came from someone locked out or banned. That’s the general forum, where people would normally talk about anything else on Facebook.
+- **The support groups keep growing.** Tens of thousands of people have joined communities where they trade tips on reaching a real person at Meta. The largest one gained 150 members in a single day over New Year’s.
+
+Meta doesn’t publish how many accounts it bans by mistake, so these are scenarios and not a confirmed total:
 
 ![Scale diagram comparing 3,469 verified Reddit Meta bans against global estimates of 87,000, 347,000, and 1.73 million affected users.](../images/meta-ban-scale.webp)
 
-Even the smallest circle above represents tens of thousands of real people locked out in a single month. Meta knows the exact figure; everyone else is left counting refugees in public forums.
+Even the smallest blue circle is tens of thousands of people locked out in one month. Meta knows the real number. The rest of us are left counting Reddit posts.
+
+*(A note on the data: all of it comes from public platforms and it’s approximate. Please don’t use it for legal purposes.)*
 
 ## Is there a pattern?
 
-Look across the month as a whole, and four distinct failure patterns jump out.
+Four things stood out when I looked at the month as a whole.
 
 ### 1. Silent automated sweeps that peaked right over the holidays
 
-Bans didn’t arrive at a random trickle. They surged in synchronized waves across Instagram and Facebook — spiking to **169 reports** on December 14, then hitting a relentless three-day wall through New Year’s Eve: **232** on December 29, **216** on December 30, and **229** on December 31, roughly one reported ban every six minutes on both peak days. By the final week of the year, daily ban volume had jumped **+47%** in `r/InstagramDisabledBans` (hitting a record **125** on New Year’s Eve) and **+64%** in `r/facebook`, with another **95 reports** rolling in during the first twelve hours of **January 1, 2027**. As one New Year’s Eve post put it: *“WE ARE GOING TO 2027 WITHOUT AN ACCOUNT TO GREET OUR FAMILY, FRIENDS.”*
+The bans came in waves. One peaked on December 14 with 169 reports in a day. A bigger one closed the year: **232** on December 29, **216** on December 30 and **229** on New Year’s Eve, roughly one ban post every six minutes for three days. Another 95 came in during the first twelve hours of January 1. One New Year’s Eve post said it in capitals: *“WE ARE GOING TO 2027 WITHOUT AN ACCOUNT TO GREET OUR FAMILY, FRIENDS.”*
 
-![Pile of 232 red Instagram and Facebook ban notices from peak days Dec 29 and Dec 31, 2026, one reported Reddit ban every 6 minutes.](../images/meta-ban-every-6-minutes.webp)
+![Pile of 677 red Instagram and Facebook ban notices from December 29 to 31, 2026, one Reddit ban post every 6 minutes.](../images/meta-ban-every-6-minutes.webp)
 
-Thousands of unrelated people didn’t wake up between December 29 and New Year’s Eve and decide to break Meta’s rules together. Synchronized spikes across platforms are the fingerprint of a model tweak, threshold change, or automated batch sweep — deployed with nobody staffed to clean up the collateral damage over the holidays.
+I can’t see inside Meta’s systems, so I can’t prove what caused it. But hundreds of unrelated people don’t all decide to break the rules in the same three days. A changed model, a new threshold or a batch sweep would look exactly like this.
 
 ### 2. One bad AI flag takes down your entire digital life
 
-Three-quarters of the bans (**76.0%**, or **3,377 reports**) hit Instagram alone. Because **Meta Accounts Center** chains your profiles together, one mistaken Instagram flag triggers a domino collapse across apps you never broke a rule on: **725 reports (16.3%)** lost both Instagram and Facebook together, and **254** lost connected Messenger, Threads, WhatsApp, or Meta Quest access. Starting over rarely works either — **101 reports** describe brand-new replacement accounts getting wiped immediately through device or IP bans.
+Three-quarters of the reports were about Instagram alone. But **Meta Accounts Center** links your profiles, so one Instagram flag can take down apps where you did nothing wrong. In **725 reports**, people lost Instagram and Facebook together, and 254 mention Messenger, Threads, WhatsApp or Meta Quest going too. Starting over often fails as well: 101 reports describe a brand-new account getting banned.
 
 ### 3. Long-time users, small businesses, and quiet lurkers — not spam bots
 
-This dragnet isn’t catching throwaway bot farms. Across December, **279** reports came from accounts **5 to 20 years old**, **409** involved lost family archives and photos, **360** hit businesses, storefronts, or client lists, and **77** were quiet lurkers who rarely or never posted at all.
+These don’t look like throwaway accounts. In 279 reports, the account was 5 to 20 years old. **409** mention lost family photos or messages, and 360 mention a business or clients. Another 77 came from people who say they rarely or never post at all.
 
 ### 4. Global fallout turning a social login into legal work
 
-Locked-out users showed up from everywhere. Among **461** people who mentioned where they live, **India led with 144 (31.2%)**, ahead of **Europe/EU (90, 19.5%)** and the **United States (86, 18.7%)**, followed by **Australia (39)**, **Canada (36)**, and the **UK (30)**.
+The reports came from all over the world. Of the 461 people who mentioned where they live, 144 were in India, 90 in Europe, 86 in the United States, 39 in Australia, 36 in Canada and 30 in the UK.
 
-Because Meta removed human support, ordinary citizens worldwide are trading legal playbooks just to recover a social account — filing statutory complaints with India’s Grievance Appellate Committee, lodging European DSA disputes, writing privacy regulators in Canada and Australia, or paying for small-claims filings and demand letters in the U.S. Getting your own photos back shouldn’t require biometric scans, legal paperwork, and a government regulator.
+Many of them are now trading legal advice just to recover a social account. They talk about filing complaints with India’s Grievance Appellate Committee, opening disputes under Europe’s DSA, writing to privacy regulators in Canada and Australia, and going to small claims court in the US. Nobody should need a face scan, a legal letter and a government regulator to get their own photos back.
 
 ## At the mercy of an AI judge
 
-Step back from Instagram, because this is bigger than one app.
+Step back from Instagram for a moment, because this is bigger than one app.
 
-When people worry about AI taking control of human decisions, they imagine sci-fi superintelligence. What is actually arriving right now is much duller and harder to escape: a statistical classifier wired straight into irreversible punishment, wrapped in automated support designed to keep you away from a human being.
+When people worry about AI taking control of human decisions, they imagine sci-fi superintelligence. What’s actually arriving is duller and harder to escape: a system that guesses, a punishment you can’t undo, and automated support that keeps you away from a human being.
 
-Do the math. Suppose a moderation model is **99.9% accurate**. On a slide deck, 99.9% looks great. Run it across three billion accounts, and a 0.1% false-positive rate is **three million innocent people**. When the appeal button routes your account back to the same automation — and demands your government ID and face scan just to let a bot reject you a second time — those mistakes aren’t corrected. They’re finalized in seconds.
+Do the math. Suppose a moderation model is **99.9% accurate**. On a slide, that looks great. Run it across three billion accounts, and the 0.1% it gets wrong is **three million innocent people**. Then the appeal button sends them back to the same automation, asks for an ID and a face scan, and can turn them down a second time in minutes.
 
-When I wrote about [building AI agent workflows](/blog/building-ai-agent-workflows-pi), my firmest rule was simple: **put a human checkpoint before every irreversible action.** Let models triage and flag all day. Never let a probabilistic guess permanently destroy something that matters without a human check.
+When I wrote about [building AI agent workflows](/blog/building-ai-agent-workflows-pi), my firmest rule was simple: **put a human checkpoint before every irreversible action.** Let models triage and flag all day. Just don’t let a guess permanently destroy something that matters without a person checking it first.
 
-Meta built the opposite at planetary scale, and the same pattern is creeping into banking, tenant screening, insurance claims, and hiring. Just like I saw with [safety filters over-refusing harmless prompts](/blog/uncensored-models-who-reads-your-prompts), classifiers cannot see context — they output a score and move on, blind to what they just wiped out.
+Meta built the opposite for billions of people, and the same pattern is creeping into banking, tenant screening, insurance claims and hiring. I saw a smaller version of it with [safety filters that refuse harmless prompts](/blog/uncensored-models-who-reads-your-prompts). A classifier can’t see context. It gives you a score and moves on.
 
-AI moderation isn’t going away; at three billion users, no company can review everything by hand. The choice is whether we accept a world where an automated guess can erase a decade of your life, pin one of the worst accusations on earth to your name, collect your passport and facial biometrics, and lock every door behind it — treating real people as an acceptable error rate with nobody required to pick up the phone.
+I know AI moderation is here to stay. At three billion users, no company can review everything by hand, and I’m not asking for that. I’m asking for one thing: **no permanent ban until a human has looked at it.** A wrong guess can take ten years of someone’s life and pin one of the worst accusations on earth to their name. Somebody should have to pick up the phone.
 
 An AI can flag an account in milliseconds. It should never be the last word on a human being.
-
-<!-- live-ban-count -->
