@@ -26,7 +26,7 @@
           <h1 class="text-base sm:text-xl font-bold tracking-tight">Meta Dec 2026 Ban Wave · Motion Graphics Studio</h1>
         </div>
         <p class="text-xs text-[var(--muted-foreground)]">
-          5 live 60fps looping GIF-style reels built from 3,983 audited ban posts, 3,238 unique victims &amp; 47 countries. Export any reel as a crisp WebM loop for X, Reels, or your article.
+          5 live 60fps looping GIF-style reels built from 4,442 audited ban posts, 3,469 unique victims &amp; 47 countries. Export any reel as a crisp WebM loop for X, Reels, or your article.
         </p>
       </div>
       <div class="flex flex-wrap items-center gap-2 text-xs">
@@ -67,7 +67,7 @@
       <button type="button" data-reel="zoom" class="reel-tab p-2.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-left col-span-2 sm:col-span-1 cursor-pointer">
         <div class="font-mono font-bold text-[var(--error)]">REEL 05</div>
         <div class="font-bold text-[var(--foreground)] mt-0.5">Iceberg Zoom-Out</div>
-        <div class="text-[var(--muted-foreground)]">3,238 → 3.24M camera pull</div>
+        <div class="text-[var(--muted-foreground)]">3,469 → 3.47M camera pull</div>
       </button>
     </nav>
 
@@ -100,7 +100,7 @@
     <!-- Editorial Caption & Data Provenance -->
     <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--card)] text-xs text-[var(--muted-foreground)] flex flex-wrap items-center justify-between gap-2">
       <span>
-        <strong class="text-[var(--foreground)]">Audited Data Source:</strong> Dec 1–31, 2026 · 3,983 Meta policy-ban posts (full 24h Dec 31 included) · 16,853 comments · 3,238 verified unique victims · 47 countries (India 139, US 84, EU 84, Canada 35, Australia 35, UK 27) · 40.9% named flags = Child Safety (CSE/SOC/SOM).
+        <strong class="text-[var(--foreground)]">Audited Data Source:</strong> Dec 1–31, 2026 · 4,442 Meta policy-ban posts (deep full-month Dec 1–31 capture) · 17,570 comments · 3,469 verified unique victims · 47 countries (India 144, EU 90, US 86, Australia 39, Canada 36, UK 30) · 40.9% named flags = Child Safety (CSE/SOC/SOM).
       </span>
       <span class="font-mono">Press Space to Pause · Keys 1–5 to Switch Reels</span>
     </div>
@@ -109,24 +109,24 @@
   <script>
     // ========= AUDITED DECEMBER 2026 DATA =========
     const DAYS = ["DEC 01","DEC 02","DEC 03","DEC 04","DEC 05","DEC 06","DEC 07","DEC 08","DEC 09","DEC 10","DEC 11","DEC 12","DEC 13","DEC 14","DEC 15","DEC 16","DEC 17","DEC 18","DEC 19","DEC 20","DEC 21","DEC 22","DEC 23","DEC 24","DEC 25","DEC 26","DEC 27","DEC 28","DEC 29","DEC 30","DEC 31"];
-    const PLAT = [[58,6,11,1],[58,13,1,0],[63,6,8,2],[55,13,8,1],[70,17,9,0],[66,19,10,2],[42,12,11,2],[59,10,10,3],[53,16,8,0],[79,16,7,1],[69,11,11,1],[80,20,10,1],[94,19,7,0],[109,26,6,0],[76,16,14,1],[85,23,7,4],[70,29,5,2],[93,27,13,0],[94,20,8,1],[127,26,9,0],[119,17,10,3],[102,32,12,1],[113,26,8,2],[119,19,9,2],[135,17,10,0],[117,24,9,1],[138,23,14,5],[142,32,6,2],[166,45,15,3],[163,36,14,3],[172,41,13,3]];
+    const PLAT = [[93,8,11,1],[80,20,1,0],[88,9,8,2],[81,16,8,1],[99,19,9,0],[82,21,10,2],[58,17,11,2],[72,13,10,3],[72,20,8,0],[96,20,7,1],[84,15,11,1],[96,23,10,1],[122,23,7,0],[135,28,6,0],[97,21,14,1],[95,27,7,4],[90,33,5,2],[109,29,13,0],[103,22,8,1],[128,26,9,0],[122,17,10,3],[103,33,12,1],[115,26,8,2],[119,19,9,2],[135,17,10,0],[117,24,9,1],[138,23,14,5],[145,33,6,2],[168,46,15,3],[163,36,14,3],[172,41,13,3]];
     const TOTALS = PLAT.map(p => p[0] + p[1] + p[2] + p[3]);
 
     const C_KEYS = ["India","United States","Europe / EU","Canada","Australia","United Kingdom","Philippines","Latin America","Mexico","Middle East","Malaysia","Brazil"];
-    const C_CUM = [[3,2,4,0,1,0,0,3,0,0,0,1],[10,5,9,4,3,2,0,5,1,0,0,1],[23,11,12,7,5,4,1,5,1,0,0,2],[30,17,17,9,5,6,1,7,2,2,0,3],[39,21,20,12,6,6,3,7,3,3,0,3],[44,24,22,14,7,7,5,8,3,3,1,3],[46,30,26,16,9,8,5,9,3,4,2,3],[48,33,28,17,11,9,8,9,3,4,2,3],[52,38,31,17,12,10,8,10,3,6,2,3],[55,39,34,18,12,12,9,11,3,6,2,4],[60,40,35,19,13,12,10,11,3,7,2,4],[62,41,38,20,15,14,10,11,3,7,2,4],[63,44,40,24,16,14,11,12,4,7,2,4],[66,46,41,24,19,16,11,12,6,8,2,4],[69,48,43,25,20,17,11,12,6,8,2,4],[74,56,45,26,21,17,11,15,7,8,3,4],[77,61,45,28,21,20,12,15,9,8,3,4],[82,64,50,28,24,21,13,15,9,9,3,4],[86,67,52,28,26,21,13,15,9,9,3,4],[91,67,56,29,28,22,13,15,9,9,3,4],[94,68,59,31,28,22,13,16,9,9,4,4],[95,71,60,32,28,23,14,16,9,9,5,4],[100,71,63,32,30,24,14,16,9,9,5,4],[106,73,64,32,30,24,14,16,10,10,5,4],[114,74,67,32,31,25,15,16,10,11,5,5],[118,76,69,32,33,25,15,16,10,11,5,5],[121,77,72,33,34,26,16,16,11,11,5,5],[124,77,74,35,34,27,16,16,11,12,6,6],[130,82,76,35,35,27,17,16,11,12,7,6],[135,84,81,35,35,27,17,17,11,12,7,6],[139,84,84,35,35,27,18,17,11,12,7,6]];
+    const C_CUM = [[4,4,5,1,1,0,0,4,0,0,0,1],[11,7,10,5,3,2,0,6,1,0,0,1],[26,13,13,8,5,4,1,6,1,0,0,2],[32,20,19,10,5,6,1,7,2,2,0,3],[42,24,22,13,6,8,3,7,3,3,0,3],[47,27,24,15,7,8,5,8,3,3,1,3],[49,33,29,17,9,9,5,9,3,4,2,3],[51,36,31,18,11,10,8,9,3,4,2,3],[55,42,34,18,14,12,8,10,3,6,2,3],[58,43,37,19,14,14,9,11,3,7,2,4],[63,44,38,20,15,15,10,11,3,8,2,4],[64,45,42,22,17,16,10,11,3,8,2,4],[65,48,43,25,18,16,11,12,4,9,2,4],[68,50,45,25,21,18,11,12,6,10,2,4],[71,51,48,25,23,20,11,12,6,10,2,4],[76,58,51,26,25,20,11,15,7,10,3,4],[80,63,51,28,25,23,12,15,9,10,3,4],[86,66,56,28,28,24,13,15,9,11,3,4],[90,69,58,29,30,24,14,15,9,11,3,4],[95,69,62,30,32,25,14,15,9,11,3,4],[99,70,65,32,32,25,14,16,9,11,4,4],[100,73,66,33,32,26,15,16,9,11,5,4],[105,73,69,33,34,27,15,16,9,11,5,4],[111,75,70,33,34,27,15,16,10,12,5,4],[119,76,73,33,35,28,16,16,10,13,5,5],[123,78,75,33,37,28,16,16,10,13,5,5],[126,79,78,34,38,29,17,16,11,13,5,5],[129,79,80,36,38,30,17,16,11,14,6,6],[135,84,82,36,39,30,18,16,11,14,7,6],[140,86,87,36,39,30,18,17,11,14,7,6],[144,86,90,36,39,30,19,17,11,14,7,6]];
 
     const R_KEYS = ["False CSE / Child Safety","Generic Guidelines","Hacked -> Ban","Account Integrity","Linked / Device Cascade","Spam / Automation","Impersonation / Fraud","Underage Flag"];
-    const R_CUM = [[18,12,2,12,2,0,4,0],[40,26,6,18,7,2,5,2],[66,39,8,29,11,9,8,3],[80,47,10,39,18,14,9,4],[96,65,17,49,24,19,12,5],[109,73,23,53,30,24,13,6],[128,77,31,60,37,25,19,7],[145,84,37,65,39,28,23,8],[162,89,43,68,42,29,26,9],[176,98,55,74,47,30,30,9],[191,106,62,82,54,36,32,12],[197,117,73,88,56,39,33,12],[210,125,87,97,62,45,34,14],[231,138,92,101,67,51,37,16],[241,147,99,104,70,52,41,19],[252,156,107,111,77,57,42,21],[265,162,115,115,82,61,44,23],[279,173,118,122,86,66,52,24],[291,185,126,127,90,69,57,25],[306,196,130,138,93,73,62,25],[316,204,134,142,95,79,63,25],[327,210,139,146,100,81,66,26],[336,219,142,149,105,85,68,27],[352,224,148,150,107,89,70,28],[367,234,152,155,114,93,72,29],[379,240,152,157,116,96,77,32],[396,252,154,161,124,101,81,33],[412,263,158,163,130,104,86,35],[434,271,169,169,133,108,89,37],[453,279,173,176,136,112,93,37],[465,285,178,180,141,115,97,37]];
+    const R_CUM = [[25,14,2,12,2,0,4,0],[48,30,7,19,7,5,6,2],[77,44,12,31,11,12,9,5],[91,52,14,41,20,18,10,8],[110,72,21,52,27,23,13,9],[123,81,27,57,33,28,14,10],[144,86,35,65,42,30,20,12],[162,93,42,70,44,33,24,13],[182,99,50,72,47,35,27,14],[197,108,63,78,53,36,32,14],[216,117,70,86,61,42,36,18],[223,128,83,92,63,46,38,18],[236,135,98,100,68,53,39,20],[259,150,103,104,74,60,43,22],[268,158,110,107,78,61,47,26],[279,168,118,113,85,66,48,28],[293,174,127,117,91,71,50,30],[311,186,130,124,95,77,56,32],[325,198,139,129,99,80,61,33],[340,209,143,140,102,84,66,33],[349,217,147,144,104,90,67,33],[360,223,152,148,109,92,70,34],[369,232,155,151,114,95,72,35],[385,237,161,152,116,99,74,36],[400,247,165,157,123,103,76,37],[412,252,165,159,125,106,81,40],[429,264,167,163,133,111,85,41],[445,275,171,165,139,114,90,43],[467,283,182,171,143,118,93,45],[486,291,186,178,146,122,97,45],[498,297,191,182,151,125,101,45]];
 
     // Real geographic hotspots (lon, lat) for dot-matrix radar map
     const HOTSPOTS = [
-      {name:"INDIA",n:139,lon:78.9,lat:21.5,day:1,tag:"GAC Appeals"},
-      {name:"USA",n:84,lon:-98.5,lat:39.5,day:1,tag:"Small Claims / AG"},
-      {name:"EU / EUROPE",n:84,lon:10.5,lat:50.5,day:1,tag:"DSA / GDPR"},
-      {name:"CANADA",n:35,lon:-106.0,lat:56.0,day:2,tag:"Dec OPC Deal"},
-      {name:"AUSTRALIA",n:35,lon:134.0,lat:-25.5,day:1,tag:"OAIC"},
-      {name:"UK",n:27,lon:-2.5,lat:54.0,day:2,tag:"UK GDPR"},
-      {name:"PHILIPPINES",n:18,lon:122.0,lat:12.8,day:3,tag:"Chain Bans"},
+      {name:"INDIA",n:144,lon:78.9,lat:21.5,day:1,tag:"GAC Appeals"},
+      {name:"USA",n:86,lon:-98.5,lat:39.5,day:1,tag:"Small Claims / AG"},
+      {name:"EU / EUROPE",n:90,lon:10.5,lat:50.5,day:1,tag:"DSA / GDPR"},
+      {name:"CANADA",n:36,lon:-106.0,lat:56.0,day:2,tag:"Dec OPC Deal"},
+      {name:"AUSTRALIA",n:39,lon:134.0,lat:-25.5,day:1,tag:"OAIC"},
+      {name:"UK",n:30,lon:-2.5,lat:54.0,day:2,tag:"UK GDPR"},
+      {name:"PHILIPPINES",n:19,lon:122.0,lat:12.8,day:3,tag:"Chain Bans"},
       {name:"MEXICO",n:11,lon:-102.5,lat:23.6,day:2,tag:"LatAm"},
       {name:"MALAYSIA",n:7,lon:102.0,lat:4.2,day:6,tag:"SE Asia"},
       {name:"BRAZIL",n:6,lon:-51.9,lat:-14.2,day:1,tag:"PROCON"},
@@ -148,7 +148,7 @@
       {name:"TURKEY",n:1,lon:35.2,lat:39.0,day:26,tag:"MENA"}
     ];
 
-    const CHYRON = "   ●   DEC 09: 'Instagram disabled my deceased Father's account—all his messages hidden' (644↑)   ●   DEC 14 WAVE 2: 'Meta is banning everyone.' (468↑, 311 cmts)   ●   DEC 15: 'Lost 15 years of family photos of people who passed away'   ●   DEC 22: Victims launch r/BannedByMetaAI   ●   DEC 29 & DEC 31 TIED PEAK: 229 BAN POSTS/DAY (+47% IDB · +28% FMI · +64% r/facebook · NEW RECORD 125 IDB ON NYE)   ●   40.9% NAMED FLAGS = FALSE CHILD SAFETY (CSE/SOC/SOM)   ●   16.5% LOSE BOTH IG & FB TOGETHER   ";
+    const CHYRON = "   ●   DEC 09: 'Instagram disabled my deceased Father's account—all his messages hidden' (644↑)   ●   DEC 14 WAVE 2: 'Meta is banning everyone.' (468↑, 311 cmts)   ●   DEC 15: 'Lost 15 years of family photos of people who passed away'   ●   DEC 22: Victims launch r/BannedByMetaAI   ●   DEC 29 PEAK: 232 BAN POSTS · DEC 31 NYE: 229 (+47% IDB · +28% FMI · +64% r/facebook · NEW RECORD 125 IDB ON NYE)   ●   40.9% NAMED FLAGS = FALSE CHILD SAFETY (CSE/SOC/SOM)   ●   16.3% LOSE BOTH IG & FB TOGETHER   ";
 
     // ========= CANVAS & THEME ENGINE =========
     const canvas = document.getElementById("studioCanvas");
@@ -291,14 +291,14 @@
       if (reel === "race") {
         subControls.innerHTML = `
           <span class="font-mono text-[var(--muted-foreground)]">RACE:</span>
-          <button type="button" data-rm="countries" class="rm-btn px-2.5 py-1 rounded ${raceMode==='countries'?'bg-[var(--error)] text-[var(--primary-foreground)] font-semibold':'border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]'} cursor-pointer">Top 12 Countries (India→139)</button>
-          <button type="button" data-rm="reasons" class="rm-btn px-2.5 py-1 rounded ${raceMode==='reasons'?'bg-[var(--error)] text-[var(--primary-foreground)] font-semibold':'border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]'} cursor-pointer">Ban Reasons (False CSE→465)</button>
+          <button type="button" data-rm="countries" class="rm-btn px-2.5 py-1 rounded ${raceMode==='countries'?'bg-[var(--error)] text-[var(--primary-foreground)] font-semibold':'border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]'} cursor-pointer">Top 12 Countries (India→144)</button>
+          <button type="button" data-rm="reasons" class="rm-btn px-2.5 py-1 rounded ${raceMode==='reasons'?'bg-[var(--error)] text-[var(--primary-foreground)] font-semibold':'border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]'} cursor-pointer">Ban Reasons (False CSE→498)</button>
         `;
         subControls.querySelectorAll(".rm-btn").forEach(b => b.addEventListener("click", () => {
           raceMode = b.dataset.rm; progress = 0; renderSubControls();
         }));
       } else if (reel === "swarm") {
-        const acts = ["Auto-Loop All 4 Acts", "1. All 3,238", "2. IG/FB Domino", "3. False CSE 40.9%", "4. Appeal Gauntlet"];
+        const acts = ["Auto-Loop All 4 Acts", "1. All 3,469", "2. IG/FB Domino", "3. False CSE 40.9%", "4. Appeal Gauntlet"];
         subControls.innerHTML = acts.map((lbl, idx) => {
           const val = idx - 1;
           const active = (swarmAuto && val === -1) || (!swarmAuto && swarmForcedAct === val);
@@ -314,7 +314,7 @@
       } else if (reel === "radar") {
         subControls.innerHTML = `<span class="font-mono text-[var(--success)] font-bold">WAR-ROOM RADAR</span><span class="text-[var(--muted-foreground)]">· 47 countries pulsing on exact report dates</span>`;
       } else {
-        subControls.innerHTML = `<span class="font-mono text-[var(--warning)] font-bold">EXPONENTIAL CAMERA PULL</span><span class="text-[var(--muted-foreground)]">· 1 pixel = 1 account · 3,238 floor → 3.24M scenario</span>`;
+        subControls.innerHTML = `<span class="font-mono text-[var(--warning)] font-bold">EXPONENTIAL CAMERA PULL</span><span class="text-[var(--muted-foreground)]">· 1 pixel = 1 account · 3,469 floor → 3.47M scenario</span>`;
       }
     }
 
@@ -445,7 +445,7 @@
       ctx.fillText(cum.toLocaleString(), 22, 36 + bigFont);
       ctx.fillStyle = T.muted;
       ctx.font = "700 12px ui-monospace, monospace";
-      ctx.fillText(`BAN POSTS  ·  ~${Math.round(cum * 3238 / 3983).toLocaleString()} UNIQUE VERIFIED VICTIMS`, 22, 56 + bigFont);
+      ctx.fillText(`BAN POSTS  ·  ~${Math.round(cum * 3469 / 4442).toLocaleString()} UNIQUE VERIFIED VICTIMS`, 22, 56 + bigFont);
 
       // Right Giant Date Stamp
       ctx.textAlign = "right";
@@ -515,7 +515,7 @@
       ctx.fillText(raceMode === "countries" ? "LIVE BAR CHART RACE · GLOBAL FALLOUT BY COUNTRY" : "LIVE BAR CHART RACE · WHAT META'S AI ACCUSED USERS OF", 22, 30);
       ctx.fillStyle = T.muted;
       ctx.font = "600 12px ui-sans-serif, system-ui, sans-serif";
-      ctx.fillText(raceMode === "countries" ? "Watch India (139) pull away while Europe catches the US (84–84) & Canada ties Australia (35–35)" : "Watch False CSE / Child Safety (465) rocket past every other policy flag while Integrity (180) overtakes Hacked (178)", 22, 49);
+      ctx.fillText(raceMode === "countries" ? "Watch India (144) pull away while Europe (90) overtakes the US (86) & Australia (39) edges Canada (36)" : "Watch False CSE / Child Safety (498) rocket past every other policy flag while Hacked (191) & Integrity (182) duel", 22, 49);
 
       const padL = W < 480 ? 132 : 196;
       const padR = 72;
@@ -577,7 +577,7 @@
       ctx.globalAlpha = 1;
       ctx.fillStyle = T.muted;
       ctx.font = "700 13px ui-monospace, monospace";
-      const subLbl = raceMode === "countries" ? `DISCLOSED USERS: ${Math.round(436 * (clamped * 0.85 + 0.15))} · 47 COUNTRIES` : `NAMED BAN REASONS: n=1,138 UNIQUE USERS`;
+      const subLbl = raceMode === "countries" ? `DISCLOSED USERS: ${Math.round(461 * (clamped * 0.85 + 0.15))} · 47 COUNTRIES` : `NAMED BAN REASONS: n=1,217 UNIQUE USERS`;
       ctx.fillText(subLbl, W - 24, H - 28);
       ctx.textAlign = "left";
     }
@@ -587,14 +587,14 @@
       if (!paused && swarmAuto) progress = (progress + dt * 0.055 * speed) % 1;
       const act = swarmAuto ? Math.min(3, Math.floor(progress * 4)) : swarmForcedAct;
       scrub.value = Math.round(progress * 1000);
-      const actNames = ["ACT 1: ALL 3,238 VICTIMS", "ACT 2: IG→FB DOMINO", "ACT 3: FALSE CSE 40.9%", "ACT 4: APPEAL GAUNTLET"];
+      const actNames = ["ACT 1: ALL 3,469 VICTIMS", "ACT 2: IG→FB DOMINO", "ACT 3: FALSE CSE 40.9%", "ACT 4: APPEAL GAUNTLET"];
       scrubLabel.textContent = actNames[act];
 
       ctx.fillStyle = T.bg;
       ctx.fillRect(0, 0, W, H);
 
       const headlines = [
-        ["ACT 1 / 4 · 3,238 VERIFIED VICTIMS IN 31 DAYS", "Each glowing particle ≈ 6 real Redditors locked out of Meta in December 2026"],
+        ["ACT 1 / 4 · 3,469 VERIFIED VICTIMS IN 31 DAYS", "Each glowing particle ≈ 6 real Redditors locked out of Meta in December 2026"],
         ["ACT 2 / 4 · THE ACCOUNTS CENTER DOMINO SPLIT", "75.0% Instagram Only  ·  16.5% BOTH IG & FB Wiped Together  ·  7.4% Facebook Only"],
         ["ACT 3 / 4 · THE FALSE ACCUSATION CONSTELLATION", "40.9% of named bans hit with Child Safety (CSE/SOC/SOM)—dwarfing every other category"],
         ["ACT 4 / 4 · THE KAFKAESQUE APPEAL GAUNTLET", "Auto-Rejected Bots → Pay Meta Verified → Small Claims/Regulators → 106 Re-Banned Boomerang"]
@@ -613,19 +613,19 @@
       // Define cluster hubs per act
       let hubs = [];
       if (act === 0) {
-        hubs = [{x: W*0.5, y: cy, r: Math.min(W,H)*0.24, col: T.err, lbl: "3,238 UNIQUE VICTIMS"}];
+        hubs = [{x: W*0.5, y: cy, r: Math.min(W,H)*0.24, col: T.err, lbl: "3,469 UNIQUE VICTIMS"}];
       } else if (act === 1) {
         hubs = isNarrow
           ? [{x:W*0.5,y:H*0.32,r:62,col:T.err,lbl:"Instagram Only (75.0%)"},{x:W*0.32,y:H*0.68,r:34,col:T.c4,lbl:"BOTH IG+FB (16.5%)"},{x:W*0.72,y:H*0.68,r:24,col:T.pri,lbl:"FB Only (7.4%)"}]
           : [{x:W*0.26,y:cy,r:92,col:T.err,lbl:"Instagram Only · 75.0%"},{x:W*0.62,y:cy,r:48,col:T.c4,lbl:"BOTH IG+FB · 16.5%"},{x:W*0.85,y:cy,r:32,col:T.pri,lbl:"FB Only · 7.4%"}];
       } else if (act === 2) {
         hubs = isNarrow
-          ? [{x:W*0.5,y:H*0.30,r:54,col:T.err,lbl:"FALSE CSE · 40.9%"},{x:W*0.28,y:H*0.58,r:36,col:T.warn,lbl:"Generic 25.0%"},{x:W*0.74,y:H*0.58,r:30,col:T.pri,lbl:"Integrity/Hack 15.8%"},{x:W*0.32,y:H*0.80,r:24,col:T.c4,lbl:"Cascade 12.4%"},{x:W*0.72,y:H*0.80,r:20,col:T.c6,lbl:"Spam/Other"}]
-          : [{x:W*0.18,y:cy,r:76,col:T.err,lbl:"FALSE CSE · 40.9%"},{x:W*0.43,y:cy,r:56,col:T.warn,lbl:"Generic · 25.0%"},{x:W*0.63,y:cy,r:44,col:T.pri,lbl:"Integrity/Hack · 15.8%"},{x:W*0.80,y:cy,r:36,col:T.c4,lbl:"Cascade · 12.4%"},{x:W*0.92,y:cy,r:26,col:T.c6,lbl:"Other"}];
+          ? [{x:W*0.5,y:H*0.30,r:54,col:T.err,lbl:"FALSE CSE · 40.9%"},{x:W*0.28,y:H*0.58,r:36,col:T.warn,lbl:"Generic 24.4%"},{x:W*0.74,y:H*0.58,r:30,col:T.pri,lbl:"Hacked/Integrity 15.7%"},{x:W*0.32,y:H*0.80,r:24,col:T.c4,lbl:"Cascade 12.4%"},{x:W*0.72,y:H*0.80,r:20,col:T.c6,lbl:"Spam/Other"}]
+          : [{x:W*0.18,y:cy,r:76,col:T.err,lbl:"FALSE CSE · 40.9%"},{x:W*0.43,y:cy,r:56,col:T.warn,lbl:"Generic · 24.4%"},{x:W*0.63,y:cy,r:44,col:T.pri,lbl:"Hacked/Integrity · 15.7%"},{x:W*0.80,y:cy,r:36,col:T.c4,lbl:"Cascade · 12.4%"},{x:W*0.92,y:cy,r:26,col:T.c6,lbl:"Other"}];
       } else {
         hubs = isNarrow
-          ? [{x:W*0.28,y:H*0.32,r:34,col:T.err,lbl:"Auto-Reject (526)"},{x:W*0.72,y:H*0.32,r:32,col:T.warn,lbl:"Paid Verified (450)"},{x:W*0.28,y:H*0.58,r:26,col:T.pri,lbl:"Sued/Reg (300)"},{x:W*0.72,y:H*0.58,r:36,col:T.ok,lbl:"Recovered (667)"},{x:W*0.5,y:H*0.82,r:24,col:T.err,lbl:"Re-Banned! (106)"}]
-          : [{x:W*0.13,y:cy,r:44,col:T.err,lbl:"Auto-Reject (526)"},{x:W*0.32,y:cy,r:40,col:T.warn,lbl:"Paid Verified (450)"},{x:W*0.50,y:cy,r:32,col:T.pri,lbl:"Legal/Reg (300)"},{x:W*0.69,y:cy,r:48,col:T.ok,lbl:"Recovered (667)"},{x:W*0.88,y:cy,r:30,col:T.err,lbl:"Re-Banned! (106)"}];
+          ? [{x:W*0.28,y:H*0.32,r:34,col:T.err,lbl:"Auto-Reject (563)"},{x:W*0.72,y:H*0.32,r:32,col:T.warn,lbl:"Paid Verified (507)"},{x:W*0.28,y:H*0.58,r:26,col:T.pri,lbl:"Sued/Reg (319)"},{x:W*0.72,y:H*0.58,r:36,col:T.ok,lbl:"Recovered (753)"},{x:W*0.5,y:H*0.82,r:24,col:T.err,lbl:"Re-Banned! (115)"}]
+          : [{x:W*0.13,y:cy,r:44,col:T.err,lbl:"Auto-Reject (563)"},{x:W*0.32,y:cy,r:40,col:T.warn,lbl:"Paid Verified (507)"},{x:W*0.50,y:cy,r:32,col:T.pri,lbl:"Legal/Reg (319)"},{x:W*0.69,y:cy,r:48,col:T.ok,lbl:"Recovered (753)"},{x:W*0.88,y:cy,r:30,col:T.err,lbl:"Re-Banned! (115)"}];
       }
 
       // Draw subtle halo rings around hubs
@@ -757,7 +757,7 @@
       ctx.fillText("GLOBAL BLACKOUT RADAR · 47 COUNTRIES DETECTED", 22, 28);
       ctx.fillStyle = T.muted;
       ctx.font = "600 12px ui-sans-serif, system-ui, sans-serif";
-      ctx.fillText("India #1 (139 · 31.9%) overtakes US (84) & EU (84) — pulsing from Meta HQ", 22, 46);
+      ctx.fillText("India #1 (144 · 31.2%) leads EU (90) & US (86) — pulsing from Meta HQ", 22, 46);
 
       ctx.textAlign = "right";
       ctx.fillStyle = T.fg;
@@ -769,7 +769,7 @@
       const stripY = H - 24;
       ctx.fillStyle = T.muted;
       ctx.font = "700 12px ui-monospace, monospace";
-      ctx.fillText(`INDIA 139  ·  USA 84  ·  EU 84  ·  CANADA 35  ·  AUSTRALIA 35  ·  UK 27  ·  PHILIPPINES 18  ·  +40 MORE`, 22, stripY);
+      ctx.fillText(`INDIA 144  ·  EU 90  ·  USA 86  ·  AUSTRALIA 39  ·  CANADA 36  ·  UK 30  ·  PHILIPPINES 19  ·  +40 MORE`, 22, stripY);
     }
 
     // ========= REEL 5: EXPONENTIAL ICEBERG CAMERA ZOOM-OUT =========
@@ -778,7 +778,7 @@
       const clamped = Math.min(1, progress);
       // Exponential multiplier from 1x -> 1000x
       const mult = Math.pow(1000, clamped);
-      const implied = Math.round(3238 * mult);
+      const implied = Math.round(3469 * mult);
       const perHour = Math.max(4, Math.round(implied / (31 * 24)));
       scrub.value = Math.round(clamped * 1000);
       scrubLabel.textContent = `${mult < 10 ? mult.toFixed(1) : Math.round(mult)}× · ~${implied.toLocaleString()} accounts`;
@@ -814,7 +814,7 @@
       }
       ctx.globalAlpha = 1;
 
-      // Glowing white-hot core = 3,238 REAL VERIFIED REDDITORS
+      // Glowing white-hot core = 3,469 REAL VERIFIED REDDITORS
       const tx = cx - tipSize / 2, ty = cy - tipSize / 2;
       ctx.fillStyle = T.fg;
       ctx.fillRect(tx, ty, tipSize, tipSize);
@@ -827,7 +827,7 @@
         ctx.strokeStyle = T.warn; ctx.lineWidth = 1.5;
         ctx.beginPath(); ctx.moveTo(cx + tipSize/2 + 4, cy); ctx.lineTo(sx + seaSize + 18, cy - 30); ctx.stroke();
         ctx.fillStyle = T.warn; ctx.font = "800 12px ui-monospace, monospace";
-        ctx.fillText("3,238 VERIFIED", Math.min(W - 125, sx + seaSize + 20), cy - 34);
+        ctx.fillText("3,469 VERIFIED", Math.min(W - 125, sx + seaSize + 20), cy - 34);
         ctx.fillStyle = T.muted; ctx.font = "600 12px ui-monospace, monospace";
         ctx.fillText("REDDIT FLOOR", Math.min(W - 125, sx + seaSize + 20), cy - 18);
       }
@@ -840,7 +840,7 @@
 
       ctx.fillStyle = T.fg;
       ctx.font = `900 ${W < 460 ? 34 : 52}px ui-monospace, monospace`;
-      ctx.fillText(mult < 1.2 ? "3,238" : "~" + implied.toLocaleString(), 22, 82);
+      ctx.fillText(mult < 1.2 ? "3,469" : "~" + implied.toLocaleString(), 22, 82);
 
       ctx.fillStyle = T.err;
       ctx.font = "700 14px ui-monospace, monospace";
@@ -848,7 +848,7 @@
 
       ctx.fillStyle = T.muted;
       ctx.font = "600 12px ui-sans-serif, system-ui, sans-serif";
-      const stageTxt = mult < 10 ? "Starting point: 3,238 verified unique banned Redditors collected across 10 subs (full Dec 1–31)."
+      const stageTxt = mult < 10 ? "Starting point: 3,469 verified unique banned Redditors collected across 10 subs (deep Dec 1–31 capture)."
         : (mult < 120 ? "Moderate scenario (1% report on Reddit): larger than an entire mid-sized city locked out."
         : (mult < 600 ? "Mass-wave scenario (0.2% report on Reddit): >1.5M people swept up in 31 days."
         : "Silent-majority scenario (0.1% report on Reddit): >3.1M locked out — Reddit is just a speck."));
