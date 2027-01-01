@@ -6,7 +6,7 @@ excerpt: "4,442 Meta AI ban reports in Dec 2026: false child-abuse flags, forced
 tags: ['AI Moderation', 'Meta', 'Instagram', 'Facebook', 'AI Safety', 'Digital Rights']
 coverImage: images/meta-ban-no-human-cover.webp
 author: Nizar Kadri
-featured: false
+featured: true
 ---
 
 ![Animated chat showing Meta AI banning an Instagram user for child abuse with no human support, zooming out to 3,469 banned users spelling NO.](../images/meta-ban-no-human.webp)
