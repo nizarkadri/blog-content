@@ -2,6 +2,7 @@
 title: "Meta’s AI can erase ten years of your life in seconds, and there is no human left to call"
 date: 2027-01-01
 slug: meta-ai-ban-wave-dec-2026
+seoTitle: "Instagram & Facebook Ban Wave, December 2026: 3,469 Users"
 excerpt: "4,442 Meta AI ban reports in Dec 2026: false child-abuse flags, forced ID and face scans, automated support loops, and no human left to call."
 tags: ['AI Moderation', 'Meta', 'Instagram', 'Facebook', 'AI Safety', 'Digital Rights']
 coverImage: images/meta-ban-no-human-cover.webp
