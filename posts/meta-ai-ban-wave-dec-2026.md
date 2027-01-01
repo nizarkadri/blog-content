@@ -15,7 +15,7 @@ On December 20, someone posted on Reddit under a six-word title: *“10y of life
 
 Eleven days earlier, another user wrote that Instagram had disabled their father’s account. Their father died eight years ago, and that chat thread was the only archive of messages they still had from him. Days later, another person lost fifteen years of family photos and pictures of relatives who had passed away. A Canadian creator watched a twenty-year Facebook account and a ten-year Instagram account — personal history, client contacts, and business income — vanish overnight with no explanation.
 
-It’s easy to dismiss posts like these as rare glitches — until you see how fast they pile up. Across December 2026 alone, **4,442 public ban reports** from **3,469 different people** surfaced across Reddit’s Instagram and Facebook communities, and another **95** rolled in during the first twelve hours of New Year’s Day.
+It’s easy to dismiss posts like these as rare glitches — until you see how fast they pile up. Across December 2026 alone, **4,442 public ban reports** from **3,469 different people** surfaced across Reddit’s Instagram and Facebook communities — in one month, only on one platform — and another **95** rolled in during the first twelve hours of New Year’s Day.
 
 **And that is only the users who reported their ban on Reddit.** Most people who lose an Instagram or Facebook account never post on Reddit at all, so there are almost certainly many others who didn’t speak up publicly. *(If Meta’s AI banned you too, you can [add yourself to the live count below](#live-ban-count).)*
 
@@ -50,7 +50,7 @@ Nearly two-thirds of banned users (**64.9%**) never even get a clear reason, jus
 
 What each label actually does to a real person:
 
-- **Child safety (40.9%).** Zero-tolerance lock, severe personal stigma, and potential US federal reporting.
+- **Child safety (40.9%).** Zero-tolerance lock, severe personal stigma, and no path to clear your name.
 - **Community Guidelines (24.4%).** No post or rule cited — nothing concrete you can even defend yourself against.
 - **Hacked (15.7%).** An attacker breaches your account, and Meta’s AI permanently punishes the victim.
 - **Fake account (15.0%) or fraud (8.3%).** Labels decade-old real people as bots or scammers — often right before demanding their government ID.
@@ -58,13 +58,12 @@ What each label actually does to a real person:
 
 *(Smaller flags include spam/automation at 125 users, underage flags at 45, drugs/weapons/dangerous orgs at 27, and a vague “cybersecurity” label at 4.)*
 
-A false child-safety accusation hits far harder than an ordinary ban for three reasons:
+A false child-safety accusation hits far harder than an ordinary ban for two reasons:
 
 1. **The stigma sticks.** One December 14 thread with 262 upvotes put it bluntly: trying to explain to friends that an AI glitch killed your account *“and also that I’m not a pedophile.”* When your profile vanishes under that label, “a bot got it wrong” is a humiliating thing to have to explain with zero proof in hand.
-2. **Federal law rewards over-flagging.** Under [18 U.S.C. § 2258A](https://www.law.cornell.edu/uscode/text/18/2258A), U.S. platforms with actual knowledge of apparent CSAM must file a report to the National Center for Missing & Exploited Children (NCMEC) CyberTipline, which can refer leads to law enforcement. Meanwhile, [18 U.S.C. § 2258B](https://www.law.cornell.edu/uscode/text/18/2258B) shields platforms from civil liability for good-faith reports. Meta faces massive pressure if it misses real abuse — and virtually zero penalty when an aggressive model falsely accuses a parent, an artist, or someone scrolling memes.
-3. **The label bolts the door shut.** Child-safety flags trigger zero-tolerance lockouts. Nearly a quarter (**24.4%**) of those cases ended in instant or permanent disablement, and front-line support agents are routinely blocked from overriding the flag even if you somehow reach one.
+2. **The label bolts the door shut.** Child-safety flags trigger zero-tolerance lockouts. Nearly a quarter (**24.4%**) of those cases ended in instant or permanent disablement, and front-line support agents are routinely blocked from overriding the flag even if you somehow reach one.
 
-Fighting real child exploitation online is non-negotiable. Flooding zero-tolerance enforcement — and potentially law-enforcement tip lines — with noisy AI false positives doesn’t protect children. It buries real investigators in junk while traumatizing innocent people.
+Fighting real child exploitation online is non-negotiable. Flooding zero-tolerance enforcement with noisy AI false positives doesn’t protect children. It buries real harm in junk while traumatizing innocent people.
 
 ## How big is this problem?
 
@@ -74,9 +73,9 @@ These numbers only capture the people loud enough to post about it in public.
 
 Even that visible slice is hard to ignore:
 
-- **Thousands of bans in one month — and counting.** **4,442 ban reports** piled up across ten Reddit communities in December alone (with the true uncaptured Reddit total closer to **4,700–4,950**), followed by **95 more reports** (**50 from newly affected users**) in the first twelve hours of January 1.
-- **One in three posts in the main Facebook community.** Even outside dedicated ban-support groups, more than a third (**33.8%**) of all December posts in the general `r/facebook` subreddit were locked-out or banned users (**29.7%** from Meta’s automated bans, plus **4.1%** hacks).
-- **Whole refugee communities growing by the day.** After Reddit’s original flagship `r/InstagramDisabledHelp` was shut down, displaced users built replacements: `r/InstagramDisabledBans` (**29,318 members**, gaining 150 people in a single day between New Year’s Eve and New Year’s Day), `r/FixMyInstagram` (**19,775**), `r/MetaLawsuits` (**10,641**), and a brand-new `r/BannedByMetaAI` launched three days before Christmas.
+- **Thousands wiped out in a single month — and it hasn’t stopped.** **4,442 ban reports** hit Reddit in December alone, with another **95** arriving in the first twelve hours of New Year’s Day.
+- **It has taken over general spaces too.** Even outside dedicated ban-support groups, roughly **one in three posts** in the main Facebook subreddit throughout December came from someone locked out or banned.
+- **Support communities are overflowing.** Tens of thousands of displaced users have flooded into makeshift recovery communities just to compare notes on how to reach a real person at Meta — with 150 newly locked-out people joining the largest one in a single 24-hour stretch over New Year’s.
 
 Meta doesn’t publish monthly false-positive ban counts, so any global number is a rough scenario — not a confirmed total:
 
