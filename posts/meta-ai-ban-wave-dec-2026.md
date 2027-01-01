@@ -92,7 +92,7 @@ Most Instagram and Facebook users — especially small shop owners, parents, and
 
 ## Is there a pattern?
 
-Look across all 3,871 posts together, and five clear patterns show up — plus one dead end worth stating plainly.
+Look across all 3,871 posts together, and four clear patterns show up.
 
 ### 1. Synchronized surges point to backend sweeps
 
@@ -121,10 +121,6 @@ Nor was CSE a one-day glitch. Week by week through December, its share of named 
 ### 4. India leads globally, even on Reddit
 
 Out of 3,158 unique users, **413 (13.1%)** disclosed their country (cleaned to strip false hits like *“Meta Ireland”* or *“Menlo Park”*). **India led at 127 users (30.8%)**, ahead of the **United States (80, 19.4%)** and **Europe/EU combined (80, 19.4%)**, followed by **Canada (34)**, **Australia (33)**, and the **UK (26)**. India is Instagram’s biggest market, and Indian users are actively trading guides on how to escalate bans through India’s statutory Grievance Appellate Committee.
-
-### 5. What the data cannot tell us
-
-Using strict self-disclosure rules for gender, only **8 out of 3,158 users (0.25%)** disclosed it (`7 Male, 1 Female`). You can’t measure a gender split from Reddit ban threads, so I won’t pretend we can.
 
 ## At the mercy of an AI judge
 
