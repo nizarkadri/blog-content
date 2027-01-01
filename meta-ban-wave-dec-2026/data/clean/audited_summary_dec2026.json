@@ -1,25 +1,27 @@
 {
-  "generated_at": "2026-12-31T21:05:12.282658+00:00",
+  "generated_at": "2027-01-01T12:45:24.083754+00:00",
+  "coverage": "Complete Dec 1-31, 2026 (full 24h Dec 31 included) + Jan 1, 2027 snapshot",
   "totals": {
-    "raw_dec2026_posts_deduped": 5315,
-    "filtered_ban_and_hack_posts": 3943,
-    "policy_ban_posts": 3871,
-    "pure_hack_posts_excluded": 72,
-    "comments_collected": 15672,
-    "unique_policy_ban_post_authors": 2499,
-    "additional_self_banned_commenters": 659,
-    "total_verified_unique_banned_users": 3158
+    "raw_dec2026_posts_deduped": 5488,
+    "filtered_ban_and_hack_posts": 4058,
+    "policy_ban_posts": 3983,
+    "pure_hack_posts_excluded": 75,
+    "comments_collected": 16853,
+    "unique_policy_ban_post_authors": 2553,
+    "additional_self_banned_commenters": 685,
+    "total_verified_unique_banned_users": 3238,
+    "cross_sub_dedup_ratio": 0.765
   },
   "subreddit_counts": {
-    "InstagramDisabledBans": 1576,
-    "FixMyInstagram": 1175,
-    "Instagram": 365,
-    "facebook": 297,
-    "InstagramSupport": 287,
+    "InstagramDisabledBans": 1638,
+    "FixMyInstagram": 1201,
+    "Instagram": 374,
+    "facebook": 304,
+    "InstagramSupport": 291,
     "facebookdisabledme": 66,
-    "MetaLawsuits": 64,
-    "ThreadsApp": 24,
-    "BannedByMetaAI": 16,
+    "MetaLawsuits": 65,
+    "ThreadsApp": 25,
+    "BannedByMetaAI": 18,
     "FilipinosBannedByMeta": 1
   },
   "daily_counts": {
@@ -260,14 +262,14 @@
       }
     },
     "2026-12-20": {
-      "total": 161,
+      "total": 162,
       "by_subreddit": {
         "MetaLawsuits": 1,
         "Instagram": 11,
         "FixMyInstagram": 52,
         "facebookdisabledme": 1,
         "InstagramDisabledBans": 79,
-        "facebook": 7,
+        "facebook": 8,
         "InstagramSupport": 8,
         "ThreadsApp": 2
       }
@@ -389,12 +391,12 @@
       }
     },
     "2026-12-30": {
-      "total": 213,
+      "total": 216,
       "by_subreddit": {
         "InstagramDisabledBans": 109,
         "MetaLawsuits": 3,
-        "Instagram": 11,
-        "FixMyInstagram": 56,
+        "Instagram": 13,
+        "FixMyInstagram": 57,
         "facebookdisabledme": 4,
         "BannedByMetaAI": 2,
         "facebook": 15,
@@ -403,93 +405,170 @@
       }
     },
     "2026-12-31": {
-      "total": 121,
+      "total": 229,
       "by_subreddit": {
-        "InstagramDisabledBans": 63,
-        "MetaLawsuits": 1,
-        "Instagram": 7,
-        "FixMyInstagram": 27,
+        "InstagramDisabledBans": 125,
+        "MetaLawsuits": 2,
+        "Instagram": 14,
+        "FixMyInstagram": 52,
         "facebookdisabledme": 7,
-        "BannedByMetaAI": 1,
-        "facebook": 7,
-        "InstagramSupport": 8
+        "BannedByMetaAI": 3,
+        "facebook": 13,
+        "InstagramSupport": 12,
+        "ThreadsApp": 1
       }
     }
   },
+  "unbiased_surge": {
+    "r/InstagramDisabledBans (/new)": {
+      "baseline_avg": 74.1,
+      "surge_avg": 109.2,
+      "surge_pct": 47.4,
+      "peak_date": "2026-12-31",
+      "peak_posts": 124,
+      "dec31_posts": 124
+    },
+    "r/FixMyInstagram (/new)": {
+      "baseline_avg": 44.0,
+      "surge_avg": 56.5,
+      "surge_pct": 28.4,
+      "peak_date": "2026-12-29",
+      "peak_posts": 61,
+      "dec31_posts": 52
+    },
+    "r/facebook policy bans (/new)": {
+      "baseline_avg": 9.3,
+      "surge_avg": 15.3,
+      "surge_pct": 64.1,
+      "peak_date": "2026-12-29",
+      "peak_posts": 18,
+      "dec31_posts": 13
+    }
+  },
+  "unbiased_r_facebook_dec2026": {
+    "total_posts": 1001,
+    "policy_ban_posts": 297,
+    "policy_ban_pct": 29.7,
+    "pure_hack_posts": 41,
+    "pure_hack_pct": 4.1
+  },
   "platforms": {
-    "Instagram only": 2902,
-    "Both IG & FB (linked/cascade)": 639,
-    "Facebook only": 286,
-    "Meta (unspecified)": 44
+    "Instagram only": 2986,
+    "Both IG & FB (linked/cascade)": 657,
+    "Facebook only": 293,
+    "Meta (unspecified)": 47
   },
   "reasons": {
-    "CSE / CSAM / SOC (Child Safety)": 490,
-    "Community Guidelines / Standards (Generic)": 282,
+    "CSE / CSAM / SOC / SOM (Child Safety)": 516,
+    "Community Guidelines / Standards (Generic)": 285,
     "Impersonation / Fraud / Deception": 102,
-    "Linked Account / Device / IP Cascade": 128,
-    "Account Hacked / Compromised": 181,
-    "Spam / Automation / Third-Party Apps": 117,
-    "Account Integrity / Authenticity": 187,
+    "Linked Account / Device / IP Cascade": 129,
+    "Account Hacked / Compromised": 186,
+    "Spam / Automation / Third-Party Apps": 119,
+    "Account Integrity / Authenticity": 191,
     "Drugs / Weapons / Dangerous Orgs": 14,
+    "Underage / Age Flag": 34,
     "Meta 'Cybersecurity' Policy Flag": 3
   },
+  "reasons_posts": {
+    "CSE / CSAM / SOC / SOM (Child Safety)": 516,
+    "Community Guidelines / Standards (Generic)": 285,
+    "Impersonation / Fraud / Deception": 102,
+    "Linked Account / Device / IP Cascade": 129,
+    "Account Hacked / Compromised": 186,
+    "Spam / Automation / Third-Party Apps": 119,
+    "Account Integrity / Authenticity": 191,
+    "Drugs / Weapons / Dangerous Orgs": 14,
+    "Underage / Age Flag": 34,
+    "Meta 'Cybersecurity' Policy Flag": 3
+  },
+  "reasons_posts_named_total": 1263,
+  "reasons_users": {
+    "CSE / CSAM / SOC / SOM (Child Safety)": 465,
+    "Community Guidelines / Standards (Generic)": 285,
+    "Account Hacked / Compromised": 178,
+    "Impersonation / Fraud / Deception": 97,
+    "Account Integrity / Authenticity": 180,
+    "Spam / Automation / Third-Party Apps": 115,
+    "Linked Account / Device / IP Cascade": 141,
+    "Underage / Age Flag": 37,
+    "Drugs / Weapons / Dangerous Orgs": 21,
+    "Meta 'Cybersecurity' Policy Flag": 3
+  },
+  "reasons_users_named_total": 1138,
   "outcomes": {
-    "Video Selfie / ID Verification": 400,
-    "Instant / Auto-Rejected (Perm Disabled)": 509,
-    "Stuck in Review / Waiting": 346,
-    "Paid Meta Verified Support": 437,
-    "Legal Escalation (Small Claims / AG / LegalShield)": 169,
-    "Regulatory (EU DSA / GDPR / OPC / OAIC / India Grievance)": 124,
-    "Recovered / Reinstated": 648,
+    "Video Selfie / ID Verification": 408,
+    "Instant / Auto-Rejected (Perm Disabled)": 526,
+    "Stuck in Review / Waiting": 362,
+    "Paid Meta Verified Support": 450,
+    "Legal Escalation (Small Claims / AG / LegalShield)": 171,
+    "Regulatory (EU DSA / GDPR / OPC / OAIC / India Grievance)": 129,
+    "Recovered / Reinstated": 667,
     "Re-banned After Recovery": 106
   },
   "locations_disclosed": {
-    "India": 127,
-    "United States": 80,
-    "Other Europe / EU": 50,
-    "Canada": 34,
-    "Australia": 33,
-    "United Kingdom": 26,
+    "India": 139,
+    "United States": 84,
+    "Other Europe / EU": 53,
+    "Canada": 35,
+    "Australia": 35,
+    "United Kingdom": 27,
     "Philippines": 18,
     "Other Latin America": 17,
+    "Middle East (UAE/SA/TR/IL/EG)": 12,
     "Mexico": 11,
-    "Middle East (UAE/SA/TR/IL/EG)": 10,
+    "Malaysia": 7,
     "East Asia (JP/KR/TW/HK)": 7,
     "Pakistan / Bangladesh": 7,
-    "Malaysia": 7,
-    "Singapore": 6,
     "Brazil": 6,
-    "Nordics (SE/NO/DK/FI)": 5,
-    "Africa (NG/ZA/KE/etc.)": 5,
-    "Netherlands": 5,
+    "Singapore": 6,
     "France": 5,
     "Italy": 5,
     "Germany": 5,
-    "New Zealand": 3,
+    "Nordics (SE/NO/DK/FI)": 5,
+    "Africa (NG/ZA/KE/etc.)": 5,
+    "Netherlands": 5,
     "Indonesia": 3,
+    "New Zealand": 3,
+    "Ireland": 3,
     "Spain": 3,
-    "Ireland": 2,
     "Poland": 2
   },
   "regions_disclosed": {
-    "India": 127,
-    "United States": 80,
-    "Europe / EU (excl. UK)": 80,
-    "Canada": 34,
+    "India": 139,
+    "United States": 84,
+    "Europe / EU (excl. UK)": 84,
+    "Canada": 35,
     "Southeast Asia": 32,
     "Latin America": 33,
-    "Australia": 33,
-    "United Kingdom": 26,
-    "Middle East": 10,
+    "Australia": 35,
+    "United Kingdom": 27,
+    "Middle East": 12,
     "East Asia": 7,
     "Pakistan / Bangladesh": 7,
     "Africa": 5,
     "New Zealand": 3
   },
-  "locations_total_disclosed_users": 413,
+  "locations_total_disclosed_users": 436,
   "gender_disclosed": {
     "Male": 7,
     "Female": 1
   },
-  "gender_total_disclosed_users": 8
+  "gender_total_disclosed_users": 8,
+  "jan1_2027_snapshot": {
+    "latest_post_utc": "2027-01-01T12:33:57.513000Z",
+    "raw_posts": 136,
+    "policy_ban_posts": 95,
+    "unique_authors": 69,
+    "new_authors_not_in_dec": 51,
+    "by_subreddit": {
+      "FixMyInstagram": 27,
+      "InstagramDisabledBans": 52,
+      "facebookdisabledme": 3,
+      "InstagramSupport": 4,
+      "Instagram": 5,
+      "facebook": 3,
+      "ThreadsApp": 1
+    }
+  }
 }

@@ -8,8 +8,9 @@ clean_dir = root / "data" / "clean"
 rows = list(csv.DictReader(open(clean_dir / "meta_bans_dec2026_clean.csv", encoding="utf-8")))
 
 raw_by_id = {}
-for fn in ["raw_run1.json", "raw_run2.json", "redditapis_posts.json", "redditapis_posts_early_dec.json"]:
-    for r in json.load(open(raw_dir / fn, encoding="utf-8")):
+raw_files = [raw_dir / fn for fn in ["raw_run1.json", "raw_run2.json", "redditapis_posts.json", "redditapis_posts_early_dec.json"]] + sorted(raw_dir.glob("redditapis_posts_update_*.json"))
+for fp in raw_files:
+    for r in json.load(open(fp, encoding="utf-8")):
         pid = r.get("id")
         if pid:
             txt = (r.get("selfText") or r.get("text") or r.get("selftext") or "").strip()
