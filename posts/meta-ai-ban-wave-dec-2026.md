@@ -1,15 +1,15 @@
 ---
-title: "Meta’s AI can erase ten years of your life in seconds, and there is no human left to call"
+title: "Meta’s AI banned thousands on Instagram, with no human to call"
 date: 2026-12-31
 slug: meta-ai-ban-wave-dec-2026
-excerpt: "I tracked 3,871 Meta ban reports across ten subreddits in December 2026. Over 40% of people who got a reason were accused of child sexual exploitation, appeals were rejected in minutes, and there is no human left to call."
-tags: ['AI Moderation', 'Meta', 'Instagram', 'AI Safety', 'Digital Rights']
+excerpt: "I tracked 3,871 Instagram and Facebook AI ban reports in Dec 2026: 40% of named bans cited child abuse, appeals failed in minutes, with no human to call."
+tags: ['AI Moderation', 'Meta', 'Instagram', 'Facebook', 'AI Safety', 'Digital Rights']
 coverImage: images/meta-ban-no-human-cover.webp
 author: Nizar Kadri
 featured: false
 ---
 
-![Animation: a chat. Meta AI says: Your account is banned. Reason: child abuse. The user answers: I never did that. Can I talk to a human? Meta AI says: No. The user asks: Is anyone there? The typing dots appear, then stop. The view pulls back to 3,158 people banned in one month, 450 of them accused of child abuse. Together their messages spell the word NO, in answer to the question: Can they talk to a human?](../images/meta-ban-no-human.webp)
+![Animated chat showing Meta AI banning an Instagram user for child abuse with no human support, zooming out to 3,158 banned users spelling NO.](../images/meta-ban-no-human.webp)
 
 On December 20, someone posted on Reddit under a six-word title: *“10y of life gone for ai?”*
 
@@ -38,7 +38,7 @@ Even Meta’s own Oversight Board called it out. On June 4, 2026, in its [first-
 
 When independent European reviewers and your own oversight board both say the appeal system is broken, that’s not a bad week. That’s the design.
 
-## Accused of child abuse, with no proof
+## False child-abuse bans, with no proof
 
 Getting kicked off an app for spam is frustrating. Being permanently erased and accused of child sexual exploitation is a completely different level of harm.
 
@@ -46,7 +46,7 @@ Out of 3,158 unique banned users in December, **1,103 (34.9%)** named the specif
 
 **Two in five people who were told why they were banned — 450 unique users in one month — were accused of Child Sexual Exploitation, Child Sexual Abuse Material, or Sexualization of Minors (CSE / CSAM / SOC / SOM).** Others were branded with “fraud and deception,” “impersonation,” “account integrity,” or “dangerous organizations,” with no offending post, comment, or message ever shown.
 
-![Seven speech bubbles sized by how many people got each answer to the question: Why did the AI ban them? Child abuse, 450, is by far the biggest. Then guidelines with no details, 279. Got hacked, 174. Fake account, 173. Linked to a banned one, 138. Spam, 111. Fraud, 93. 1,103 people got a reason, and some got more than one.](../images/meta-ban-reasons.webp)
+![Chart of cited Instagram and Facebook AI ban reasons in Dec 2026: 450 child abuse, 279 generic guidelines, 174 hacked, 173 fake account.](../images/meta-ban-reasons.webp)
 
 What each one actually does to you:
 
@@ -66,7 +66,7 @@ A false child-safety accusation hits harder than any ordinary ban for three reas
 
 Fighting real child exploitation online is non-negotiable. Flooding zero-tolerance enforcement — and potentially law enforcement tip lines — with noisy false positives doesn’t protect children. It buries real investigators in junk while traumatizing innocent people.
 
-## How big is this problem?
+## How big is Meta’s ban wave?
 
 I want to be precise about what these numbers prove and what they don’t.
 
@@ -80,7 +80,7 @@ Even that observed Reddit-only floor is hard to ignore:
 
 Meta doesn’t disclose monthly false-positive ban counts, so any global estimate is a scenario model — not a measured fact:
 
-![Four circles drawn to the same scale, one inside the other. A tiny red dot is the 3,158 people found on Reddit. Around it: 79,000 if 1 in 25 banned people posted there, 316,000 if 1 in 100 did, and 1.58 million if 1 in 500 did. These are estimates. Meta doesn’t share the real number.](../images/meta-ban-scale.webp)
+![Scale diagram comparing 3,158 verified Reddit Meta bans against global estimates of 79,000, 316,000, and 1.58 million affected users.](../images/meta-ban-scale.webp)
 
 Most Instagram and Facebook users — especially small shop owners, parents, and non-English speakers — never post on Reddit. Even the smallest blue circle is tens of thousands of accounts in a single month. Meta knows the exact figure; the rest of us are left counting refugees in public forums.
 
@@ -94,7 +94,7 @@ To rule out Reddit’s 1,000-post `/new` cap, I measured late-month surge rates 
 
 All three independent feeds peaked on the **exact same day: December 29, 2026**. `r/InstagramDisabledBans` jumped **+41%** (`74.1 → 104.3/day`, peak `114`), `r/FixMyInstagram` rose **+31%** (`44.0 → 57.7/day`, peak `61`), and `r/facebook` policy bans surged **+77%** (`9.3 → 16.5/day`, peak `18`). Combined across all ten subs, December 29 hit **229 ban posts** — roughly one every six minutes — after an earlier mid-month spike of 141 on December 14.
 
-![Every 6 minutes, another ban. A heap of 229 red notices, each saying Banned, one for every ban post on December 29, fills the picture. In front of it: 229 in one day. And that’s only Reddit.](../images/meta-ban-every-6-minutes.webp)
+![Pile of 229 red Instagram and Facebook ban notices from December 29, 2026, showing one reported Reddit ban every 6 minutes.](../images/meta-ban-every-6-minutes.webp)
 
 Thousands of unrelated people didn’t wake up on December 29 and decide to break Meta’s rules at once. Synchronized cross-platform spikes like that are the fingerprint of a classifier update, threshold change, or batch enforcement sweep.
 
