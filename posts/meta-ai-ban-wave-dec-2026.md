@@ -1,5 +1,5 @@
 ---
-title: "Meta’s AI banned thousands on Instagram, with no human to call"
+title: "Meta’s AI can erase ten years of your life in seconds, and there is no human left to call"
 date: 2026-12-31
 slug: meta-ai-ban-wave-dec-2026
 excerpt: "I tracked 3,871 Instagram and Facebook AI ban reports in Dec 2026: 40% of named bans cited child abuse, appeals failed in minutes, with no human to call."
@@ -38,7 +38,7 @@ Even Meta’s own Oversight Board called it out. On June 4, 2026, in its [first-
 
 When independent European reviewers and your own oversight board both say the appeal system is broken, that’s not a bad week. That’s the design.
 
-## False child-abuse bans, with no proof
+## Accused of child abuse, with no proof
 
 Getting kicked off an app for spam is frustrating. Being permanently erased and accused of child sexual exploitation is a completely different level of harm.
 
@@ -66,7 +66,7 @@ A false child-safety accusation hits harder than any ordinary ban for three reas
 
 Fighting real child exploitation online is non-negotiable. Flooding zero-tolerance enforcement — and potentially law enforcement tip lines — with noisy false positives doesn’t protect children. It buries real investigators in junk while traumatizing innocent people.
 
-## How big is Meta’s ban wave?
+## How big is this problem?
 
 I want to be precise about what these numbers prove and what they don’t.
 
