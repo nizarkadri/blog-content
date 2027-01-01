@@ -107,6 +107,12 @@ The reports came from all over the world. Of the 461 people who mentioned where 
 
 Many of them are now trading legal advice just to recover a social account. They talk about filing complaints with India’s Grievance Appellate Committee, opening disputes under Europe’s DSA, writing to privacy regulators in Canada and Australia, and going to small claims court in the US. Nobody should need a face scan, a legal letter and a government regulator to get their own photos back.
 
+## What do I do now?
+
+If you’re reading this from a locked account, don’t take the word “final” at face value. I went back through the same December reports looking for people who got back in, and some of them had been told the decision was final too. A few did it through a free support chat in about five minutes. Others needed a lawyer’s letter or small claims court.
+
+I wrote down what worked, what didn’t, and who you should never pay: **[Instagram banned me. What do I do now?](/blog/instagram-banned-me-what-now)**
+
 ## At the mercy of an AI judge
 
 Step back from Instagram for a moment, because this is bigger than one app.

@@ -3,6 +3,27 @@
   "blogIndexOgImage": "images/og/blog-index.jpg",
   "posts": [
     {
+      "slug": "instagram-banned-me-what-now",
+      "path": "posts/instagram-banned-me-what-now.md",
+      "title": "Instagram banned me. What do I do now?",
+      "excerpt": "Instagram said the decision was final. For some people in December, it wasn’t. Here’s what they did, and which route fits your ban.",
+      "date": "2027-01-01T00:00:00.000Z",
+      "tags": [
+        "Instagram",
+        "Facebook",
+        "Meta",
+        "AI Moderation",
+        "Account Recovery",
+        "Digital Rights"
+      ],
+      "coverImage": "images/instagram-banned-final.webp",
+      "ogImage": "images/og/instagram-banned-me-what-now.jpg",
+      "author": "Nizar Kadri",
+      "readingTime": 6,
+      "featured": true,
+      "wordCount": 1251
+    },
+    {
       "slug": "meta-ai-ban-wave-dec-2026",
       "path": "posts/meta-ai-ban-wave-dec-2026.md",
       "title": "Meta’s AI can erase ten years of your life in seconds, and there is no human left to call",
@@ -19,9 +40,9 @@
       "coverImage": "images/meta-ban-no-human-cover.webp",
       "ogImage": "images/og/meta-ai-ban-wave-dec-2026.jpg",
       "author": "Nizar Kadri",
-      "readingTime": 10,
+      "readingTime": 11,
       "featured": true,
-      "wordCount": 2034
+      "wordCount": 2126
     },
     {
       "slug": "anthropic-blocked-hackers-google-gemini-breach",
