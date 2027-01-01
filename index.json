@@ -45,7 +45,7 @@
       "slug": "meta-ai-ban-wave-dec-2026",
       "path": "posts/meta-ai-ban-wave-dec-2026.md",
       "title": "Meta’s AI can erase ten years of your life in seconds, and there is no human left to call",
-      "excerpt": "I tracked 4,442 Instagram and Facebook AI ban reports in Dec 2026: 41% of named bans cited child abuse, appeals failed in minutes, with no human to call.",
+      "excerpt": "4,442 Meta AI ban reports in Dec 2026: false child-abuse flags, forced ID and face scans, automated support loops, and no human left to call.",
       "date": "2027-01-01T00:00:00.000Z",
       "tags": [
         "AI Moderation",
@@ -58,9 +58,9 @@
       "coverImage": "images/meta-ban-no-human-cover.webp",
       "ogImage": "images/og/meta-ai-ban-wave-dec-2026.jpg",
       "author": "Nizar Kadri",
-      "readingTime": 12,
+      "readingTime": 13,
       "featured": false,
-      "wordCount": 2395
+      "wordCount": 2664
     },
     {
       "slug": "uncensored-models-who-reads-your-prompts",
