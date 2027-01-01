@@ -46,15 +46,17 @@ Out of 3,158 unique banned users in December, **1,103 (34.9%)** named the specif
 
 **Two in five people who were told why they were banned — 450 unique users in one month — were accused of Child Sexual Exploitation, Child Sexual Abuse Material, or Sexualization of Minors (CSE / CSAM / SOC / SOM).** Others were branded with “fraud and deception,” “impersonation,” “account integrity,” or “dangerous organizations,” with no offending post, comment, or message ever shown.
 
-| What Meta’s screen says | Users (`n = 1,103`) | What it actually does to you |
-| --- | --- | --- |
-| **Child safety (CSE / CSAM / SOC / SOM)** | **450 (40.8%)** | Zero-tolerance lock, severe stigma, US federal reporting risk |
-| Community Guidelines (generic) | 279 (25.3%) | No post or rule cited — nothing specific to dispute |
-| Hacked → triggered Meta ban | 174 (15.8%) | Attacker breaches account, Meta permanently punishes the victim |
-| Account Integrity / Fraud / Impersonation | 173 / 93 | Labels decade-old real users as bots or scammers |
-| Linked account / device cascade | 138 (12.5%) | Takes down Facebook, Messenger, Threads, or Quest with it |
+![Seven speech bubbles sized by how many people got each answer to the question: Why did the AI ban them? Child abuse, 450, is by far the biggest. Then guidelines with no details, 279. Got hacked, 174. Fake account, 173. Linked to a banned one, 138. Spam, 111. Fraud, 93. 1,103 people got a reason, and some got more than one.](../images/meta-ban-reasons.webp)
 
-*(Multi-label: one user can receive more than one flag. Smaller categories include spam at 111 users, underage flags at 36, drugs/weapons/dangerous orgs at 21, and a vague “cybersecurity” flag at 3.)*
+What each one actually does to you:
+
+- **Child safety (40.8%).** Zero-tolerance lock, severe stigma, US federal reporting risk.
+- **Community Guidelines (25.3%).** No post or rule cited, so there is nothing specific to dispute.
+- **Hacked (15.8%).** An attacker breaches the account, and Meta permanently punishes the victim.
+- **Fake account (15.7%) or fraud (8.4%).** Labels decade-old real users as bots or scammers.
+- **Linked account (12.5%).** Takes down Facebook, Messenger, Threads, or Quest with it.
+
+*(Smaller categories include underage flags at 36 users, drugs/weapons/dangerous orgs at 21, and a vague “cybersecurity” flag at 3.)*
 
 A false child-safety accusation hits harder than any ordinary ban for three reasons:
 
@@ -78,13 +80,9 @@ Even that observed Reddit-only floor is hard to ignore:
 
 Meta doesn’t disclose monthly false-positive ban counts, so any global estimate is a scenario model — not a measured fact:
 
-| If Reddit captures… | Multiplier | Implied December 2026 users |
-| --- | --- | --- |
-| 1 in 25 banned users (4%) | 25× | ~79,000 |
-| 1 in 100 banned users (1%) | 100× | ~316,000 |
-| 1 in 500 banned users (0.2%) | 500× | ~1,580,000 |
+![Four circles drawn to the same scale, one inside the other. A tiny red dot is the 3,158 people found on Reddit. Around it: 79,000 if 1 in 25 banned people posted there, 316,000 if 1 in 100 did, and 1.58 million if 1 in 500 did. These are estimates. Meta doesn’t share the real number.](../images/meta-ban-scale.webp)
 
-Most Instagram and Facebook users — especially small shop owners, parents, and non-English speakers — never post on Reddit. Even the most conservative line in that table is tens of thousands of accounts in a single month. Meta knows the exact figure; the rest of us are left counting refugees in public forums.
+Most Instagram and Facebook users — especially small shop owners, parents, and non-English speakers — never post on Reddit. Even the smallest blue circle is tens of thousands of accounts in a single month. Meta knows the exact figure; the rest of us are left counting refugees in public forums.
 
 ## Is there a pattern?
 
@@ -95,6 +93,8 @@ Look across all 3,871 posts together, and four clear patterns show up.
 To rule out Reddit’s 1,000-post `/new` cap, I measured late-month surge rates strictly inside complete, uncapped `/new` windows.
 
 All three independent feeds peaked on the **exact same day: December 29, 2026**. `r/InstagramDisabledBans` jumped **+41%** (`74.1 → 104.3/day`, peak `114`), `r/FixMyInstagram` rose **+31%** (`44.0 → 57.7/day`, peak `61`), and `r/facebook` policy bans surged **+77%** (`9.3 → 16.5/day`, peak `18`). Combined across all ten subs, December 29 hit **229 ban posts** — roughly one every six minutes — after an earlier mid-month spike of 141 on December 14.
+
+![Every 6 minutes, another ban. A heap of 229 red notices, each saying Banned, one for every ban post on December 29, fills the picture. In front of it: 229 in one day. And that’s only Reddit.](../images/meta-ban-every-6-minutes.webp)
 
 Thousands of unrelated people didn’t wake up on December 29 and decide to break Meta’s rules at once. Synchronized cross-platform spikes like that are the fingerprint of a classifier update, threshold change, or batch enforcement sweep.
 
@@ -131,3 +131,5 @@ When an AI makes a life-altering call about you — and the appeal goes straight
 AI moderation isn’t going away. At three billion users, no company can review everything by hand. The choice is whether we accept a world where an automated guess can wipe out a decade of your life, pin one of the worst accusations on earth to your name, and lock every door behind it — with nobody required to pick up the phone.
 
 An AI can flag an account in milliseconds. It should never be the last word on a human being.
+
+<!-- live-ban-count -->
