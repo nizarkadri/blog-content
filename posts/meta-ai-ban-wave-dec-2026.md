@@ -1,21 +1,21 @@
 ---
 title: "Meta’s AI can erase ten years of your life in seconds, and there is no human left to call"
-date: 2026-12-31
+date: 2027-01-01
 slug: meta-ai-ban-wave-dec-2026
-excerpt: "I tracked 3,871 Instagram and Facebook AI ban reports in Dec 2026: 40% of named bans cited child abuse, appeals failed in minutes, with no human to call."
+excerpt: "I tracked 3,983 Instagram and Facebook AI ban reports in Dec 2026: 41% of named bans cited child abuse, appeals failed in minutes, with no human to call."
 tags: ['AI Moderation', 'Meta', 'Instagram', 'Facebook', 'AI Safety', 'Digital Rights']
 coverImage: images/meta-ban-no-human-cover.webp
 author: Nizar Kadri
 featured: false
 ---
 
-![Animated chat showing Meta AI banning an Instagram user for child abuse with no human support, zooming out to 3,158 banned users spelling NO.](../images/meta-ban-no-human.webp)
+![Animated chat showing Meta AI banning an Instagram user for child abuse with no human support, zooming out to 3,238 banned users spelling NO.](../images/meta-ban-no-human.webp)
 
 On December 20, someone posted on Reddit under a six-word title: *“10y of life gone for ai?”*
 
 Eleven days earlier, another user wrote that Instagram had disabled their father’s account. Their father died eight years ago, and that chat thread was the only archive of messages they still had from him. On December 28, a creator woke up to a twelve-year account — work, galleries, client contacts, family photos — erased overnight.
 
-Posts like these pop up every week, and it’s easy to brush them off as a few unlucky edge cases. So I decided to measure instead of guess. Across all of **December 2026**, I collected and audited public ban reports from ten active Reddit communities: **5,315 deduplicated posts** and **15,672 comments**. After stripping out general chatter, recovery-scam spam, and 72 pure account hacks, what remained was **3,871 verified Meta policy-ban posts** from **3,158 unique people** — in one month, on one website.
+Posts like these pop up every week, and it’s easy to brush them off as a few unlucky edge cases. So I decided to measure instead of guess. Across the full month of **December 2026**, I collected and audited public ban reports from ten active Reddit communities: **5,488 deduplicated posts** and **16,853 comments**. After stripping out general chatter, recovery-scam spam, and 75 pure account hacks, what remained was **3,983 verified Meta policy-ban posts** from **3,238 unique people** — in one month, on one website. And it didn’t slow down at midnight: in the first twelve hours of **January 1, 2027**, another **95 policy-ban posts** rolled in.
 
 **And that is only the users who reported their ban on Reddit.** Most people who lose an Instagram or Facebook account never post on Reddit at all, so there are almost certainly many others who didn’t speak up publicly. *(If Meta’s AI banned you too, you can [add yourself to the live count below](#live-ban-count).)*
 
@@ -27,9 +27,9 @@ Most people assume that when an automated filter gets it wrong, you hit **Appeal
 
 The December data describes something closer to a closed loop built to exhaust you until you leave:
 
-- **Hand over your face, get rejected in minutes.** In **400 posts (10.3%)**, users uploaded a video selfie scan or government ID. Nearly a quarter of those (**22.5%**) still ended in instant or permanent disablement. Across the full dataset, **509 posts (13.1%)** report being permanently disabled in seconds or minutes with the same final wall: *you cannot request another review*.
-- **Frozen in 180-day limbo.** Another **346 posts (8.9%)** sit stuck under a 180-day countdown with no ticket number, no status, and nowhere to explain what happened.
-- **Paying the company that banned you.** In **437 posts (11.3%)**, locked-out users paid for **Meta Verified** — often through a relative’s account or a surviving Facebook profile — just to unlock a live support chat. Many still got scripted replies saying agents cannot touch an automated decision.
+- **Hand over your face, get rejected in minutes.** In **408 posts (10.2%)**, users uploaded a video selfie scan or government ID. Nearly a quarter of those (**24.0%**) still ended in instant or permanent disablement. Across the full dataset, **526 posts (13.2%)** report being permanently disabled in seconds or minutes with the same final wall: *you cannot request another review*.
+- **Frozen in 180-day limbo.** Another **362 posts (9.1%)** sit stuck under a 180-day countdown with no ticket number, no status, and nowhere to explain what happened.
+- **Paying the company that banned you.** In **450 posts (11.3%)**, locked-out users paid for **Meta Verified** — often through a relative’s account or a surviving Facebook profile — just to unlock a live support chat. Many still got scripted replies saying agents cannot touch an automated decision.
 - **Cleared by email, then wiped again.** In **106 posts (2.7%)**, people got their accounts back and were **re-banned afterward** — including users who received an official email confirming they had followed Community Guidelines, only for the same system to disable them again hours or days later.
 
 This isn’t just Reddit bias. Outside Reddit, Europe’s certified independent dispute body, [Appeals Centre Europe](https://www.appealscentre.eu/impact/), reviewed platform moderation decisions from October 2025 to September 2026. When it inspected the underlying content, it overturned **75% of Instagram’s** and **67% of Facebook’s** decisions — plus roughly one in five reviewed account suspensions where Meta supplied evidence, alongside procedural rulings in users’ favor when platforms failed to produce files on time.
@@ -42,27 +42,27 @@ When independent European reviewers and your own oversight board both say the ap
 
 Getting kicked off an app for spam is frustrating. Being permanently erased and accused of child sexual exploitation is a completely different level of harm.
 
-Out of 3,158 unique banned users in December, **1,103 (34.9%)** named the specific violation Meta cited. The remaining **65.1%** got vague disable notices or posted screenshots without a clear label. Among everyone who *did* receive a reason, one label dwarfed every other category:
+Out of 3,238 unique banned users in December, **1,138 (35.1%)** named the specific violation Meta cited. The remaining **64.9%** got vague disable notices or posted screenshots without a clear label. Among everyone who *did* receive a reason, one label dwarfed every other category:
 
-**Two in five people who were told why they were banned — 450 unique users in one month — were accused of Child Sexual Exploitation, Child Sexual Abuse Material, or Sexualization of Minors (CSE / CSAM / SOC / SOM).** Others were branded with “fraud and deception,” “impersonation,” “account integrity,” or “dangerous organizations,” with no offending post, comment, or message ever shown.
+**Two in five people who were told why they were banned — 465 unique users in one month — were accused of Child Sexual Exploitation, Child Sexual Abuse Material, or Sexualization of Minors (CSE / CSAM / SOC / SOM).** Others were branded with “fraud and deception,” “impersonation,” “account integrity,” or “dangerous organizations,” with no offending post, comment, or message ever shown.
 
-![Chart of cited Instagram and Facebook AI ban reasons in Dec 2026: 450 child abuse, 279 generic guidelines, 174 hacked, 173 fake account.](../images/meta-ban-reasons.webp)
+![Chart of cited Instagram and Facebook AI ban reasons in Dec 2026: 465 child abuse, 285 generic guidelines, 180 fake account, 178 hacked.](../images/meta-ban-reasons.webp)
 
 What each one actually does to you:
 
-- **Child safety (40.8%).** Zero-tolerance lock, severe stigma, US federal reporting risk.
-- **Community Guidelines (25.3%).** No post or rule cited, so there is nothing specific to dispute.
-- **Hacked (15.8%).** An attacker breaches the account, and Meta permanently punishes the victim.
-- **Fake account (15.7%) or fraud (8.4%).** Labels decade-old real users as bots or scammers.
-- **Linked account (12.5%).** Takes down Facebook, Messenger, Threads, or Quest with it.
+- **Child safety (40.9%).** Zero-tolerance lock, severe stigma, US federal reporting risk.
+- **Community Guidelines (25.0%).** No post or rule cited, so there is nothing specific to dispute.
+- **Fake account (15.8%) or fraud (8.5%).** Labels decade-old real users as bots or scammers.
+- **Hacked (15.6%).** An attacker breaches the account, and Meta permanently punishes the victim.
+- **Linked account (12.4%).** Takes down Facebook, Messenger, Threads, or Quest with it.
 
-*(Smaller categories include underage flags at 36 users, drugs/weapons/dangerous orgs at 21, and a vague “cybersecurity” flag at 3.)*
+*(Smaller categories include spam/automation at 115 users, underage flags at 37, drugs/weapons/dangerous orgs at 21, and a vague “cybersecurity” flag at 3.)*
 
 A false child-safety accusation hits harder than any ordinary ban for three reasons:
 
 1. **The stigma sticks.** One December 14 thread with 262 upvotes put it bluntly: trying to explain to friends that an AI glitch killed your account *“and also that I’m not a pedophile.”* When your profile vanishes and that label is attached, “a bot messed up” is a brutal thing to have to defend with zero evidence in hand.
 2. **Federal law rewards over-flagging.** Under [18 U.S.C. § 2258A](https://www.law.cornell.edu/uscode/text/18/2258A), U.S. platforms that gain actual knowledge of apparent CSAM must file a report to the National Center for Missing & Exploited Children (NCMEC) CyberTipline, which can pass leads to law enforcement. Meanwhile, [18 U.S.C. § 2258B](https://www.law.cornell.edu/uscode/text/18/2258B) shields platforms from civil liability for good-faith reports. Meta faces massive legal and political pressure if it misses real abuse — and almost zero penalty when an overzealous model flags a parent, an artist, or someone scrolling memes.
-3. **The label bolts the door shut.** Child-safety flags trigger zero-tolerance pipelines. In our dataset, **23.5%** of CSE posts describe instant or permanent disablement, and front-line support agents are routinely blocked from overriding the flag.
+3. **The label bolts the door shut.** Child-safety flags trigger zero-tolerance pipelines. In our dataset, **25.2%** of CSE posts describe instant or permanent disablement, and front-line support agents are routinely blocked from overriding the flag.
 
 Fighting real child exploitation online is non-negotiable. Flooding zero-tolerance enforcement — and potentially law enforcement tip lines — with noisy false positives doesn’t protect children. It buries real investigators in junk while traumatizing innocent people.
 
@@ -70,49 +70,49 @@ Fighting real child exploitation online is non-negotiable. Flooding zero-toleran
 
 I want to be precise about what these numbers prove and what they don’t.
 
-**3,158 unique people** is **only the users who reported their ban on English-leaning Reddit in December 2026** — it is not the global number of accounts Meta disabled. There may be many others who were banned and never posted on Reddit or anywhere else online.
+**3,238 unique people** is **only the users who reported their ban on English-leaning Reddit in December 2026** — it is not the global number of accounts Meta disabled. There may be many others who were banned and never posted on Reddit or anywhere else online.
 
 Even that observed Reddit-only floor is hard to ignore:
 
-- **3,871 verified policy-ban posts** in 31 days across ten subreddits. Because Reddit caps `/new` feeds around 1,000 items, the busiest community (`r/InstagramDisabledBans`) was partially under-captured from December 1–19; adjusting for that cap puts the uncapped December Reddit total at roughly **5,150–5,250 ban posts** from **~3,300–3,700 post authors**.
-- **One in three posts in general `r/facebook`.** To check outside dedicated ban-support subs, I pulled a complete, unfiltered December `/new` census of `r/facebook` (`988` posts). **290 posts (29.4%) were Meta policy/AI bans**, plus 40 (4.0%) pure hacks — meaning **33.4% of the entire Facebook subreddit** in December was locked-out or banned users.
-- **Refugee subs keep spawning.** After the original flagship `r/InstagramDisabledHelp` was banned on Reddit, users rebuilt `r/InstagramDisabledBans` (29,168 members, Nov 2025), `r/FixMyInstagram` (19,721 members, Nov 2025), `r/MetaLawsuits` (10,625 members, Apr 2025), and on December 22, 2026, a brand-new `r/BannedByMetaAI`.
+- **3,983 verified policy-ban posts** across all 31 full days of December in ten subreddits — plus **95 more posts** (**51 new authors**) in the first twelve and a half hours of January 1. Because Reddit caps `/new` feeds around 1,000 items, the busiest community (`r/InstagramDisabledBans`) was partially under-captured from December 1–19; adjusting for that cap puts the uncapped December Reddit total at roughly **4,800–5,200 ban posts**.
+- **More than one in three posts in general `r/facebook`.** To check outside dedicated ban-support subs, I pulled a complete, unfiltered December `/new` census of `r/facebook` (`1,001` posts). **297 posts (29.7%) were Meta policy/AI bans**, plus 41 (4.1%) pure hacks — meaning **33.8% of the entire Facebook subreddit** in December was locked-out or banned users.
+- **Refugee subs keep growing.** After the original flagship `r/InstagramDisabledHelp` was banned on Reddit, users rebuilt `r/InstagramDisabledBans` (29,318 members — adding 150 in 24 hours between Dec 31 and Jan 1), `r/FixMyInstagram` (19,775 members), `r/MetaLawsuits` (10,641 members), and on December 22, 2026, a brand-new `r/BannedByMetaAI`.
 
 Meta doesn’t disclose monthly false-positive ban counts, so any global estimate is a scenario model — not a measured fact:
 
-![Scale diagram comparing 3,158 verified Reddit Meta bans against global estimates of 79,000, 316,000, and 1.58 million affected users.](../images/meta-ban-scale.webp)
+![Scale diagram comparing 3,238 verified Reddit Meta bans against global estimates of 81,000, 324,000, and 1.62 million affected users.](../images/meta-ban-scale.webp)
 
 Most Instagram and Facebook users — especially small shop owners, parents, and non-English speakers — never post on Reddit. Even the smallest blue circle is tens of thousands of accounts in a single month. Meta knows the exact figure; the rest of us are left counting refugees in public forums.
 
 ## Is there a pattern?
 
-Look across all 3,871 posts together, and four clear patterns show up.
+Look across all 3,983 posts together, and four clear patterns show up.
 
 ### 1. Synchronized surges point to backend sweeps
 
-To rule out Reddit’s 1,000-post `/new` cap, I measured late-month surge rates strictly inside complete, uncapped `/new` windows.
+To rule out Reddit’s 1,000-post `/new` cap, I measured late-month surge rates strictly inside complete, uncapped `/new` windows stitched through the end of December 31 UTC.
 
-All three independent feeds peaked on the **exact same day: December 29, 2026**. `r/InstagramDisabledBans` jumped **+41%** (`74.1 → 104.3/day`, peak `114`), `r/FixMyInstagram` rose **+31%** (`44.0 → 57.7/day`, peak `61`), and `r/facebook` policy bans surged **+77%** (`9.3 → 16.5/day`, peak `18`). Combined across all ten subs, December 29 hit **229 ban posts** — roughly one every six minutes — after an earlier mid-month spike of 141 on December 14.
+The year didn’t end with a one-day blip — it ended with a three-day wall above 215 posts a day: **229** on December 29, **216** on December 30, and **229 again on New Year’s Eve**, roughly one reported Reddit ban every six minutes on both peak days (after an earlier mid-month spike of 141 on December 14). Across those unbiased `/new` windows, `r/InstagramDisabledBans` jumped **+47%** (`74.1 → 109.2/day`, hitting a new single-day record of `124` in `/new` — `125` total — on December 31), `r/FixMyInstagram` rose **+28%** (`44.0 → 56.5/day`, peak `61` on Dec 29), and `r/facebook` policy bans surged **+64%** (`9.3 → 15.3/day`, peak `18` on Dec 29). And in the first twelve and a half hours of **January 1, 2027**, Reddit already logged **95 more ban posts** (`~182/day` pace).
 
-![Pile of 229 red Instagram and Facebook ban notices from December 29, 2026, showing one reported Reddit ban every 6 minutes.](../images/meta-ban-every-6-minutes.webp)
+![Pile of 229 red Instagram and Facebook ban notices from peak days Dec 29 and Dec 31, 2026, one reported Reddit ban every 6 minutes.](../images/meta-ban-every-6-minutes.webp)
 
-Thousands of unrelated people didn’t wake up on December 29 and decide to break Meta’s rules at once. Synchronized cross-platform spikes like that are the fingerprint of a classifier update, threshold change, or batch enforcement sweep.
+Thousands of unrelated people didn’t wake up between December 29 and New Year’s Eve and decide to break Meta’s rules at once. Synchronized cross-platform spikes like that are the fingerprint of a classifier update, threshold change, or batch enforcement sweep.
 
 ### 2. An Instagram classifier problem with a linked-account blast radius
 
-Three-quarters of December ban posts (**2,902**, or **75.0%**) hit Instagram alone, versus **7.4% (286)** on Facebook alone. Child-safety flags are even more skewed: **362 Instagram-only posts** and **109 linked IG+FB cascades** cited CSE, compared with just **11 Facebook-only posts**.
+Three-quarters of December ban posts (**2,986**, or **75.0%**) hit Instagram alone, versus **7.4% (293)** on Facebook alone. Child-safety flags are even more skewed: **380 Instagram-only posts** and **115 linked IG+FB cascades** cited CSE, compared with just **12 Facebook-only posts**.
 
-Because **Meta Accounts Center** links your profiles together, nearly **one in six ban reports (639 posts, 16.5%)** describes a domino cascade where one Instagram flag knocks out Facebook, Messenger, Threads, WhatsApp, or Meta Quest (**229 posts** mention losing those sibling services). Another **89 posts** describe brand-new replacement accounts getting banned immediately through device or IP fingerprinting.
+Because **Meta Accounts Center** links your profiles together, nearly **one in six ban reports (657 posts, 16.5%)** describes a domino cascade where one Instagram flag knocks out Facebook, Messenger, Threads, WhatsApp, or Meta Quest (**235 posts** mention losing those sibling services). Another **91 posts** describe brand-new replacement accounts getting banned immediately through device or IP fingerprinting.
 
 ### 3. Quiet lurkers and decade-old accounts get swept up too
 
-This isn’t confined to fresh throwaway profiles. Across the 3,871 posts, **256** mention accounts **5 to 20 years old**, **374** describe losing family photos or messages from deceased relatives, **324** report lost business or client income, and **67** come from quiet lurkers who rarely or never posted.
+This isn’t confined to fresh throwaway profiles. Across the 3,983 posts, **260** mention accounts **5 to 20 years old**, **378** describe losing family photos or messages from deceased relatives, **327** report lost business or client income, and **66** come from quiet lurkers who rarely or never posted.
 
-Nor was CSE a one-day glitch. Week by week through December, its share of named ban reasons stayed flat: **40.1%** in week 1, **42.6%** in week 2, **38.2%** in week 3, and **41.1%** in week 4. That is steady-state classifier behavior.
+Nor was CSE a one-day glitch. Week by week through December, its share of named ban reasons stayed flat: **39.6%** in week 1, **43.8%** in week 2, **39.4%** in week 3, and **40.6%** in week 4. That is steady-state classifier behavior.
 
 ### 4. India leads globally, even on Reddit
 
-Out of 3,158 unique users, **413 (13.1%)** disclosed their country (cleaned to strip false hits like *“Meta Ireland”* or *“Menlo Park”*). **India led at 127 users (30.8%)**, ahead of the **United States (80, 19.4%)** and **Europe/EU combined (80, 19.4%)**, followed by **Canada (34)**, **Australia (33)**, and the **UK (26)**. India is Instagram’s biggest market, and Indian users are actively trading guides on how to escalate bans through India’s statutory Grievance Appellate Committee.
+Out of 3,238 unique users, **436 (13.5%)** disclosed their country (cleaned to strip false hits like *“Meta Ireland”* or *“Menlo Park”*). **India led at 139 users (31.9%)**, ahead of the **United States (84, 19.3%)** and **Europe/EU combined (84, 19.3%)**, followed by **Canada (35)**, **Australia (35)**, and the **UK (27)**. India is Instagram’s biggest market, and Indian users are actively trading guides on how to escalate bans through India’s statutory Grievance Appellate Committee.
 
 ## At the mercy of an AI judge
 
